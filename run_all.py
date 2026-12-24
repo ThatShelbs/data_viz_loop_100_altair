@@ -81,6 +81,7 @@ def main() -> None:
     registry.build()
     contact_sheet.build()
     step("analysis.analyze")
+    step("analysis.agent_101")
     step("analysis.build_results")
     print("everything rebuilt")
 

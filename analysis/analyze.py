@@ -300,8 +300,8 @@ def charts(d: pd.DataFrame) -> None:
             spacing=30,
         ),
         "scores_by_round",
-        title="Blind scores by round",
-        subtitle="Mean of four criteria each, scored 1 to 5",
+        title="Insight and chart scores held level through all 100 rounds",
+        subtitle="Blind scores by round, mean of four criteria each, scored 1 to 5",
         note=note,
     )
     render(
@@ -317,7 +317,7 @@ def charts(d: pd.DataFrame) -> None:
             spacing=30,
         ),
         "strangeness_clarity_impact",
-        title="Strangeness, clarity and impact by round",
+        title="Charts got a little stranger; clarity and impact show no clear trend",
         subtitle="Blind ratings, 1 to 5",
         note=note,
     )
@@ -328,8 +328,8 @@ def charts(d: pd.DataFrame) -> None:
             spacing=30,
         ),
         "code_by_round",
-        title="Code size by round",
-        subtitle="chart.py after formatting, without blank lines and comments",
+        title="Scripts grew by about a sixth from the first quarter to the last",
+        subtitle="Size of chart.py by round, after formatting, without blank lines and comments",
         note="Dots are single rounds; the line is the mean of the last ten rounds.",
     )
     jitter = d.assign(x=d["sophistication"] + RNG.uniform(-0.06, 0.06, len(d)))
@@ -343,7 +343,7 @@ def charts(d: pd.DataFrame) -> None:
             alt.Y("insight:Q", title="Insight score").scale(domain=[0, 5], nice=False),
         ),
         "insight_vs_sophistication",
-        title="Insight score against sophistication of the chart",
+        title="More advanced charts carried slightly better insights, but the link is weak",
         subtitle="One dot per round; mean of three blind judges",
         note="Horizontal positions are nudged slightly so that equal ratings do not hide each other.",
     )
