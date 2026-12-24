@@ -36,3 +36,4 @@ Deviations, incidents and judgement calls, newest last. Times are local.
 - **2026-12-24, Phase 4 done:** agent 101's essay is in `results/AGENT_101.md`. Its calculations are in `analysis/agent_101.py`; a re-run gave the same figures.
 - **2026-12-24, design weakness, seen after the game:** `tools.brief` shows which rounds earlier competitors named best. 86 of 98 named round 1 as best chart and 86 named round 3 as best insight. The judges rank round 3 first for insight but round 1 only 43rd for charts, so votes probably followed earlier votes. A variant game should hide them. The replay kit keeps them, because it is the same game.
 - **2026-12-24, Phase 5:** the spec moved to `docs/GAME_SPEC.md` and `CLAUDE.md` is now the short version (§14).
+- **2026-12-24, final check:** `run_all.py` rebuilt everything from `data/raw/`. All 100 charts reproduced and no committed file changed.
