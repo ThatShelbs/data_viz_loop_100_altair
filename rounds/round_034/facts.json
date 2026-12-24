@@ -1,0 +1,359 @@
+{
+  "min_wins": 6,
+  "streaks": 36,
+  "streaks_ended": 27,
+  "ended_1956_1976": 18,
+  "us_streaks": 22,
+  "us_ended": 17,
+  "us_ended_1956_1976": 13,
+  "us_ended_before_1956": 2,
+  "us_ended_after_1976": 2,
+  "us_unbroken_2016": 5,
+  "unbroken_2016": 9,
+  "rome_1960_us_lost_to_germany": 4,
+  "rome_events": [
+    "4 x 100 m relay, men",
+    "Springboard diving, women",
+    "Rowing eights, men",
+    "Platform diving, women"
+  ],
+  "ended_1956_1976_by_european_nation": 16,
+  "us_ended_1956_1976_by_european_nation": 12,
+  "longest": {
+    "event": "Pole vault, men",
+    "wins": 16
+  },
+  "check_7_plus": [
+    17,
+    11
+  ],
+  "check_5_plus": [
+    54,
+    23
+  ],
+  "golds_shared_between_nations": [
+    {
+      "row": "Gymnastics, floor, women (Soviet Union)",
+      "year": 1956,
+      "with": [
+        "Hungary"
+      ]
+    },
+    {
+      "row": "Gymnastics, floor, women (Soviet Union)",
+      "year": 1968,
+      "with": [
+        "Czechoslovakia"
+      ]
+    },
+    {
+      "row": "Gymnastics, floor, women (Soviet Union)",
+      "year": 1980,
+      "with": [
+        "Romania"
+      ]
+    },
+    {
+      "row": "Pairs figure skating (Soviet Union, Russia)",
+      "year": 2002,
+      "with": [
+        "Canada"
+      ]
+    }
+  ],
+  "longest_run_without_golds_shared_between_nations": {
+    "Gymnastics, floor, women (Soviet Union)": 2,
+    "Pairs figure skating (Soviet Union, Russia)": 10
+  },
+  "us_golds_shared_with_another_nation": 0,
+  "rows": [
+    {
+      "row": "Hammer, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1900,
+      "end": 1924,
+      "label": "Ireland, 1928"
+    },
+    {
+      "row": "High jump, men",
+      "nation": "United States",
+      "n": 8,
+      "start": 1896,
+      "end": 1928,
+      "label": "Canada, 1932"
+    },
+    {
+      "row": "Platform diving, men",
+      "nation": "United States",
+      "n": 7,
+      "start": 1920,
+      "end": 1952,
+      "label": "Mexico, 1956"
+    },
+    {
+      "row": "Ski jumping, normal hill, men (Norway)",
+      "nation": "Norway",
+      "n": 6,
+      "start": 1924,
+      "end": 1952,
+      "label": "Finland, 1956"
+    },
+    {
+      "row": "4 x 100 m relay, men",
+      "nation": "United States",
+      "n": 8,
+      "start": 1920,
+      "end": 1956,
+      "label": "Germany, 1960"
+    },
+    {
+      "row": "Springboard diving, women",
+      "nation": "United States",
+      "n": 8,
+      "start": 1920,
+      "end": 1956,
+      "label": "Germany, 1960"
+    },
+    {
+      "row": "Rowing eights, men",
+      "nation": "United States",
+      "n": 8,
+      "start": 1920,
+      "end": 1956,
+      "label": "Germany, 1960"
+    },
+    {
+      "row": "Platform diving, women",
+      "nation": "United States",
+      "n": 6,
+      "start": 1928,
+      "end": 1956,
+      "label": "Germany, 1960"
+    },
+    {
+      "row": "Field hockey, men (India)",
+      "nation": "India",
+      "n": 6,
+      "start": 1928,
+      "end": 1956,
+      "label": "Pakistan, 1960"
+    },
+    {
+      "row": "Long jump, men",
+      "nation": "United States",
+      "n": 8,
+      "start": 1924,
+      "end": 1960,
+      "label": "Great Britain, 1964"
+    },
+    {
+      "row": "Decathlon, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1932,
+      "end": 1960,
+      "label": "Germany, 1964"
+    },
+    {
+      "row": "Fencing, team sabre, men (Hungary)",
+      "nation": "Hungary",
+      "n": 7,
+      "start": 1928,
+      "end": 1960,
+      "label": "Soviet Union, 1964"
+    },
+    {
+      "row": "Fencing, epee, men (Italy)",
+      "nation": "Italy",
+      "n": 6,
+      "start": 1932,
+      "end": 1960,
+      "label": "Soviet Union, 1964"
+    },
+    {
+      "row": "400 m hurdles, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1936,
+      "end": 1964,
+      "label": "Great Britain, 1968"
+    },
+    {
+      "row": "Fencing, sabre, men (Hungary)",
+      "nation": "Hungary",
+      "n": 9,
+      "start": 1924,
+      "end": 1964,
+      "label": "Poland, 1968"
+    },
+    {
+      "row": "Pole vault, men",
+      "nation": "United States",
+      "n": 16,
+      "start": 1896,
+      "end": 1968,
+      "label": "East Germany, 1972"
+    },
+    {
+      "row": "Springboard diving, men",
+      "nation": "United States",
+      "n": 11,
+      "start": 1920,
+      "end": 1968,
+      "label": "Soviet Union, 1972"
+    },
+    {
+      "row": "Basketball, men",
+      "nation": "United States",
+      "n": 7,
+      "start": 1936,
+      "end": 1968,
+      "label": "Soviet Union, 1972"
+    },
+    {
+      "row": "Shot put, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1948,
+      "end": 1968,
+      "label": "Poland, 1972"
+    },
+    {
+      "row": "110 m hurdles, men",
+      "nation": "United States",
+      "n": 9,
+      "start": 1932,
+      "end": 1972,
+      "label": "France, 1976"
+    },
+    {
+      "row": "Gymnastics, team, women (Soviet Union)",
+      "nation": "Soviet Union",
+      "n": 8,
+      "start": 1952,
+      "end": 1980,
+      "label": "Romania, 1984 (Soviet boycott)"
+    },
+    {
+      "row": "Gymnastics, floor, women (Soviet Union)",
+      "nation": "Soviet Union",
+      "n": 7,
+      "start": 1956,
+      "end": 1980,
+      "label": "Romania, 1984 (Soviet boycott)"
+    },
+    {
+      "row": "Biathlon relay, men (Soviet Union)",
+      "nation": "Soviet Union",
+      "n": 6,
+      "start": 1968,
+      "end": 1988,
+      "label": "Germany, 1992"
+    },
+    {
+      "row": "4 x 100 m freestyle relay, men",
+      "nation": "United States",
+      "n": 7,
+      "start": 1964,
+      "end": 1996,
+      "label": "Australia, 2000"
+    },
+    {
+      "row": "Archery, women (South Korea)",
+      "nation": "South Korea",
+      "n": 6,
+      "start": 1984,
+      "end": 2004,
+      "label": "China, 2008"
+    },
+    {
+      "row": "Pairs figure skating (Soviet Union, Russia)",
+      "nation": "Soviet Union, Russia",
+      "n": 12,
+      "start": 1964,
+      "end": 2006,
+      "label": "China, 2010"
+    },
+    {
+      "row": "400 m, men",
+      "nation": "United States",
+      "n": 7,
+      "start": 1984,
+      "end": 2008,
+      "label": "Grenada, 2012"
+    },
+    {
+      "row": "4 x 100 m medley relay, men",
+      "nation": "United States",
+      "n": 9,
+      "start": 1984,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "4 x 400 m relay, women",
+      "nation": "United States",
+      "n": 6,
+      "start": 1996,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "Basketball, women",
+      "nation": "United States",
+      "n": 6,
+      "start": 1996,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "100 m backstroke, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1996,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "200 m backstroke, men",
+      "nation": "United States",
+      "n": 6,
+      "start": 1996,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "3,000 m steeplechase, men (Kenya)",
+      "nation": "Kenya",
+      "n": 9,
+      "start": 1984,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "Archery, team, women (South Korea)",
+      "nation": "South Korea",
+      "n": 8,
+      "start": 1988,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "Springboard diving, women (China)",
+      "nation": "China",
+      "n": 8,
+      "start": 1988,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    },
+    {
+      "row": "Table tennis, singles, women (China)",
+      "nation": "China",
+      "n": 8,
+      "start": 1988,
+      "end": 2016,
+      "label": "still unbroken in 2016"
+    }
+  ]
+}

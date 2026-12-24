@@ -1,0 +1,22 @@
+{
+  "round": 34,
+  "chart_type": "Gantt timeline (streak bars)",
+  "chart_family": "change over time",
+  "signature": "horizontal rect bars from start year to end year on a shared calendar axis, one row per winning streak ordered by the year it ended, white dots on each win, thin run-out line to the Games that ended it, shaded band over one period",
+  "insight_headline": "In 20 years, 13 long American winning streaks ended; Germany broke four of them at Rome 1960",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The staircase of falls is quick to read and surprising, but round 3 explains its pattern more deeply than this chart does."},
+  "columns_used": ["year", "season", "sport", "event", "noc", "medal"],
+  "marks_used": ["bar", "rule", "circle", "text", "rect"],
+  "rows_plotted": 36,
+  "custom_layout": false,
+  "non_zero_axes": [
+    {"field": "start", "reason": "time"},
+    {"field": "left", "reason": "time"},
+    {"field": "wins", "reason": "time"},
+    {"field": "right", "reason": "time"},
+    {"field": "stop", "reason": "time"}
+  ]
+}

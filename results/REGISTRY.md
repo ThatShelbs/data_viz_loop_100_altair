@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (25), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (26), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (30), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (31), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -238,6 +238,13 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-t
 - Form: hexagon cells on a computed hexagonal binning; two panels (men, women), x = weight vs average, y = height vs average, both crossing at 0; colour = share of the cell's athletes in its most common sport, sport name and share printed in each cell; outlined average and extreme groups
 - Insight: Guessing an Olympian's sport from body size works 58% of the time for extreme builds, 16% for average builds
 - Builds on: 2, 20
+
+## 034 Gantt timeline (streak bars)
+
+- Family: change over time
+- Form: horizontal rect bars from start year to end year on a shared calendar axis, one row per winning streak ordered by the year it ended, white dots on each win, thin run-out line to the Games that ended it, shaded band over one period
+- Insight: In 20 years, 13 long American winning streaks ended; Germany broke four of them at Rome 1960
+- Builds on: nothing
 
 ## 035 Stepped area small multiples (rising ceiling)
 
