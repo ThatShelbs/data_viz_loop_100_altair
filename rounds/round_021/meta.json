@@ -1,0 +1,16 @@
+{
+  "round": 21,
+  "chart_type": "Lexis diagram (age-by-year life lines)",
+  "chart_family": "change over time",
+  "signature": "thin diagonal life lines, one per athlete; x = calendar year, y = age from 0, each line runs from an athlete's age at one Summer Games to their age at the Games 12 years later; five consecutive 12-year spans, the war span highlighted",
+  "insight_headline": "Olympians of 1936 lost two Games to war, yet 6.9% were back in 1948, over double their era's peacetime rate",
+  "builds_on": [3],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It overturns the expectation that a 12-year gap thins out returners, and shows it with one line per athlete crossing the two cancelled Games."},
+  "columns_used": ["id", "name", "age", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["rule", "rect", "text"],
+  "rows_plotted": 740,
+  "custom_layout": false,
+  "non_zero_axes": [{"field": "x", "reason": "time"}]
+}
