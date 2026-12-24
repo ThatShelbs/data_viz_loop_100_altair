@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (3).
+Named best prior insight by later competitors (votes): 001 (3), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (2), 002 (1).
+Named best prior chart by later competitors (votes): 001 (3), 002 (1).
 
-Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
+Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -41,4 +41,11 @@ Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-t
 - Family: relationship
 - Form: line path + points in time order; one equal-scale plane, x = men competing, y = women competing, one point per Summer Games, diagonal parity rule, right-angle legs splitting the 1996-2024 move into men and women
 - Insight: Since 1996, 41% of the closing Olympic gender gap came from fewer men
+- Builds on: nothing
+
+## 006 Stacked name columns (typographic tile histogram)
+
+- Family: unit and pictorial
+- Form: rect name tiles + text; one column per sport, one labelled tile per nation carrying its name and year, stacked from a shared baseline in date order; column height = number of nations; reference share under each column
+- Insight: Track and field or boxing gave 45 of 82 newcomers their first Olympic medal; swimming gave 2
 - Builds on: nothing

@@ -1,0 +1,16 @@
+{
+  "round": 6,
+  "chart_type": "Stacked name columns (typographic tile histogram)",
+  "chart_family": "unit and pictorial",
+  "signature": "rect name tiles + text; one column per sport, one labelled tile per nation carrying its name and year, stacked from a shared baseline in date order; column height = number of nations; reference share under each column",
+  "insight_headline": "Track and field or boxing gave 45 of 82 newcomers their first Olympic medal; swimming gave 2",
+  "builds_on": [],
+  "best_prior_insight": 2,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "Every tile is a named nation a reader can look up, and the comparison with athletes sent rules out the simplest explanation for the gap."},
+  "columns_used": ["id", "noc", "games", "year", "sport", "event", "medal"],
+  "marks_used": ["rect", "text", "rule"],
+  "rows_plotted": 82,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
