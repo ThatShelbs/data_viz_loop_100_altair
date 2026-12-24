@@ -1,0 +1,16 @@
+{
+  "round": 71,
+  "chart_type": "Phase diagram (winner regions in a weighting plane)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "filled polygon regions + reference points; x = value of a silver as % of a gold, y = value of a bronze as % of a gold, both from 0, valid schemes form a triangle cut by an exact tie line into two winner regions; one large labelled panel beside nine small ones, one per disputed Games; linear scoring over all weightings",
+  "insight_headline": "How you weigh silver and bronze changes who tops the medal table at only 10 of 55 Olympics",
+  "builds_on": [24],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It settles a familiar argument exactly, for every possible scoring at once, and gives the threshold where the answer flips."},
+  "columns_used": ["year", "season", "noc", "gold", "silver", "bronze", "sport", "event", "medal", "city_english"],
+  "marks_used": ["line", "point", "text"],
+  "rows_plotted": 20,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

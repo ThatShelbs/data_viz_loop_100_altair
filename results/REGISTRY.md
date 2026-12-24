@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (57), 001 (8), 002 (1), 047 (1).
+Named best prior insight by later competitors (votes): 003 (58), 001 (8), 002 (1), 047 (1).
 
-Named best prior chart by later competitors (votes): 001 (60), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (61), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -490,3 +490,10 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: small equal dots packed in the cells of a 12 by 12 class grid; x = weight class at one Games, y = weight class at the boxer's next Games, one dot per return, diagonal = same class, above = moved up, below = moved down; transition counts
 - Insight: When Olympic boxers come back in a new weight class, 91% of the time it is a heavier one
 - Builds on: 39
+
+## 071 Phase diagram (winner regions in a weighting plane)
+
+- Family: uncertainty and statistics
+- Form: filled polygon regions + reference points; x = value of a silver as % of a gold, y = value of a bronze as % of a gold, both from 0, valid schemes form a triangle cut by an exact tie line into two winner regions; one large labelled panel beside nine small ones, one per disputed Games; linear scoring over all weightings
+- Insight: How you weigh silver and bronze changes who tops the medal table at only 10 of 55 Olympics
+- Builds on: 24
