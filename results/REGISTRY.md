@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (58), 001 (8), 002 (1), 047 (1).
+Named best prior insight by later competitors (votes): 003 (59), 001 (8), 002 (1), 047 (1).
 
-Named best prior chart by later competitors (votes): 001 (61), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (62), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -497,3 +497,10 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: filled polygon regions + reference points; x = value of a silver as % of a gold, y = value of a bronze as % of a gold, both from 0, valid schemes form a triangle cut by an exact tie line into two winner regions; one large labelled panel beside nine small ones, one per disputed Games; linear scoring over all weightings
 - Insight: How you weigh silver and bronze changes who tops the medal table at only 10 of 55 Olympics
 - Builds on: 24
+
+## 072 Covariance ellipse plot (one tilted body-size ellipse per sport)
+
+- Family: distribution
+- Form: tilted closed ellipses, one per sport, each drawn from the mean and covariance of its athletes to hold about the middle half, with a centre dot; two side-by-side panels (1960s, 2008-2016) on one plane, x = weight and y = height versus the average sport, both crossing at 0; average gap between sport centres
+- Insight: The height gap between Olympic men's sports has grown 57% since the 1960s
+- Builds on: 7, 33

@@ -1,0 +1,183 @@
+{
+  "men": {
+    "1960-1968": {
+      "athlete_entries": 11025,
+      "coverage_pct": 96.3,
+      "height_gap_cm": 5.6019,
+      "weight_gap_kg": 6.3129,
+      "within_sport_sd_height_cm": 6.6882,
+      "within_sport_sd_weight_kg": 8.2057,
+      "mean_height_cm": {
+        "Athletics": 178.9,
+        "Basketball": 189.4,
+        "Canoeing": 178.6,
+        "Cycling": 175.2,
+        "Diving": 170.9,
+        "Equestrianism": 174.7,
+        "Fencing": 178.2,
+        "Football": 174.0,
+        "Gymnastics": 168.4,
+        "Hockey": 174.6,
+        "Modern Pentathlon": 177.5,
+        "Rowing": 183.2,
+        "Sailing": 177.4,
+        "Shooting": 174.0,
+        "Swimming": 179.1,
+        "Water Polo": 182.4
+      },
+      "mean_weight_kg": {
+        "Athletics": 73.2,
+        "Basketball": 84.1,
+        "Canoeing": 76.1,
+        "Cycling": 70.6,
+        "Diving": 66.4,
+        "Equestrianism": 68.9,
+        "Fencing": 73.2,
+        "Football": 69.9,
+        "Gymnastics": 64.3,
+        "Hockey": 69.9,
+        "Modern Pentathlon": 71.4,
+        "Rowing": 79.7,
+        "Sailing": 76.9,
+        "Shooting": 75.5,
+        "Swimming": 74.1,
+        "Water Polo": 82.0
+      }
+    },
+    "2008-2016": {
+      "athlete_entries": 12146,
+      "coverage_pct": 97.9,
+      "height_gap_cm": 8.7677,
+      "weight_gap_kg": 10.8385,
+      "within_sport_sd_height_cm": 6.8824,
+      "within_sport_sd_weight_kg": 9.286,
+      "mean_height_cm": {
+        "Athletics": 181.5,
+        "Basketball": 200.4,
+        "Canoeing": 182.4,
+        "Cycling": 179.7,
+        "Diving": 171.1,
+        "Equestrianism": 178.6,
+        "Fencing": 183.5,
+        "Football": 179.9,
+        "Gymnastics": 167.0,
+        "Hockey": 179.4,
+        "Modern Pentathlon": 182.5,
+        "Rowing": 192.4,
+        "Sailing": 181.9,
+        "Shooting": 177.7,
+        "Swimming": 186.0,
+        "Water Polo": 191.8
+      },
+      "mean_weight_kg": {
+        "Athletics": 76.2,
+        "Basketball": 99.3,
+        "Canoeing": 82.2,
+        "Cycling": 73.2,
+        "Diving": 66.4,
+        "Equestrianism": 72.8,
+        "Fencing": 78.7,
+        "Football": 74.5,
+        "Gymnastics": 62.8,
+        "Hockey": 76.8,
+        "Modern Pentathlon": 74.2,
+        "Rowing": 91.9,
+        "Sailing": 78.8,
+        "Shooting": 81.1,
+        "Swimming": 79.9,
+        "Water Polo": 95.4
+      }
+    },
+    "height_gap_growth_pct": 57,
+    "weight_gap_growth_pct": 72
+  },
+  "women": {
+    "1960-1968": {
+      "athlete_entries": 1883,
+      "coverage_pct": 98.3,
+      "height_gap_cm": 4.2889,
+      "weight_gap_kg": 4.5914,
+      "within_sport_sd_height_cm": 5.8668,
+      "within_sport_sd_weight_kg": 6.2135,
+      "mean_height_cm": {
+        "Athletics": 169.2,
+        "Canoeing": 166.1,
+        "Diving": 160.9,
+        "Equestrianism": 166.7,
+        "Fencing": 164.9,
+        "Gymnastics": 159.1,
+        "Swimming": 167.3
+      },
+      "mean_weight_kg": {
+        "Athletics": 62.5,
+        "Canoeing": 63.0,
+        "Diving": 54.8,
+        "Equestrianism": 57.4,
+        "Fencing": 59.1,
+        "Gymnastics": 53.0,
+        "Swimming": 60.2
+      }
+    },
+    "2008-2016": {
+      "athlete_entries": 5652,
+      "coverage_pct": 97.5,
+      "height_gap_cm": 7.1233,
+      "weight_gap_kg": 7.0276,
+      "within_sport_sd_height_cm": 6.6507,
+      "within_sport_sd_weight_kg": 7.4766,
+      "mean_height_cm": {
+        "Athletics": 169.7,
+        "Canoeing": 170.0,
+        "Diving": 161.2,
+        "Equestrianism": 168.1,
+        "Fencing": 170.7,
+        "Gymnastics": 154.8,
+        "Swimming": 172.8
+      },
+      "mean_weight_kg": {
+        "Athletics": 60.8,
+        "Canoeing": 65.5,
+        "Diving": 54.4,
+        "Equestrianism": 59.2,
+        "Fencing": 62.0,
+        "Gymnastics": 47.3,
+        "Swimming": 62.6
+      }
+    },
+    "height_gap_growth_pct": 66,
+    "weight_gap_growth_pct": 53
+  },
+  "n_sports_men": 16,
+  "sports_men": [
+    "Athletics",
+    "Basketball",
+    "Canoeing",
+    "Cycling",
+    "Diving",
+    "Equestrianism",
+    "Fencing",
+    "Football",
+    "Gymnastics",
+    "Hockey",
+    "Modern Pentathlon",
+    "Rowing",
+    "Sailing",
+    "Shooting",
+    "Swimming",
+    "Water Polo"
+  ],
+  "height_gap_growth_pct_with_all_events": 51,
+  "height_growth_pct_leaving_out_any_one_sport": [
+    52,
+    60
+  ],
+  "ellipse_share_inside_pct_mean": 54,
+  "ellipse_share_inside_pct_range": [
+    46,
+    64
+  ],
+  "basketball_minus_gymnastics_cm": {
+    "1960-1968": 21,
+    "2008-2016": 33
+  }
+}
