@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (11), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (12), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (17), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (18), 002 (2), 006 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 3, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 3, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 3, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -154,6 +154,13 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Form: thin diagonal life lines, one per athlete; x = calendar year, y = age from 0, each line runs from an athlete's age at one Summer Games to their age at the Games 12 years later; five consecutive 12-year spans, the war span highlighted
 - Insight: Olympians of 1936 lost two Games to war, yet 6.9% were back in 1948, over double their era's peacetime rate
 - Builds on: 3
+
+## 022 Slopegraph
+
+- Family: change over time
+- Form: rule + point + text; two vertical time stations (1976-84, 2008-16), one straight line per sport joining its two values, y = mean age gap men minus women in years from 0, dodged direct labels at both ends
+- Insight: The age gap between men and women narrowed in 12 of 15 Olympic sports, almost vanishing in track and field
+- Builds on: 14
 
 ## 023 Waterfall chart
 
