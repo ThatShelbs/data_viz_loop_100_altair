@@ -1,0 +1,16 @@
+{
+  "round": 99,
+  "chart_type": "Galton board (balls falling through pegs into bins, chance v real)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "two side-by-side drawn bean machines; triangular recombining lattice of pegs, one row per Olympic Games attended, step left = no medal, step right = medal, path thickness = athletes; one ball per athlete piled in six bins by number of medal-winning Games; left board = independent chance at the same medal rates, right board = real careers",
+  "insight_headline": "If medals were luck, 1 of 545 five-time Olympians would have won one at every Games; 32 did",
+  "builds_on": [3, 39],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It follows whole careers against an explicit chance benchmark, drawn on the device that demonstrates chance, so the gap is visible at a glance; round 3 covers far more athletes."},
+  "columns_used": ["id", "year", "season", "sport", "medal"],
+  "marks_used": ["rule", "circle", "text"],
+  "rows_plotted": 1090,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
