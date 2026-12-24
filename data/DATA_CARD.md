@@ -58,12 +58,12 @@ Checks made: codes match the data exactly; ISO codes come from a standard list; 
 ## Caveats
 
 - A row is not an athlete and not a medal. Count athletes with distinct `id`.
-- Medals are per athlete: every member of a winning team has a medal row. For country medal counts use `medal_table` (one medal per event, IOC convention), never a raw count of the main table.
+- Medals are per athlete: every member of a winning team has a medal row. For country medal counts use `medal_table` (one medal per event, IOC convention), never a raw count of the main table. Its totals include Art Competitions medals for 1912-1948 (Finland's 24 in 1948 include 4), so take those out before comparing it with sport entries.
 - Height and weight are sparse before about 1960 and again for 2020-2026 (Paris 2024 is roughly one third covered). Any body-size claim states its coverage, or stops where coverage collapses.
 - Ages for 2018-2026 are approximated from date of birth.
 - `team` and `noc` are both null in 10,094 rows, all in 2018-2026 (about 23% of those editions' rows). Any per-country count from the main table for 2018 onward must deal with them and say how. They are not random: about four in five are team, pair or relay entries and none carries a medal, so dropping them inflates medal rates. About 62% can be recovered from the same athlete's other rows; say so if you do it.
 - 1,385 rows are exact duplicates of another row, almost all in Art Competitions and all before 2018. They are left in. De-duplicate when counting entries, and say so.
-- `id` runs 1 to 157,377 with no gaps. Athletes first seen in 2018-2026 are ids 135,572 and up; 2,754 ids span the 2016/2018 seam. Before any career-span claim that crosses the seam, check that returning athletes kept their old id rather than getting a new one.
+- `id` runs 1 to 157,377 with no gaps. Athletes first seen in 2018-2026 are ids 135,572 and up; 2,754 ids span the 2016/2018 seam. Before any career-span claim that crosses the seam, allow for returning athletes who got a new id: at least 1,000 did, often under a shorter form of their name ("Dawn Michelle Staley" became "Dawn Staley"). Counts of careers, debuts or returning medallists across the seam are therefore wrong unless you match on name, sex, sport and birth year, and say so.
 - Sport names are continuous across the 2016/2018 seam, but event names are not: no 2018-2026 event string matches a pre-2018 one ("Alpine Skiing Men's Downhill" became "Alpine Skiing Downhill, Men"). A per-event series that crosses the seam needs an explicit mapping, stated in the chart.
 - NOC codes change with history (URS/EUN/RUS/ROC, GER/FRG/GDR/EUA, TCH, YUG, ANZ and others). Never merge silently; say what was merged in the subtitle or footnote.
 - 1906 is the Intercalated Games. Summer and Winter shared a year until 1992. Tokyo 2020 is coded 2020. 1916, 1940 and 1944 were cancelled and exist only in `editions`.

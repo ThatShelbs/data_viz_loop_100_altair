@@ -17,3 +17,13 @@ Deviations, incidents and judgement calls, newest last. Times are local.
 
 - **Checkpoint:** the user approved the theme specimen on 2026-12-23 and asked for all 100 rounds, blind judging and agent 101 without stopping. `src/`, `data/` and `tools/` are frozen from this point.
 - **Usage figures:** `agent_duration_s` and `agent_tokens` come from the harness's completion notices. Its token count for a resumed agent is cumulative, so each revision is recorded as the increase over that agent's previous count.
+
+## Redesign and restart, 2026-12-23
+
+- **Why:** the user stopped the first run after one accepted round (about 15 minutes) and set a limit: at most 5 hours for the 100 rounds, about 5 minutes per round, at most 1 hour for agent 101, using parallel subagents. The strictly sequential game could not meet that.
+- **What changed in the spec:** rounds now run in a rolling window of up to eight; a claim board prevents duplicates between rounds in progress; each build has a five-minute clock; a workflow script does the scheduling. The quality standard (§9) and the independent review did not change.
+- **What changed in the tools:** a pool of warm Python workers (a query takes 0.1 s instead of 10-30 s), parallel-safe accept and commit, and automatic notes on overlapping text.
+- **Data card:** two caveats added after the first run exposed them: medal-table totals include Art Competitions medals for 1912-1948, and at least 1,000 returning athletes have a new id from 2018.
+- **Clean start:** the first run's rounds, ledger and registry were removed from the working tree and are only in git history, which competitors may not read. The game restarts at round 1 with an empty registry.
+- **`agent_tokens` dropped:** workflow agents do not report tokens per round. Times now come from timestamps written by the tools.
+- **Theme approval** from the first start stands: the theme has not changed.

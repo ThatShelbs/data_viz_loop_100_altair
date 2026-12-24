@@ -13,7 +13,7 @@ After round 100, `tools/blind_pack.py` (written now; it is not part of the Phase
 
 ## S3. Judge protocol
 
-- Three independent judging passes. Each pass uses a different random partition of the 100 charts into ten batches of ten; each batch goes to a fresh `judge`. Batches may run in parallel. Thirty judge runs in total, three scores per chart.
+- Three independent judging passes. Each pass uses a different random partition of the 100 charts into ten batches of ten; each batch goes to a fresh `judge`. All thirty judge runs go in parallel, three scores per chart. Allow a judge about five minutes.
 - A judge views every image at full size, reads the insight text, and scores each chart on its own before comparing within the batch.
 - Output per chart: ten integers (eight quality criteria, two descriptive ratings), one categorical call and a one-sentence rationale, written to `results/scores/pass_K_batch_B.json`.
 
@@ -39,13 +39,13 @@ Descriptive ratings, 1 to 5. These are not quality scores:
 
 Plus one categorical call per chart: does the form `help`, stay `neutral`, or get `in_the_way` of the insight?
 
-**Recreation audit.** Draw ten rounds at random (seeded). For each, a fresh agent gets only `prompt.md`, the data, the data card and `src/slipstream.py`, and rebuilds the chart in `results/recreation/round_NNN/`. A judge rates the match to the original from 1 to 5. Report the results; do not alter the original rounds.
+**Recreation audit.** Draw ten rounds at random (seeded). For each, a fresh agent gets only `prompt.md`, the data, the data card and `src/slipstream.py`, and rebuilds the chart in `results/recreation/round_NNN/`. A judge rates the match to the original from 1 to 5. The audit runs in parallel with the judges. Report the results; do not alter the original rounds.
 
 `analysis/analyze.py` merges scores with the key and the ledger and reports inter-judge agreement before any trend is read.
 
 ## S4. Agent 101
 
-One fresh `analyst-101` agent. It does not compete and does not rescore. Its job is to give its own perspective on what happened across the chain, grounded in evidence. Output: `results/AGENT_101.md`, with supporting charts in `results/analysis/` (Altair, Slipstream, zero-based, §9).
+One `analyst-101` agent. It does not compete and does not rescore. It has at most one hour, which includes the wait for the judges: pass 1 runs while they work, and `analysis/analyze.py` hands it every statistic and draft chart at the start of pass 2. Its job is to give its own perspective on what happened across the chain, grounded in evidence. Output: `results/AGENT_101.md`, with supporting charts in `results/analysis/` (Altair, Slipstream, zero-based, §9).
 
 **Pass 1, before opening any scores.** Look at all 100 rounds on the contact sheets. Open at least 30 in full: rounds 1-10, rounds 91-100 and ten of its own choosing. Read the registry and ledger. Write first impressions to `results/analysis/first_impressions.md` and commit them. This keeps its view its own.
 
@@ -59,7 +59,7 @@ One fresh `analyst-101` agent. It does not compete and does not rescore. Its job
 
 **Evidence it should bring**
 
-- Q1, Q2: score by round with a rolling mean of ten; the running best and how often a round sets a new record; a straight-line fit against a plateau fit, with the round where gains stop and a bootstrap interval; first quarter against last quarter with an effect size. Insight and chart are analysed separately.
+- Q1, Q2: score by round with a rolling mean of ten; the same against `rounds_visible`, which is what a competitor could actually learn from; the running best and how often a round sets a new record; a straight-line fit against a plateau fit, with the round where gains stop and a bootstrap interval; first quarter against last quarter with an effect size. Insight and chart are analysed separately.
 - Q3: impact and clarity against strangeness, by round. "Incredible" is high impact with high clarity; "bizarre" is high strangeness with low clarity. Count each by quarter of the game and name the examples. Use the `help` / `neutral` / `in_the_way` calls.
 - Q4: `lines_code` and `chars_code` by round, alongside `n_views`, `custom_layout` and `prompt_words`. Check whether more code bought higher scores.
 - Q5: insight scores against sophistication, and against chart family. Then repeat with round number held constant.
@@ -69,6 +69,8 @@ One fresh `analyst-101` agent. It does not compete and does not rescore. Its job
 
 - The no-reuse rule forces later rounds into rarer chart forms, so "later" and "more advanced" are tangled together. Q5 cannot be answered cleanly from this run; say how far the evidence goes.
 - This is one chain. A different round 1 could have produced a different history.
+- Rounds overlapped: a competitor could not see up to seven of its nearest predecessors, only their claims. Neighbouring rounds are closer to independent tries than to answers to one another.
+- Each competitor had about five minutes. A plateau may be a limit of the clock, not of the agents or the data.
 - Judges and competitors are the same model family and may share tastes and blind spots.
 - Judges scored a static PNG and an insight text, not the code or any interaction. They could not check a number; "true" scores rest on plausibility, and the real truth check was QA's.
 

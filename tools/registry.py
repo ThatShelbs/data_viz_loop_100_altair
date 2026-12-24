@@ -14,6 +14,12 @@ def build() -> None:
         "Generated from `ledger.csv`. Every chart type and insight here is retired.",
         "",
     ]
+    votes = {
+        k: Counter(r[k] for r in rows if r[k]) for k in ("best_prior_insight", "best_prior_chart")
+    }
+    for k, v in votes.items():
+        top = ", ".join(f"{int(n):03d} ({c})" for n, c in v.most_common(6)) or "none yet"
+        text += [f"Named {k.replace('_', ' ')} by later competitors (votes): {top}.", ""]
     text += ["Families so far: " + ", ".join(f"{f} {count[f]}" for f in FAMILIES) + ".", ""]
     for r in rows:
         text += [

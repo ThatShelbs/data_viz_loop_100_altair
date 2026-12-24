@@ -1,24 +1,23 @@
 """Mechanical gate for one round: python -m tools.validate_round 42
 
-Re-runs chart.py in a fresh process, then checks files, imports, data access, colours, text size,
+Re-runs chart.py on a fresh, audited worker, then checks files, imports, data access, colours, text size,
 canvas, zero baselines, meta.json, insight.md and prompt.md. Exit code 0 means pass.
 FAIL lines block the round. NOTE lines are for the reviewer to judge by eye.
 """
 
 import ast
 import html
-import os
+import math
 import re
-import subprocess
 import sys
-import time
+from functools import lru_cache
+from xml.etree import ElementTree
 
-from PIL import Image
+from PIL import Image, ImageFont
 
-from tools.common import FAMILIES, FILES, LEDGER, ROOT, SCRATCH, load_json, read_csv
-from tools.common import round_dir, section, spec_path, units
+from tools.common import FAMILIES, FILES, LEDGER, ROOT, SCRATCH, events_of, load_json, read_csv
+from tools.common import pool, round_dir, section, spec_path, units
 
-TIME_LIMIT = 60
 LIBRARIES = {"numpy", "pandas", "scipy", "altair", "src"}
 PATH_WORDS = (
     r"(?:^|[\\/])(?:rounds|results|sealed|starting_point|tools|scratch|charts|judging)[\\/]"
@@ -124,43 +123,122 @@ def check_code(n: int, r: Report) -> None:
                 r.fail(f"URL in chart.py: {text[:60]!r}")
 
 
-def run_script(n: int, r: Report) -> bool:
+def render(n: int, r: Report, fresh: bool) -> bool:
+    """Run chart.py on a warm worker. A fresh worker is audited and must reproduce the SVG."""
     home, work = round_dir(n), SCRATCH / f"round_{n:03d}"
     work.mkdir(parents=True, exist_ok=True)
     svg = home / "chart.svg"
     before = normalise(svg.read_text(encoding="utf-8")) if svg.exists() else None
-    env = os.environ | {"SLIPSTREAM_SPEC_OUT": str(spec_path(n)), "PYTHONIOENCODING": "utf-8"}
-    start = time.perf_counter()
-    try:
-        done = subprocess.run(
-            [sys.executable, "-m", "tools.run_chart", str(n)],
-            cwd=ROOT,
-            env=env,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            timeout=TIME_LIMIT * 2,
-        )
-    except subprocess.TimeoutExpired:
-        r.fail(f"chart.py ran for more than {TIME_LIMIT * 2} s and was stopped")
+    result = pool({"kind": "chart", "name": home.name, "fresh": fresh})
+    if result["out"].strip():
+        print(result["out"].strip()[-3000:])
+    if not result["ok"]:
+        r.fail("chart.py failed (output above)")
         return False
-    seconds = time.perf_counter() - start
-    (work / "runtime.txt").write_text(f"{seconds:.1f}", encoding="utf-8")
-    if done.returncode:
-        r.fail("chart.py failed:\n" + "\n".join(done.stderr.strip().splitlines()[-12:]))
+    if not (svg.exists() and (home / "chart.png").exists()):
+        r.fail("chart.py did not write chart.svg and chart.png; use slipstream.save")
         return False
-    if seconds > TIME_LIMIT:
-        r.fail(f"chart.py took {seconds:.0f} s; the limit is {TIME_LIMIT} s")
-    for problem in load_json(work / "access.json"):
+    (work / "runtime.txt").write_text(f"{result['seconds']:.1f}", encoding="utf-8")
+    for problem in result["problems"]:
         r.fail(f"chart.py {problem}")
-    if before is not None and normalise(svg.read_text(encoding="utf-8")) != before:
+    if fresh and before is not None and normalise(svg.read_text(encoding="utf-8")) != before:
         r.fail("re-running chart.py gave a different chart.svg: stale output or not deterministic")
-    if (home / "chart.png").exists():
-        im = Image.open(home / "chart.png")
-        im.resize((im.width // 4, im.height // 4), Image.Resampling.LANCZOS).save(
-            work / "chart_half.png"
-        )
+    im = Image.open(home / "chart.png")
+    half = im.resize((im.width // 4, im.height // 4), Image.Resampling.LANCZOS)
+    half.save(work / "chart_half.png")
     return True
+
+
+def boxes(svg: str) -> list[tuple[str, tuple[float, ...]]]:
+    """Every visible text with its bounding box in canvas pixels."""
+    found = []
+
+    def times(m, k):
+        a, b, c, d, e, f = m
+        g, h, i, j, x, y = k
+        return (
+            a * g + c * h,
+            b * g + d * h,
+            a * i + c * j,
+            b * i + d * j,
+            a * x + c * y + e,
+            b * x + d * y + f,
+        )
+
+    def matrix(text: str):
+        m = (1, 0, 0, 1, 0, 0)
+        for name, values in re.findall(r"(\w+)\(([^)]*)\)", text or ""):
+            v = [float(x) for x in re.split(r"[ ,]+", values.strip())]
+            if name == "translate":
+                m = times(m, (1, 0, 0, 1, v[0], v[1] if len(v) > 1 else 0))
+            elif name == "rotate":
+                c, s = math.cos(math.radians(v[0])), math.sin(math.radians(v[0]))
+                m = times(m, (c, s, -s, c, 0, 0))
+            elif name == "scale":
+                m = times(m, (v[0], 0, 0, v[-1], 0, 0))
+        return m
+
+    def add(text: str, m, node, dy: float) -> None:
+        size = float((node.get("font-size") or "11px").removesuffix("px"))
+        bold = (node.get("font-weight") or "") in {"bold", "600", "700", "800"}
+        width = font(size, bold).getlength(text)
+        left = {"middle": -width / 2, "end": -width}.get(node.get("text-anchor"), 0)
+        corners = [
+            (m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5])
+            for x in (left, left + width)
+            for y in (dy - 0.72 * size, dy + 0.02 * size)
+        ]
+        xs, ys = zip(*corners)
+        found.append((text, (min(xs), min(ys), max(xs), max(ys))))
+
+    def walk(node, m) -> None:
+        if float(node.get("opacity") or 1) == 0:
+            return
+        m = times(m, matrix(node.get("transform")))
+        tag = node.tag.rsplit("}", 1)[-1]
+        if tag == "text":
+            spans = [c for c in node if c.tag.endswith("tspan")]
+            dy = 0.0
+            for part in spans or [node]:
+                dy += float(part.get("dy") or 0) if spans else 0
+                if part.text and part.text.strip():
+                    add(part.text.strip(), m, node, dy)
+        for child in node:
+            if tag != "text":
+                walk(child, m)
+
+    walk(ElementTree.fromstring(svg), (1, 0, 0, 1, 0, 0))
+    return found
+
+
+@lru_cache(maxsize=64)
+def font(size: float, bold: bool):
+    for name in ("segoeuib.ttf", "arialbd.ttf") if bold else ("segoeui.ttf", "arial.ttf"):
+        try:
+            return ImageFont.truetype(name, size)
+        except OSError:
+            continue
+    return ImageFont.load_default(size)
+
+
+def check_layout(n: int, r: Report) -> None:
+    """Notes, not failures: text that seems to collide with other text or leave the canvas."""
+    svg = (round_dir(n) / "chart.svg").read_text(encoding="utf-8")
+    width, height = (
+        float(v) for v in re.search(r'width="([\d.]+)" height="([\d.]+)"', svg).groups()
+    )
+    items = boxes(svg)
+    hits, outside = [], []
+    for i, (text, (x0, y0, x1, y1)) in enumerate(items):
+        if x0 < -1 or y0 < -1 or x1 > width + 1 or y1 > height + 1:
+            outside.append(text)
+        for other, (u0, v0, u1, v1) in items[i + 1 :]:
+            if min(x1, u1) - max(x0, u0) > 1.5 and min(y1, v1) - max(y0, v0) > 1.5:
+                hits.append(f"{text[:32]!r} / {other[:32]!r}")
+    for label, found in (("texts may overlap", hits), ("text may leave the canvas", outside)):
+        if found:
+            more = f" and {len(found) - 6} more" if len(found) > 6 else ""
+            r.note(f"{label}: {'; '.join(map(str, found[:6]))}{more}")
 
 
 def check_svg(n: int, r: Report) -> None:
@@ -252,6 +330,11 @@ def check_axes(n: int, declared: list, r: Report) -> None:
     r.notes = list(dict.fromkeys(r.notes))
 
 
+def visible(n: int) -> int:
+    """How many accepted rounds this attempt was shown when it started."""
+    return next((int(e["rounds_visible"]) for e in events_of(n) if e["step"] == "start"), 0)
+
+
 def check_meta(n: int, r: Report) -> dict:
     try:
         meta = load_json(round_dir(n) / "meta.json")
@@ -272,12 +355,13 @@ def check_meta(n: int, r: Report) -> dict:
     claim = meta.get("claims_to_beat_them")
     if not (isinstance(claim, dict) and isinstance(claim.get("value"), bool) and claim.get("why")):
         r.fail('meta.json: claims_to_beat_them must be {"value": bool, "why": "one sentence"}')
+    accepted = {int(row["round"]) for row in read_csv(LEDGER)} - {n}
     for key in ("best_prior_insight", "best_prior_chart"):
         value = meta.get(key)
-        if (n <= 1) != (value is None) or (value is not None and not 1 <= value < n):
-            r.fail(f"meta.json: {key} must be {'null' if n <= 1 else f'a round from 1 to {n - 1}'}")
-    if not all(isinstance(b, int) and 1 <= b < n for b in meta.get("builds_on") or []):
-        r.fail("meta.json: builds_on must list earlier round numbers")
+        if (value is None and visible(n)) or (value is not None and value not in accepted):
+            r.fail(f"meta.json: {key} must be an accepted round (null only if you saw none)")
+    if not all(b in accepted for b in meta.get("builds_on") or []):
+        r.fail("meta.json: builds_on must list accepted round numbers")
     for d in meta.get("non_zero_axes") or []:
         ok = isinstance(d, dict) and d.get("field")
         if not ok or d.get("reason") not in {"time", "rank", "geographic"}:
@@ -311,14 +395,23 @@ def check_text(n: int, r: Report) -> None:
         r.fail("prompt.md contains a code block")
 
 
-def validate(n: int) -> Report:
+def validate(n: int, fresh: bool = True) -> Report:
+    """All checks. fresh=False is the quick look at a draft: code, image, colours and axes only."""
     r = Report()
     home = round_dir(n)
     if not (home / "chart.py").exists():
         r.fail(f"{home.name}/chart.py does not exist")
         return r
     check_code(n, r)
-    ran = run_script(n, r)
+    ran = render(n, r, fresh)
+    if not fresh:
+        if ran:
+            check_svg(n, r)
+            check_layout(n, r)
+            meta = round_dir(n) / "meta.json"
+            declared = load_json(meta).get("non_zero_axes") if meta.exists() else []
+            check_axes(n, declared or [], r)
+        return r
     if missing := [f for f in FILES if not (home / f).exists()]:
         r.fail(f"missing files: {missing}")
         return r
@@ -326,6 +419,7 @@ def validate(n: int) -> Report:
     check_text(n, r)
     if ran:
         check_svg(n, r)
+        check_layout(n, r)
         check_axes(n, meta.get("non_zero_axes") or [], r)
     return r
 

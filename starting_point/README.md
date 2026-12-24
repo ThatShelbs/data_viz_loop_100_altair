@@ -1,57 +1,64 @@
 # Play the same game from the same starting point
 
-This folder is a frozen copy of what the first run had before any agent started. Nothing in it is edited again. Use it to run the 100-agent chart game yourself and compare your chain with ours.
+This folder is a frozen copy of everything the first run had at the moment round 1 started. Nothing in it is edited again.
 
-| File | What it is |
+| Item | What it is |
 |---|---|
-| `CLAUDE.start.md` | The full, proofread spec, exactly as it stood at kickoff. It gets its real name, `CLAUDE.md`, only in your new folder. |
-| `palette-day.png` | The Slipstream palette reference |
-| `pyproject.toml`, `uv.lock`, `.python-version` | The exact Python environment |
-| `SHA256SUMS` | Checksums of the files above |
+| `CLAUDE.start.md` | The complete spec, proofread, with the judging brief still attached. This is the static version to read or fork. |
+| `kit/` | The ready-to-play project: the same spec with the brief sealed away, theme, tools, data card, reference geography, agent roles, workflows, exact package versions |
+| `SHA256SUMS` | Checksums of every file here |
 
-**Spoiler warning.** The end of `CLAUDE.start.md` holds the judging brief. You can read it, but the competing agents must not. The spec's first step seals it away; do not paste it into a prompt.
+**Spoiler warning.** The end of `CLAUDE.start.md` and `kit/sealed/` hold the judging brief. You can read them, but the competing agents must not. Do not paste them into a prompt.
 
 ## What you need
 
 - Claude Code, Git and [uv](https://docs.astral.sh/uv/). uv installs Python 3.13 if you do not have it.
-- An internet connection for the dataset (42 MB) and the world map.
-- A lot of agent usage. One full run is at least 100 competitor agents and 100 reviewers, one round at a time, then about 50 more for judging, the recreation audit and the closing analysis.
+- 8 or more CPU threads and about 3 GB of free memory for the shared Python workers.
+- An internet connection for the dataset (42 MB).
+- Up to 6 hours: 5 for the 100 rounds, 1 for judging and agent 101. Expect at least 250 agent runs in total.
 
 ## Set up
 
-Start in a **new, empty folder outside this repository**. If you play inside it, your agents can see the first run's charts, and it is no longer the same starting point.
+Use a **new, empty folder outside this repository**. Inside it, your agents could find the first run's charts, and it would no longer be the same starting point.
 
-In PowerShell, from the root of this repository, set the new folder's path:
+In PowerShell, from the root of this repository:
 
 ```powershell
 $game = "$HOME\data-viz-game-replay"
 ```
 
 ```powershell
-New-Item -ItemType Directory $game; Copy-Item starting_point\palette-day.png, starting_point\pyproject.toml, starting_point\uv.lock, starting_point\.python-version $game; Copy-Item starting_point\CLAUDE.start.md "$game\CLAUDE.md"
+Copy-Item -Recurse starting_point\kit $game; Set-Location $game; git init
 ```
 
 ```powershell
-Set-Location $game; git init; uv sync
+uv sync; uv run python -m src.prepare_data
 ```
 
-`uv sync` replaces the `uv init` and `uv add` commands in §3 of the spec, because the environment files are already there.
+The last command downloads the pinned dataset, checks its SHA-256 and builds the tables. Then commit the starting state:
+
+```powershell
+git add -A; git commit -m "Starting point"
+```
 
 ## Start the game
 
-Open Claude Code in the new folder, choose the model you want all 100 competitors to use, and send this:
+Open Claude Code in the new folder, choose the model all 100 competitors should use, and send this:
 
-> Read CLAUDE.md and build this solution end to end, starting with §0. `pyproject.toml` and `uv.lock` are already in place, so run `uv sync` instead of the `uv init` and `uv add` commands. Stop at the Phase 1 checkpoint and show me the theme specimen.
+> Read CLAUDE.md. Phases 0 and 1 are done: the brief is sealed, the tools are built and the theme is approved. Start `tools.pool` in the background, then use a workflow: run `.claude/workflows/play-rounds.js` with rounds 1 to 100 and a window of 8. When all 100 rounds are accepted, carry on with phases 3 to 5.
 
-After you approve the specimen, the 100 rounds run in order without you. If the session stops, open the folder again and say: `Run tools/status.py and continue the game.`
+If anything stops, say: `Run tools.status and continue the game.`
+
+To use another model, change `MODEL` in `.claude/workflows/play-rounds.js` and `tools/review.py`, and `model:` in `.claude/agents/`.
 
 ## What makes it the same starting point
 
-- **The spec:** `CLAUDE.start.md`, unchanged.
-- **The data:** the spec pins commit `aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a` of `moderndive/olympicAthletes` and the SHA-256 of each file. If a hash does not match, stop.
-- **The environment:** `uv.lock`.
+- **Rules:** `CLAUDE.start.md`, unchanged.
+- **Data:** commit `aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a` of `moderndive/olympicAthletes`, checked by hash.
+- **Environment:** `uv.lock`.
+- **Theme, tools and prompts:** the files in `kit/`.
 - **No earlier rounds:** round 1 starts with an empty registry.
 
-Your agents write their own `src/`, `tools/` and data card from the spec, so those will differ in detail from the first run. So will the charts: agents are not deterministic, and each round builds on the one before.
+Your charts will still differ from ours: agents are not deterministic, and each round builds on earlier ones. That is the point of comparing runs. If you change anything, write it in `results/run_log.md`; it is then a variant, not a replay.
 
-To compare runs fairly, change nothing in the spec. If you do change something, such as the model, the palette or a rule, write it in `results/run_log.md`; it is then a variant, not a replay.
+To build the project yourself instead of using the kit, copy `CLAUDE.start.md` to an empty folder as `CLAUDE.md`, add `kit/palette-day.png`, and ask Claude Code to build it from §0.

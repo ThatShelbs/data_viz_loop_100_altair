@@ -1,0 +1,237 @@
+noc,name,continent,iso_numeric,lat,lon,note
+AFG,Afghanistan,Asia,004,33.9,67.7,
+AHO,Netherlands Antilles,Americas,,12.2,-69.0,Dissolved 2010; last competed 2008
+AIN,Individual Neutral Athletes,,,,,"Neutral athletes from Russia and Belarus, 2024-2026; not a country"
+ALB,Albania,Europe,008,41.2,20.2,
+ALG,Algeria,Africa,012,28.0,1.7,
+AND,Andorra,Europe,020,42.5,1.6,
+ANG,Angola,Africa,024,-11.2,17.9,
+ANT,Antigua and Barbuda,Americas,028,17.1,-61.8,
+ANZ,Australasia,Oceania,,-30.0,155.0,"Combined Australia and New Zealand team, 1908 and 1912"
+ARG,Argentina,Americas,032,-38.4,-63.6,
+ARM,Armenia,Europe,051,40.1,45.0,
+ARU,Aruba,Americas,533,12.5,-70.0,
+ASA,American Samoa,Oceania,016,-14.3,-170.7,
+AUS,Australia,Oceania,036,-25.3,133.8,
+AUT,Austria,Europe,040,47.5,14.5,
+AZE,Azerbaijan,Europe,031,40.1,47.6,
+BAH,Bahamas,Americas,044,24.7,-78.0,
+BAN,Bangladesh,Asia,050,23.7,90.4,
+BAR,Barbados,Americas,052,13.2,-59.5,
+BDI,Burundi,Africa,108,-3.4,29.9,
+BEL,Belgium,Europe,056,50.5,4.5,
+BEN,Benin,Africa,204,9.3,2.3,
+BER,Bermuda,Americas,060,32.3,-64.8,
+BHU,Bhutan,Asia,064,27.5,90.4,
+BIH,Bosnia and Herzegovina,Europe,070,43.9,17.7,
+BIZ,Belize,Americas,084,17.2,-88.5,
+BLR,Belarus,Europe,112,53.7,28.0,
+BOH,Bohemia,Europe,203,49.8,15.5,1900-1912; territory is in today's Czechia
+BOL,Bolivia,Americas,068,-16.3,-63.6,
+BOT,Botswana,Africa,072,-22.3,24.7,
+BRA,Brazil,Americas,076,-14.2,-51.9,
+BRN,Bahrain,Asia,048,26.0,50.5,
+BRU,Brunei,Asia,096,4.5,114.7,
+BUL,Bulgaria,Europe,100,42.7,25.5,
+BUR,Burkina Faso,Africa,854,12.2,-1.6,
+CAF,Central African Republic,Africa,140,6.6,20.9,
+CAM,Cambodia,Asia,116,12.6,105.0,
+CAN,Canada,Americas,124,56.1,-106.3,
+CAY,Cayman Islands,Americas,136,19.3,-81.3,
+CGO,Congo,Africa,178,-0.2,15.8,
+CHA,Chad,Africa,148,15.5,18.7,
+CHI,Chile,Americas,152,-35.7,-71.5,
+CHN,China,Asia,156,35.9,104.2,
+CIV,Ivory Coast,Africa,384,7.5,-5.5,
+CMR,Cameroon,Africa,120,5.4,12.4,
+COD,DR Congo,Africa,180,-4.0,21.8,
+COK,Cook Islands,Oceania,184,-21.2,-159.8,
+COL,Colombia,Americas,170,4.6,-74.3,
+COM,Comoros,Africa,174,-11.9,43.9,
+COR,Unified Korea,Asia,,38.0,127.5,"Joint women's ice hockey team, 2018"
+CPV,Cape Verde,Africa,132,15.1,-23.6,
+CRC,Costa Rica,Americas,188,9.7,-83.8,
+CRO,Croatia,Europe,191,45.1,15.2,
+CRT,Crete,Europe,300,35.2,24.9,1906 only; territory is in today's Greece
+CUB,Cuba,Americas,192,21.5,-77.8,
+CYP,Cyprus,Europe,196,35.1,33.4,
+CZE,Czechia,Europe,203,49.8,15.5,Competed as part of TCH until 1992
+DEN,Denmark,Europe,208,56.0,9.5,
+DJI,Djibouti,Africa,262,11.8,42.6,
+DMA,Dominica,Americas,212,15.4,-61.4,
+DOM,Dominican Republic,Americas,214,18.7,-70.2,
+ECU,Ecuador,Americas,218,-1.8,-78.2,
+EGY,Egypt,Africa,818,26.8,30.8,1960 is coded UAR
+EOR,Refugee Olympic Team,,,,,Code used from 2020; see also ROT. Not a country
+ERI,Eritrea,Africa,232,15.2,39.8,
+ESA,El Salvador,Americas,222,13.8,-88.9,
+ESP,Spain,Europe,724,40.5,-3.7,
+EST,Estonia,Europe,233,58.6,25.0,Competed as part of URS 1952-1988
+ETH,Ethiopia,Africa,231,9.1,40.5,
+EUN,Unified Team,Europe,,55.8,37.6,"Former Soviet republics, 1992 only. Point is Moscow"
+FIJ,Fiji,Oceania,242,-17.7,178.0,
+FIN,Finland,Europe,246,64.0,26.0,
+FRA,France,Europe,250,46.6,2.4,
+FRG,West Germany,Europe,276,50.7,8.5,1968-1988; now part of Germany
+FSM,Micronesia,Oceania,583,6.9,158.2,
+GAB,Gabon,Africa,266,-0.8,11.6,
+GAM,Gambia,Africa,270,13.4,-15.3,
+GBR,Great Britain,Europe,826,54.0,-2.5,
+GBS,Guinea-Bissau,Africa,624,11.8,-15.2,
+GDR,East Germany,Europe,276,52.2,12.9,1968-1988; now part of Germany
+GEO,Georgia,Europe,268,42.3,43.4,
+GEQ,Equatorial Guinea,Africa,226,1.7,10.3,
+GER,Germany,Europe,276,51.2,10.5,Includes the 1956-1964 United Team; split into FRG and GDR 1968-1988
+GHA,Ghana,Africa,288,7.9,-1.0,
+GRE,Greece,Europe,300,39.1,21.8,
+GRN,Grenada,Americas,308,12.1,-61.7,
+GUA,Guatemala,Americas,320,15.8,-90.2,
+GUI,Guinea,Africa,324,10.4,-10.9,
+GUM,Guam,Oceania,316,13.4,144.8,
+GUY,Guyana,Americas,328,4.9,-58.9,
+HAI,Haiti,Americas,332,19.0,-72.3,
+HKG,Hong Kong,Asia,344,22.3,114.2,
+HON,Honduras,Americas,340,15.2,-86.2,
+HUN,Hungary,Europe,348,47.2,19.5,
+INA,Indonesia,Asia,360,-2.5,118.0,
+IND,India,Asia,356,22.0,79.0,
+IOA,Independent Olympic Athletes,,,,,Athletes without a recognised NOC; not a country
+IRI,Iran,Asia,364,32.4,53.7,
+IRL,Ireland,Europe,372,53.4,-8.2,
+IRQ,Iraq,Asia,368,33.2,43.7,
+ISL,Iceland,Europe,352,65.0,-19.0,
+ISR,Israel,Europe,376,31.0,34.9,Member of Asian Games bodies until 1981
+ISV,US Virgin Islands,Americas,850,18.3,-64.9,
+ITA,Italy,Europe,380,42.8,12.6,
+IVB,British Virgin Islands,Americas,092,18.4,-64.6,
+JAM,Jamaica,Americas,388,18.1,-77.3,
+JOR,Jordan,Asia,400,31.3,36.5,
+JPN,Japan,Asia,392,36.2,138.3,
+KAZ,Kazakhstan,Asia,398,48.0,67.0,
+KEN,Kenya,Africa,404,0.2,37.9,
+KGZ,Kyrgyzstan,Asia,417,41.2,74.8,
+KIR,Kiribati,Oceania,296,1.4,173.0,
+KOR,South Korea,Asia,410,36.4,127.9,
+KOS,Kosovo,Europe,,42.6,20.9,No ISO 3166 numeric code; drawn on the basemap without an id
+KSA,Saudi Arabia,Asia,682,23.9,45.1,
+KUW,Kuwait,Asia,414,29.3,47.5,
+LAO,Laos,Asia,418,19.0,102.5,
+LAT,Latvia,Europe,428,56.9,24.6,Competed as part of URS 1952-1988
+LBA,Libya,Africa,434,26.3,17.2,
+LBN,Lebanon,Asia,422,33.9,35.9,Same country as LIB
+LBR,Liberia,Africa,430,6.4,-9.4,
+LCA,Saint Lucia,Americas,662,13.9,-61.0,
+LES,Lesotho,Africa,426,-29.6,28.2,
+LIB,Lebanon,Asia,422,33.9,35.9,Same country as LBN
+LIE,Liechtenstein,Europe,438,47.2,9.6,
+LTU,Lithuania,Europe,440,55.2,23.9,Competed as part of URS 1952-1988
+LUX,Luxembourg,Europe,442,49.8,6.1,
+MAD,Madagascar,Africa,450,-18.8,46.9,
+MAL,Malaya,Asia,458,4.0,102.0,1956 and 1960; now part of Malaysia
+MAR,Morocco,Africa,504,31.8,-7.1,
+MAS,Malaysia,Asia,458,4.2,102.0,
+MAW,Malawi,Africa,454,-13.3,34.3,
+MDA,Moldova,Europe,498,47.4,28.4,
+MDV,Maldives,Asia,462,3.2,73.2,
+MEX,Mexico,Americas,484,23.6,-102.6,
+MGL,Mongolia,Asia,496,46.9,103.8,
+MHL,Marshall Islands,Oceania,584,7.1,171.2,
+MKD,North Macedonia,Europe,807,41.6,21.7,
+MLI,Mali,Africa,466,17.6,-4.0,
+MLT,Malta,Europe,470,35.9,14.4,
+MNE,Montenegro,Europe,499,42.7,19.4,
+MON,Monaco,Europe,492,43.7,7.4,
+MOZ,Mozambique,Africa,508,-17.0,36.0,
+MRI,Mauritius,Africa,480,-20.3,57.6,
+MTN,Mauritania,Africa,478,21.0,-10.9,
+MYA,Myanmar,Asia,104,21.9,96.0,
+NAM,Namibia,Africa,516,-22.0,17.0,
+NBO,North Borneo,Asia,458,5.4,117.0,"1956 only; now Sabah, Malaysia"
+NCA,Nicaragua,Americas,558,12.9,-85.2,
+NED,Netherlands,Europe,528,52.2,5.5,
+NEP,Nepal,Asia,524,28.4,84.1,
+NFL,Newfoundland,Americas,124,48.5,-56.0,1904 only; now part of Canada
+NGR,Nigeria,Africa,566,9.1,8.7,
+NIG,Niger,Africa,562,17.6,8.1,
+NOR,Norway,Europe,578,61.0,9.0,
+NRU,Nauru,Oceania,520,-0.5,166.9,
+NZL,New Zealand,Oceania,554,-43.5,171.5,
+OMA,Oman,Asia,512,21.0,57.0,
+PAK,Pakistan,Asia,586,30.4,69.3,
+PAN,Panama,Americas,591,8.5,-80.1,
+PAR,Paraguay,Americas,600,-23.4,-58.4,
+PER,Peru,Americas,604,-9.2,-75.0,
+PHI,Philippines,Asia,608,16.0,121.2,
+PLE,Palestine,Asia,275,31.9,35.2,
+PLW,Palau,Oceania,585,7.5,134.6,
+PNG,Papua New Guinea,Oceania,598,-6.3,143.9,
+POL,Poland,Europe,616,51.9,19.1,
+POR,Portugal,Europe,620,39.6,-8.0,
+PRK,North Korea,Asia,408,40.0,127.0,
+PUR,Puerto Rico,Americas,630,18.2,-66.4,
+QAT,Qatar,Asia,634,25.3,51.2,
+RHO,Rhodesia,Africa,716,-19.0,29.2,1960 only; other Rhodesian entries are coded ZIM
+ROC,Russian Olympic Committee,Europe,643,61.5,105.3,"Russian athletes, 2018 (some rows still RUS), 2020 and 2022"
+ROT,Refugee Olympic Team,,,,,Code used in 2016; see also EOR. Not a country
+ROU,Romania,Europe,642,45.9,25.0,
+RSA,South Africa,Africa,710,-29.0,24.7,Excluded 1964-1988
+RUS,Russia,Europe,643,61.5,105.3,"1900-1912 and 1994-2018; see also URS, EUN, ROC, AIN"
+RWA,Rwanda,Africa,646,-1.9,29.9,
+SAA,Saar,Europe,276,49.4,7.0,1952 only; now part of Germany
+SAM,Samoa,Oceania,882,-13.8,-172.1,
+SCG,Serbia and Montenegro,Europe,,43.8,20.5,"1996-2006, including the Federal Republic of Yugoslavia; now SRB and MNE"
+SEN,Senegal,Africa,686,14.5,-14.5,
+SEY,Seychelles,Africa,690,-4.7,55.5,
+SGP,Singapore,Asia,702,1.4,103.8,IOC code is SIN; this dataset uses SGP
+SKN,Saint Kitts and Nevis,Americas,659,17.3,-62.7,
+SLE,Sierra Leone,Africa,694,8.5,-11.8,
+SLO,Slovenia,Europe,705,46.1,14.8,
+SMR,San Marino,Europe,674,43.9,12.5,
+SOL,Solomon Islands,Oceania,090,-9.6,160.2,
+SOM,Somalia,Africa,706,3.5,45.0,
+SRB,Serbia,Europe,688,44.0,20.9,See also YUG and SCG
+SRI,Sri Lanka,Asia,144,7.9,80.8,
+SSD,South Sudan,Africa,728,7.3,30.3,
+STP,Sao Tome and Principe,Africa,678,0.2,6.6,
+SUD,Sudan,Africa,729,15.5,30.0,
+SUI,Switzerland,Europe,756,46.8,8.2,
+SUR,Suriname,Americas,740,4.0,-56.0,
+SVK,Slovakia,Europe,703,48.7,19.7,Competed as part of TCH until 1992
+SWE,Sweden,Europe,752,62.0,15.0,
+SWZ,Eswatini,Africa,748,-26.5,31.5,
+SYR,Syria,Asia,760,34.8,39.0,
+TAN,Tanzania,Africa,834,-6.4,34.9,
+TCH,Czechoslovakia,Europe,,49.3,17.5,1920-1992; now CZE and SVK
+TGA,Tonga,Oceania,776,-21.2,-175.2,
+THA,Thailand,Asia,764,15.5,101.0,
+TJK,Tajikistan,Asia,762,38.9,71.3,
+TKM,Turkmenistan,Asia,795,39.0,59.6,
+TLS,Timor-Leste,Asia,626,-8.8,125.8,
+TOG,Togo,Africa,768,8.6,1.0,
+TPE,Chinese Taipei,Asia,158,23.7,121.0,
+TTO,Trinidad and Tobago,Americas,780,10.4,-61.3,
+TUN,Tunisia,Africa,788,33.9,9.5,
+TUR,Turkey,Europe,792,39.0,35.2,
+TUV,Tuvalu,Oceania,798,-8.5,179.2,
+UAE,United Arab Emirates,Asia,784,23.9,54.3,
+UAR,United Arab Republic,Africa,818,26.8,30.8,Egypt (with Syria in 1960)
+UGA,Uganda,Africa,800,1.4,32.3,
+UKR,Ukraine,Europe,804,48.4,31.2,Competed as part of URS 1952-1988
+UNK,Unknown,,,,,"1912 only; NOC not known, not a country"
+URS,Soviet Union,Europe,,55.8,37.6,1952-1988; now 15 countries. Point is Moscow
+URU,Uruguay,Americas,858,-32.5,-55.8,
+USA,United States,Americas,840,39.8,-98.6,
+UZB,Uzbekistan,Asia,860,41.4,64.0,
+VAN,Vanuatu,Oceania,548,-15.4,166.9,
+VEN,Venezuela,Americas,862,6.4,-66.6,
+VIE,Vietnam,Asia,704,14.5,108.2,
+VIN,Saint Vincent and the Grenadines,Americas,670,13.3,-61.2,
+VNM,South Vietnam,Asia,704,11.5,107.5,1952-1972; now Vietnam (VIE)
+WIF,West Indies Federation,Americas,,18.0,-76.8,"1960 only: Jamaica, Trinidad and Tobago, Barbados. Point is Kingston"
+YAR,North Yemen,Asia,887,15.4,44.2,1984-1988; now Yemen
+YEM,Yemen,Asia,887,15.6,47.6,
+YMD,South Yemen,Asia,887,14.5,48.0,1988; now Yemen
+YUG,Yugoslavia,Europe,,44.0,18.5,1920-1992; now several countries. The 1996-2002 teams are coded SCG
+ZAM,Zambia,Africa,894,-13.1,27.8,
+ZIM,Zimbabwe,Africa,716,-19.0,29.2,From 1928; 1960 is coded RHO
+MIX,Mixed team,,,,,Mixed-nation teams in early Games; medal_table only

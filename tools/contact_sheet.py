@@ -17,14 +17,17 @@ def font(size: int):
     return ImageFont.load_default(size)
 
 
-def build(only_last: bool = False) -> None:
+def build(only_round: int | None = None) -> None:
+    """All sheets, or just the one that holds only_round. A cell is fixed by the round number."""
     rows = read_csv(LEDGER)
     out = RESULTS / "contact"
     out.mkdir(parents=True, exist_ok=True)
-    pages = [rows[i : i + PER_SHEET] for i in range(0, len(rows), PER_SHEET)]
+    pages: dict[int, list[dict]] = {}
+    for row in rows:
+        pages.setdefault(max(int(row["round"]) - 1, 0) // PER_SHEET + 1, []).append(row)
     label_font = font(18)
-    for number, page in enumerate(pages, 1):
-        if only_last and number < len(pages):
+    for number, page in pages.items():
+        if only_round is not None and number != max(only_round - 1, 0) // PER_SHEET + 1:
             continue
         lines = -(-len(page) // COLUMNS)
         step = (CELL[0] + GAP, CELL[1] + LABEL + GAP)
