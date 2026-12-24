@@ -1,0 +1,83 @@
+{
+  "stages": [
+    {
+      "n": 1,
+      "athletes": 72496,
+      "rate": 15.6,
+      "returners": 21412,
+      "returner_rate": 21.2
+    },
+    {
+      "n": 2,
+      "athletes": 21412,
+      "rate": 21.7,
+      "returners": 6619,
+      "returner_rate": 29.7
+    },
+    {
+      "n": 3,
+      "athletes": 6619,
+      "rate": 24.7,
+      "returners": 1933,
+      "returner_rate": 34.7
+    },
+    {
+      "n": 4,
+      "athletes": 1933,
+      "rate": 24.9,
+      "returners": 580,
+      "returner_rate": 34.1
+    }
+  ],
+  "all_first": 15.6,
+  "returners_first": 21.2,
+  "returners_second": 21.7,
+  "share_from_who_returns": 91,
+  "gain_total": 6.1,
+  "gain_from_who_returns": 5.6,
+  "same_athlete_change": 0.5,
+  "same_athlete_change_ci95": [
+    -0.1,
+    1.1
+  ],
+  "return_pct_after_medal": 40.1,
+  "return_pct_after_no_medal": 27.6,
+  "by_group": {
+    "F": {
+      "all_first": 19.2,
+      "returners_first": 24.8,
+      "returners_second": 25.4,
+      "share_from_who_returns": 89
+    },
+    "M": {
+      "all_first": 14.6,
+      "returners_first": 20.1,
+      "returners_second": 20.6,
+      "share_from_who_returns": 92
+    },
+    "Summer": {
+      "all_first": 15.9,
+      "returners_first": 22.0,
+      "returners_second": 22.0,
+      "share_from_who_returns": 100
+    },
+    "Winter": {
+      "all_first": 13.5,
+      "returners_first": 17.2,
+      "returners_second": 20.2,
+      "share_from_who_returns": 55
+    },
+    "debut_1948_1972": {
+      "all_first": 15.1,
+      "returners_first": 21.2,
+      "returners_second": 22.1,
+      "share_from_who_returns": 88
+    },
+    "debut_1976_1996": {
+      "all_first": 16.0,
+      "returners_first": 21.1,
+      "returners_second": 21.4,
+      "share_from_who_returns": 94
+    }
+  }
+}

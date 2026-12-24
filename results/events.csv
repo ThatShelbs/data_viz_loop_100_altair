@@ -21,3 +21,17 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 3,1,claim,,,,2026-12-23T23:50:35
 2,1,qa,pass,,,2026-12-23T23:50:40
 2,1,accept,,,,2026-12-23T23:50:40
+5,1,start,,,2,2026-12-23T23:50:56
+6,1,start,,,2,2026-12-23T23:50:57
+3,1,submit,,,,2026-12-23T23:51:45
+5,1,claim,,,,2026-12-23T23:52:20
+3,1,qa,revise,labelling;clarity,,2026-12-23T23:52:35
+4,1,submit,,,,2026-12-23T23:52:35
+6,1,claim,,,,2026-12-23T23:52:44
+4,1,qa,revise,truth;labelling,,2026-12-23T23:53:24
+5,1,submit,,,,2026-12-23T23:54:11
+3,1,submit,,,,2026-12-23T23:54:57
+5,1,qa,revise,labelling;clarity;truth;craft,,2026-12-23T23:55:29
+4,1,submit,,,,2026-12-23T23:55:31
+3,1,qa,pass,,,2026-12-23T23:55:53
+3,1,accept,,,,2026-12-23T23:55:54

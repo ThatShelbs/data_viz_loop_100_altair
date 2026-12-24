@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): none yet.
+Named best prior insight by later competitors (votes): 001 (1).
 
-Named best prior chart by later competitors (votes): none yet.
+Named best prior chart by later competitors (votes): 001 (1).
 
-Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-to-whole 0, change over time 0, geospatial 0, flow and network 0, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
+Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-to-whole 0, change over time 1, geospatial 0, flow and network 0, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -20,4 +20,11 @@ Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-t
 - Family: uncertainty and statistics
 - Form: line + point + area band; one shared panel; x = height third within weight class, y = share of the sport's medals, two highlighted series over three context series with an even-share rule; competition-level bootstrap intervals
 - Insight: In the same weight class, the tallest third won 50% of taekwondo medals but 29% of weightlifting medals
+- Builds on: nothing
+
+## 003 Selection staircase (rise-and-carry path)
+
+- Family: change over time
+- Form: vertical arrow rules + sloped connector rules + dots; one path over career stage; each vertical arrow = change from filtering to returners, each connector = same athletes at next stage; cohort-conditional rates
+- Insight: Second-time Olympians win medals more often, but 91% of the gain is who comes back
 - Builds on: nothing
