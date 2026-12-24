@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (72), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (73), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (74), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (75), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -602,3 +602,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: points sorted by result around a zero line, one per analysis variant (48), over an aligned dot matrix marking which choice of season, medal, window, average and period made each variant; pale second series = home-Games boost under the same variants; yes-count column per choice
 - Insight: Does hosting the Olympics bring lasting medal gains? It depends how you ask: 29 ways say yes, 19 say no
 - Builds on: 1, 26, 38
+
+## 087 Horizon chart (folded two-year bands, one strip per sport)
+
+- Family: change over time
+- Form: filled area bands folded onto one thin strip per sport; x = Summer Games 1960-2016, value = mean age minus the sport's own 1976-80 mean, cut into 2-year slices overlaid on a shared zero baseline, darker = further from zero, blue older, grey younger; strips sorted by change; aligned then/now columns
+- Insight: By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older
+- Builds on: 3, 14
