@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (56), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (56), 001 (8), 002 (1), 047 (1).
 
-Named best prior chart by later competitors (votes): 001 (59), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (59), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 5, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -469,6 +469,13 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: nested area bands (10th-90th, 25th-75th percentile) around a median line; two side-by-side panels on one zero-based kg axis; x = Summer Games 1972-2016, y = body weight, rule segments mark the class limit where one exists; aligned row of band widths beneath; per-Games quantiles
 - Insight: Olympic wrestling limited its heaviest class to 120 kg; in 2004, 31 of 40 men were listed at exactly that
 - Builds on: 2, 7
+
+## 068 Sunburst (paired two-ring sunbursts)
+
+- Family: hierarchy
+- Form: arc segments in two concentric rings; two sunbursts side by side (smallest teams, largest teams); inner ring = sport, outer ring = event within sport, angle = share of the group's athletes, four events highlighted where they meet at 12 o'clock; hierarchical part-to-whole
+- Insight: A third of athletes from the tiniest Olympic teams enter one of four sprints; from the biggest, it is 1.5%
+- Builds on: 10
 
 ## 070 Origin-destination dot matrix (one dot per boxer, staircase)
 
