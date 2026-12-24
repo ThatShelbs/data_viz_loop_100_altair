@@ -16,3 +16,4 @@ Deviations, incidents and judgement calls, newest last. Times are local.
 ## The game
 
 - **Checkpoint:** the user approved the theme specimen on 2026-12-23 and asked for all 100 rounds, blind judging and agent 101 without stopping. `src/`, `data/` and `tools/` are frozen from this point.
+- **Usage figures:** `agent_duration_s` and `agent_tokens` come from the harness's completion notices. Its token count for a resumed agent is cumulative, so each revision is recorded as the increase over that agent's previous count.

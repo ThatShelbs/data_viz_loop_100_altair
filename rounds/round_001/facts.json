@@ -1,0 +1,198 @@
+{
+  "medals_total": 703,
+  "medals_1972": 36,
+  "teen_1972": 31,
+  "adult_1972": 5,
+  "medals_1992": 39,
+  "teen_1992": 22,
+  "adult_1992": 17,
+  "medals_1996": 39,
+  "teen_1996": 8,
+  "adult_1996": 31,
+  "medals_2024": 42,
+  "teen_2024": 5,
+  "adult_2024": 37,
+  "teen_medal_share_pct_1972": 86,
+  "teen_swimmer_share_pct_1972": 83,
+  "teen_medal_share_pct_1992": 56,
+  "teen_swimmer_share_pct_1992": 59,
+  "teen_medal_share_pct_1996": 21,
+  "teen_swimmer_share_pct_1996": 60,
+  "teen_medal_share_pct_2020": 31,
+  "teen_swimmer_share_pct_2020": 36,
+  "teen_medal_share_pct_2024": 12,
+  "teen_swimmer_share_pct_2024": 30,
+  "returning_medals_1972": 11,
+  "returning_medals_2024_at_least": 38,
+  "teen_medals_2020_as_recorded": 13,
+  "teen_medals_2020_if_one_year_older": 7,
+  "medals_2020": 42,
+  "distinct_teen_medallists_1972": 19,
+  "distinct_teen_medallists_2024": 2,
+  "teen_medal_pct_1976": 82,
+  "teen_medal_pct_1976_without_east_germany": 71,
+  "min_teen_medal_share_pct_1956_1980": 81.8,
+  "men_teen_medals_1972": 15,
+  "men_medals_1972": 36,
+  "men_teen_medals_2024": 6,
+  "men_medals_2024": 42,
+  "women_swimmers_age_unknown": 52,
+  "by_games": {
+    "1912": {
+      "medals": 3,
+      "teen_medals": 0,
+      "teen_medal_share_pct": 0.0,
+      "teen_swimmer_share_pct": 59.3
+    },
+    "1920": {
+      "medals": 6,
+      "teen_medals": 4,
+      "teen_medal_share_pct": 66.7,
+      "teen_swimmer_share_pct": 71.4
+    },
+    "1924": {
+      "medals": 12,
+      "teen_medals": 9,
+      "teen_medal_share_pct": 75.0,
+      "teen_swimmer_share_pct": 56.8
+    },
+    "1928": {
+      "medals": 12,
+      "teen_medals": 11,
+      "teen_medal_share_pct": 91.7,
+      "teen_swimmer_share_pct": 66.1
+    },
+    "1932": {
+      "medals": 12,
+      "teen_medals": 8,
+      "teen_medal_share_pct": 66.7,
+      "teen_swimmer_share_pct": 70.0
+    },
+    "1936": {
+      "medals": 12,
+      "teen_medals": 7,
+      "teen_medal_share_pct": 58.3,
+      "teen_swimmer_share_pct": 64.7
+    },
+    "1948": {
+      "medals": 12,
+      "teen_medals": 3,
+      "teen_medal_share_pct": 25.0,
+      "teen_swimmer_share_pct": 54.3
+    },
+    "1952": {
+      "medals": 12,
+      "teen_medals": 6,
+      "teen_medal_share_pct": 50.0,
+      "teen_swimmer_share_pct": 59.4
+    },
+    "1956": {
+      "medals": 15,
+      "teen_medals": 13,
+      "teen_medal_share_pct": 86.7,
+      "teen_swimmer_share_pct": 68.3
+    },
+    "1960": {
+      "medals": 15,
+      "teen_medals": 14,
+      "teen_medal_share_pct": 93.3,
+      "teen_swimmer_share_pct": 75.6
+    },
+    "1964": {
+      "medals": 18,
+      "teen_medals": 16,
+      "teen_medal_share_pct": 88.9,
+      "teen_swimmer_share_pct": 77.9
+    },
+    "1968": {
+      "medals": 36,
+      "teen_medals": 30,
+      "teen_medal_share_pct": 83.3,
+      "teen_swimmer_share_pct": 80.4
+    },
+    "1972": {
+      "medals": 36,
+      "teen_medals": 31,
+      "teen_medal_share_pct": 86.1,
+      "teen_swimmer_share_pct": 83.5
+    },
+    "1976": {
+      "medals": 33,
+      "teen_medals": 27,
+      "teen_medal_share_pct": 81.8,
+      "teen_swimmer_share_pct": 88.4
+    },
+    "1980": {
+      "medals": 33,
+      "teen_medals": 29,
+      "teen_medal_share_pct": 87.9,
+      "teen_swimmer_share_pct": 86.8
+    },
+    "1984": {
+      "medals": 36,
+      "teen_medals": 24,
+      "teen_medal_share_pct": 66.7,
+      "teen_swimmer_share_pct": 74.6
+    },
+    "1988": {
+      "medals": 40,
+      "teen_medals": 22,
+      "teen_medal_share_pct": 55.0,
+      "teen_swimmer_share_pct": 67.4
+    },
+    "1992": {
+      "medals": 39,
+      "teen_medals": 22,
+      "teen_medal_share_pct": 56.4,
+      "teen_swimmer_share_pct": 58.8
+    },
+    "1996": {
+      "medals": 39,
+      "teen_medals": 8,
+      "teen_medal_share_pct": 20.5,
+      "teen_swimmer_share_pct": 59.7
+    },
+    "2000": {
+      "medals": 40,
+      "teen_medals": 12,
+      "teen_medal_share_pct": 30.0,
+      "teen_swimmer_share_pct": 48.6
+    },
+    "2004": {
+      "medals": 40,
+      "teen_medals": 8,
+      "teen_medal_share_pct": 20.0,
+      "teen_swimmer_share_pct": 45.0
+    },
+    "2008": {
+      "medals": 39,
+      "teen_medals": 7,
+      "teen_medal_share_pct": 17.9,
+      "teen_swimmer_share_pct": 39.1
+    },
+    "2012": {
+      "medals": 39,
+      "teen_medals": 10,
+      "teen_medal_share_pct": 25.6,
+      "teen_swimmer_share_pct": 35.6
+    },
+    "2016": {
+      "medals": 40,
+      "teen_medals": 7,
+      "teen_medal_share_pct": 17.5,
+      "teen_swimmer_share_pct": 31.2
+    },
+    "2020": {
+      "medals": 42,
+      "teen_medals": 13,
+      "teen_medal_share_pct": 31.0,
+      "teen_swimmer_share_pct": 36.4
+    },
+    "2024": {
+      "medals": 42,
+      "teen_medals": 5,
+      "teen_medal_share_pct": 11.9,
+      "teen_swimmer_share_pct": 30.3
+    }
+  }
+}
