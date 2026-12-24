@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (16), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (17), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (21), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (22), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -182,6 +182,13 @@ Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-t
 - Form: three-step podium pictograms (rect steps of three heights) in an event-by-Games grid; steps filled when won by the same nation, full colour = one nation swept the podium; blank where the event was not held; shaded columns = Games with a two-entry limit
 - Insight: Olympic pool sweeps ended by rule: 34 when nations could enter three, none when limited to two
 - Builds on: nothing
+
+## 026 Bullet chart
+
+- Family: comparison
+- Form: horizontal rect bar per sport from zero with a vertical target tick; bar length = share of hosts' extra medals, tick = the sport's share of all medals (the benchmark); the part of a bar past its tick is solid; rows sorted by bar length
+- Insight: Boxing awards 6% of Olympic medals but supplies 14% of the extra ones hosts win at home
+- Builds on: 1
 
 ## 029 Node-link network diagram
 

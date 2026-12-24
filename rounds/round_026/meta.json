@@ -1,0 +1,16 @@
+{
+  "round": 26,
+  "chart_type": "Bullet chart",
+  "chart_family": "comparison",
+  "signature": "horizontal rect bar per sport from zero with a vertical target tick; bar length = share of hosts' extra medals, tick = the sport's share of all medals (the benchmark); the part of a bar past its tick is solid; rows sorted by bar length",
+  "insight_headline": "Boxing awards 6% of Olympic medals but supplies 14% of the extra ones hosts win at home",
+  "builds_on": [1],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It locates the home advantage in an unexpected sport and quantifies it, but with 15 hosts the ranking is less certain than round 3's finding, and the form is less striking than round 1's grid."},
+  "columns_used": ["id", "noc", "year", "season", "city", "sport", "event", "medal"],
+  "marks_used": ["rect", "rule", "text"],
+  "rows_plotted": 13,
+  "custom_layout": false,
+  "non_zero_axes": []
+}
