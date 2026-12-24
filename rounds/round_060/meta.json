@@ -1,0 +1,16 @@
+{
+  "round": 60,
+  "chart_type": "Funnel chart (centred narrowing stages)",
+  "chart_family": "part-to-whole",
+  "signature": "centred horizontal rect bars joined by tapering trapezoid areas, four nested stages top to bottom (one medal, two, three, all three colours), width = athletes remaining from a shared zero centre line, pass-through rate printed on each taper; aligned table beside it",
+  "insight_headline": "Only 1 in 41 Olympic medallists has won gold, silver and bronze",
+  "builds_on": [4, 39],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It is quicker to read and easier to share than either, but round 3's split of selection from improvement explains more."},
+  "columns_used": ["id", "year", "sport", "medal"],
+  "marks_used": ["rect", "area", "text", "rule"],
+  "rows_plotted": 10,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
