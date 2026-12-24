@@ -17,7 +17,7 @@ from tools.common import CHARTS, EVENTS, LEDGER, ROOT, SCRATCH, load_json, read_
 from tools.common import rejected_attempts, round_dir, write_csv
 from tools.validate_round import validate
 
-TRAILER = "Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"
+TRAILER = "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 
 
 def git(*args: str) -> None:
