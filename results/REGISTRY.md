@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (80), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (81), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (81), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (82), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 13, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 13, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -616,6 +616,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: filled area bands folded onto one thin strip per sport; x = Summer Games 1960-2016, value = mean age minus the sport's own 1976-80 mean, cut into 2-year slices overlaid on a shared zero baseline, darker = further from zero, blue older, grey younger; strips sorted by change; aligned then/now columns
 - Insight: By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older
 - Builds on: 3, 14
+
+## 088 Iceberg diagram (drawn berg sliced by area)
+
+- Family: part-to-whole
+- Form: filled polygon silhouette of an iceberg cut by horizontal lines into five slabs; slab area = share of Olympians by best outcome of a whole career, waterline at the medal/no-medal boundary, bracket joining the two one-Games slabs; computed equal-area cuts; aligned subgroup table
+- Insight: 60% of Olympians go to one Games and never win a medal
+- Builds on: 3, 60
 
 ## 089 Chain-link diagram (interlocking drawn links)
 

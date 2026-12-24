@@ -1,0 +1,16 @@
+{
+  "round": 88,
+  "chart_type": "Iceberg diagram (drawn berg sliced by area)",
+  "chart_family": "part-to-whole",
+  "signature": "filled polygon silhouette of an iceberg cut by horizontal lines into five slabs; slab area = share of Olympians by best outcome of a whole career, waterline at the medal/no-medal boundary, bracket joining the two one-Games slabs; computed equal-area cuts; aligned subgroup table",
+  "insight_headline": "60% of Olympians go to one Games and never win a medal",
+  "builds_on": [3, 60],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The picture reads faster than round 1's and the finding is about the typical Olympian, but it describes careers where round 3 explained a change."},
+  "columns_used": ["id", "year", "games", "sport", "event", "medal", "noc"],
+  "marks_used": ["line", "rect", "rule", "text"],
+  "rows_plotted": 5,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

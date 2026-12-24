@@ -1,0 +1,31 @@
+{
+  "athletes": 80921,
+  "count": {
+    "gold": 5945,
+    "silver_bronze": 9971,
+    "returned": 16134,
+    "once_several": 10626,
+    "once_one_event": 38245
+  },
+  "share_pct": {
+    "gold": 7.3,
+    "silver_bronze": 12.3,
+    "returned": 19.9,
+    "once_several": 13.1,
+    "once_one_event": 47.3
+  },
+  "once_no_medal_pct": 60.4,
+  "once_no_medal_count": 48871,
+  "any_medal_pct": 19.7,
+  "no_medal_pct": 80.3,
+  "once_no_medal_pct_by_group": {
+    "small": 76.9,
+    "large": 54.6,
+    "soviet": 34.0,
+    "d1948_1964": 63.5,
+    "d1968_1984": 62.6,
+    "d1988_2000": 56.4
+  },
+  "small_nations": 117,
+  "large_nations": 10
+}
