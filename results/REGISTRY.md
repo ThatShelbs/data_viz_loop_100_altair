@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (41), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (42), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (46), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (47), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -371,3 +371,10 @@ Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-t
 - Form: single horizontal rect bars from a shared zero, one per men's first name in descending count with one bar for all women ranked among them; aligned table of other Games beside it; counts of distinct athletes
 - Insight: At the 1908 Olympics, 86 men were named John; only 44 competitors were women
 - Builds on: 5
+
+## 054 Barcode plot (sorted outcome stripes)
+
+- Family: uncertainty and statistics
+- Form: thin full-height rect stripes, one per team, side by side in order of share of roster kept (rebuilt to intact), stripe filled if the team won a medal; two stacked barcodes split by last result, bracketed group rates beneath
+- Insight: Keeping an Olympic medal team together brought no clear edge: 59% won a medal again, against 67% of rebuilt teams
+- Builds on: 3

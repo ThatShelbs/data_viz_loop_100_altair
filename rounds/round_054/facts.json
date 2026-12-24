@@ -1,0 +1,262 @@
+{
+  "teams": 1043,
+  "medal_last_time": [
+    {
+      "group": "Rebuilt",
+      "won": 60,
+      "teams": 89,
+      "pct": 67
+    },
+    {
+      "group": "Mixed",
+      "won": 91,
+      "teams": 165,
+      "pct": 55
+    },
+    {
+      "group": "Mostly kept",
+      "won": 62,
+      "teams": 105,
+      "pct": 59
+    }
+  ],
+  "no_medal_last_time": [
+    {
+      "group": "Rebuilt",
+      "won": 33,
+      "teams": 169,
+      "pct": 20
+    },
+    {
+      "group": "Mixed",
+      "won": 60,
+      "teams": 343,
+      "pct": 17
+    },
+    {
+      "group": "Mostly kept",
+      "won": 41,
+      "teams": 172,
+      "pct": 24
+    }
+  ],
+  "medal_teams_with_a_next_games": 426,
+  "medal_teams_not_back_under_same_code": 67,
+  "medal_teams_not_back_pct": 16,
+  "medal_teams_back": 359,
+  "with_football_medal_last_time": [
+    {
+      "group": "Rebuilt",
+      "won": 75,
+      "teams": 115,
+      "pct": 65
+    },
+    {
+      "group": "Mixed",
+      "won": 98,
+      "teams": 174,
+      "pct": 56
+    },
+    {
+      "group": "Mostly kept",
+      "won": 65,
+      "teams": 110,
+      "pct": 59
+    }
+  ],
+  "all_medal_last_time_pct": 59,
+  "all_no_medal_last_time_pct": 20,
+  "kept_minus_rebuilt_points_ci95": {
+    "medal_last_time": [
+      -8,
+      -23,
+      6
+    ],
+    "no_medal_last_time": [
+      4,
+      -5,
+      13
+    ]
+  },
+  "median_share_kept_pct": {
+    "medal_last_time": 43,
+    "no_medal_last_time": 42
+  },
+  "gap_without_us_mens_basketball": [
+    -3,
+    -18,
+    11
+  ],
+  "half_cutoff_medal_last_time": {
+    "kept_half_or_more_pct": 61,
+    "kept_under_half_pct": 58
+  },
+  "quarter_cutoff_medal_last_time": {
+    "kept_a_quarter_or_less_pct": 67,
+    "kept_a_quarter_or_less_n": 64
+  },
+  "by_sport_medal_last_time": {
+    "Basketball": [
+      {
+        "group": "Rebuilt",
+        "won": 17,
+        "teams": 21,
+        "pct": 81
+      },
+      {
+        "group": "Mixed",
+        "won": 23,
+        "teams": 34,
+        "pct": 68
+      },
+      {
+        "group": "Mostly kept",
+        "won": 8,
+        "teams": 13,
+        "pct": 62
+      }
+    ],
+    "Handball": [
+      {
+        "group": "Rebuilt",
+        "won": 3,
+        "teams": 5,
+        "pct": 60
+      },
+      {
+        "group": "Mixed",
+        "won": 9,
+        "teams": 25,
+        "pct": 36
+      },
+      {
+        "group": "Mostly kept",
+        "won": 12,
+        "teams": 17,
+        "pct": 71
+      }
+    ],
+    "Hockey": [
+      {
+        "group": "Rebuilt",
+        "won": 10,
+        "teams": 16,
+        "pct": 62
+      },
+      {
+        "group": "Mixed",
+        "won": 15,
+        "teams": 30,
+        "pct": 50
+      },
+      {
+        "group": "Mostly kept",
+        "won": 12,
+        "teams": 23,
+        "pct": 52
+      }
+    ],
+    "Ice Hockey": [
+      {
+        "group": "Rebuilt",
+        "won": 11,
+        "teams": 23,
+        "pct": 48
+      },
+      {
+        "group": "Mixed",
+        "won": 15,
+        "teams": 26,
+        "pct": 58
+      },
+      {
+        "group": "Mostly kept",
+        "won": 7,
+        "teams": 10,
+        "pct": 70
+      }
+    ],
+    "Volleyball": [
+      {
+        "group": "Rebuilt",
+        "won": 12,
+        "teams": 14,
+        "pct": 86
+      },
+      {
+        "group": "Mixed",
+        "won": 18,
+        "teams": 35,
+        "pct": 51
+      },
+      {
+        "group": "Mostly kept",
+        "won": 8,
+        "teams": 13,
+        "pct": 62
+      }
+    ],
+    "Water Polo": [
+      {
+        "group": "Rebuilt",
+        "won": 7,
+        "teams": 10,
+        "pct": 70
+      },
+      {
+        "group": "Mixed",
+        "won": 11,
+        "teams": 15,
+        "pct": 73
+      },
+      {
+        "group": "Mostly kept",
+        "won": 15,
+        "teams": 29,
+        "pct": 52
+      }
+    ]
+  },
+  "by_era_medal_last_time": {
+    "to_1980": [
+      {
+        "group": "Rebuilt",
+        "won": 32,
+        "teams": 43,
+        "pct": 74
+      },
+      {
+        "group": "Mixed",
+        "won": 28,
+        "teams": 44,
+        "pct": 64
+      },
+      {
+        "group": "Mostly kept",
+        "won": 22,
+        "teams": 32,
+        "pct": 69
+      }
+    ],
+    "from_1984": [
+      {
+        "group": "Rebuilt",
+        "won": 28,
+        "teams": 46,
+        "pct": 61
+      },
+      {
+        "group": "Mixed",
+        "won": 63,
+        "teams": 121,
+        "pct": 52
+      },
+      {
+        "group": "Mostly kept",
+        "won": 40,
+        "teams": 73,
+        "pct": 55
+      }
+    ]
+  }
+}
