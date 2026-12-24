@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (71), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (72), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (73), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (74), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 7, unit and pictorial 10, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -574,6 +574,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: horizontal rect segments stacked outward in both directions from a shared zero line, four ordered categories summing to 100% per row; rows = nations ordered by height against rivals in the same event, left = share of medals in shorter people's events, right = taller; three groups of rows with pooled share beside each
 - Insight: The 19 nations tallest for their events win 53% of their medals in tall people's events; the 19 shortest, 26%
 - Builds on: 2, 45
+
+## 082 Volcano plot (size of gap against strength of evidence)
+
+- Family: uncertainty and statistics
+- Form: two side-by-side panels, one dot per individual event; x = medallists' mean height minus other entrants' in cm, zero in the middle, y = strength of evidence (gap divided by its standard error) from 0, dots form a V; dashed cut-off splits clear from unclear events; second panel adjusts for national height, rings = events that drop out
+- Insight: Medallists were clearly taller than their rivals in 60 of 186 Olympic events; allow for nationality, and it is 40
+- Builds on: 2
 
 ## 083 Parliament chart (paired hemicycles, one seat per gold)
 
