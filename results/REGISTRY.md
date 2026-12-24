@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (81), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (82), 001 (8), 047 (2), 002 (1), 026 (1).
 
 Named best prior chart by later competitors (votes): 001 (82), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 13, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 14, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -672,3 +672,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: filled irregular polygon cells packed inside two equal-scale circles on a computed power diagram; circle and cell area = medals; left circle split by sport (Finland), right circle split by nation (Africa); cells coloured Summer or Winter; aligned era table beside them; counts
 - Insight: Finland has won more Olympic medals than all of Africa, 490 to 479
 - Builds on: 16
+
+## 097 Graveyard pictogram (rows of drawn headstones)
+
+- Family: unit and pictorial
+- Form: custom drawn headstone shapes standing in rows on ground lines, one stone per dropped Olympic event with its last year carved on it; two plots of equal stone size (held once, held more than once), so plot area = number of events; a front row of large named stones; counts of event lifespans
+- Insight: Of the 277 events the Summer Olympics had dropped by 2016, 169 were held only once
+- Builds on: 1, 73
