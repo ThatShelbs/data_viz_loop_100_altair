@@ -1,0 +1,19 @@
+Recreate a seat plan: three Olympic men's rowing eights seen from above, one per Games, with a circle for each crew member sized by body weight.
+
+**Data.** Read the olympics parquet and drop exact duplicate rows. Keep sport Rowing, events containing "Coxed Eights", years 1960 to 2016. A crew is one sex, year and noc. Keep crews with exactly nine distinct ids and nine recorded weights. Rank the nine by weight, ties in file order; the lightest is the cox, the others are rowers 1 (lightest) to 8 (heaviest). Drop a crew if rower 1 is less than 5 kg heavier than the cox. For men, average the weight at each rank across crews within 1960, 1988 and 2016 (12, 10 and 7 crews). Whole crew = cox mean plus the eight rower means. Rower average = mean of the eight rower means. Gains are 2016 minus 1960, unrounded. For the notes: the mean weight of male Summer athletes outside rowing (one row per athlete per Games), 2016 minus 1960; and women's mean rower and cox weights pooled over people for 1976-84 and 2008-16, with the same crew rules.
+
+**Canvas.** One layered panel 1,320 by 640 px in pixel coordinates, y downward, no axes, no gridlines. White background, Slipstream theme.
+
+**Boats.** Centre lines at y = 130 (1960), 330 (1988), 530 (2016). Each hull is a filled mist area centred on x = 556 with half-length 440; half-width is 50 times (1 minus the absolute value of t to the seventh power), t running from -1 to 1 along the hull.
+
+**Crew.** Cox at x = 190; eight rowers from x = 284, 87 px apart. Left to right the rower ranks are 2, 4, 6, 8, 7, 5, 3, 1, so the heaviest sits amidships. Circle area is 56 square px per kg. First draw every circle at its full weight in sky. On top draw a circle at the smaller of its own weight and the 1960 mean for the same rank: ink for the cox, blue for rowers. A sky rim remains where weight was added. Print the mean weight, rounded to a whole kg, in the centre in white bold 19 px.
+
+**Oars.** One per rower, behind the hull, alternating sides: the first rower's points down, the next up, and so on. Slate line 2 px wide from 36 to 82 px off the centre line, with the last 16 px drawn 8 px wide as the blade.
+
+**Text in the panel.** At y = 22, bold 16 px: "Cox" centred over the cox in ink, "Eight rowers" centred over the rowers in blue, "Whole crew" left-aligned at x = 1040 in ink. At x = 0 beside each boat: the year in bold 24 px ink, 8 px above the centre line, and under it, 13 px slate, "12 crews", "10 crews", "7 crews". At x = 1040, 12 px above each centre line, bold 28 px ink: "697 kg", "761 kg", "817 kg". Below each, 17 px under the centre line, 13 px slate: "Rowers average 80 kg, cox 53 kg", "Rowers average 89 kg, cox 52 kg", "Rowers average 95 kg, cox 55 kg". At x = 1040, y = 575, bold 13 px blue: "Since 1960: rowers +15 kg each, cox +1 kg". At x = 150, y = 625, bold 13 px ink: "6 of 7 coxes in 2016 were listed at exactly 55 kg".
+
+**Title, two lines.** "Olympic men's rowing eights weighed 120 kg more in 2016 than in 1960." / "The cox, who steers and does not row, added just 1 kg of it"
+
+**Subtitle, two lines.** "Average crew at three Summer Games, 28 years apart, seen from above. Circle area and number show body weight in kg." / "Pale blue rims show weight added since 1960 by the same place in the crew's weight order."
+
+**Notes, three lines above the standard source line.** "Seats are not recorded: rowers are averaged by weight order within their crew and drawn with the heaviest in the middle. The cox is taken as the clear lightest of the nine." / "Only crews with nine people and all nine weights recorded are used. Other male Summer Olympians gained 6 kg on average from 1960 to 2016. Gains are worked out before rounding." / "Women's eights, first held in 1976, went the other way: rowers averaged 74 kg in 1976-84 and 75 kg in 2008-16, while coxes went from 44 to 51 kg."
