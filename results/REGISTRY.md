@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (65), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (66), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (68), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (69), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 12, geospatial 6, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 12, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -525,6 +525,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: tapered trail marks with a round head in one plane; one comet per sport, tail = men, head = women; x = entries (square-root scale from 0), y = medals per 100 entries from 0; men-only sports as plain dots; aligned side strip with two aggregate comets, one rising, one falling (Simpson reversal)
 - Insight: Women had better medal odds than men in all 12 Olympic sports with individual events for both, but worse overall
 - Builds on: 5, 12
+
+## 075 Voronoi map (world divided by nearest host city)
+
+- Family: geospatial
+- Form: geoshape Voronoi cells on a globe-true tessellation over a world basemap + one dot per nation; each cell = all places closer to one Summer host city than to any other, one cell highlighted; Europe enlarged in a second map; aligned continent table; great-circle nearest neighbour
+- Insight: Africa has never hosted the Summer Olympics; for 33 of its 54 nations, the nearest host is Athens
+- Builds on: 38
 
 ## 076 Tile grid map (one equal square per nation)
 
