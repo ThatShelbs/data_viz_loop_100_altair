@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (50), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (51), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (54), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (55), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 8, change over time 8, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 5, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 8, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -434,3 +434,10 @@ Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-t
 - Form: thick curved line arcs on a circular 12-month dial; one arc per Games, angle = opening to closing ceremony day of the year, distance from centre = year of the Games, July-August wedge shaded; Summer and Winter in two colours; aligned count per era beside it
 - Insight: Six of the nine Summer Olympics in 1956-1988 strayed outside July and August; only one of nine has since
 - Builds on: nothing
+
+## 064 Shift function (change at every percentile)
+
+- Family: distribution
+- Form: line over shaded area from a zero line; two side-by-side panels (men, women); x = percentile of body weight from lightest to heaviest, y = kg gained at that percentile between two eras; dashed counterfactual line with the sport mix held fixed; aligned then/now weights beneath; quantile differences
+- Insight: In 44 years, the heavy end of the men's Olympic field gained 10 kg; the light end, only 2 kg
+- Builds on: 2, 7, 40

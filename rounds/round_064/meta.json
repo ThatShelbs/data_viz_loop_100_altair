@@ -1,0 +1,16 @@
+{
+  "round": 64,
+  "chart_type": "Shift function (change at every percentile)",
+  "chart_family": "distribution",
+  "signature": "line over shaded area from a zero line; two side-by-side panels (men, women); x = percentile of body weight from lightest to heaviest, y = kg gained at that percentile between two eras; dashed counterfactual line with the sport mix held fixed; aligned then/now weights beneath; quantile differences",
+  "insight_headline": "In 44 years, the heavy end of the men's Olympic field gained 10 kg; the light end, only 2 kg",
+  "builds_on": [2, 7, 40],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It corrects a common belief and tests the obvious explanation in one clean picture, but round 3 still has the bigger surprise."},
+  "columns_used": ["id", "sex", "weight", "year", "season", "sport"],
+  "marks_used": ["area", "line", "point", "rule", "text"],
+  "rows_plotted": 182,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

@@ -1,0 +1,120 @@
+{
+  "years_apart": 44,
+  "coverage_2020_2024_pct": 37,
+  "men": {
+    "n_then": 19346,
+    "n_now": 24155,
+    "coverage_then_pct": 97,
+    "coverage_now_pct": 98,
+    "table": {
+      "10": {
+        "then": 59.3,
+        "now": 61.6,
+        "gain": 2.3,
+        "same": 1.7
+      },
+      "25": {
+        "then": 66.1,
+        "now": 69.3,
+        "gain": 3.2,
+        "same": 2.7
+      },
+      "50": {
+        "then": 73.3,
+        "now": 77.9,
+        "gain": 4.6,
+        "same": 4.0
+      },
+      "75": {
+        "then": 81.2,
+        "now": 88.4,
+        "gain": 7.2,
+        "same": 7.1
+      },
+      "90": {
+        "then": 89.0,
+        "now": 98.7,
+        "gain": 9.7,
+        "same": 9.9
+      }
+    },
+    "gain_pct_p10": 3.9,
+    "gain_pct_p90": 10.9,
+    "ci95": {
+      "light": [
+        1.9,
+        2.7
+      ],
+      "heavy": [
+        9.2,
+        10.1
+      ],
+      "difference": [
+        6.8,
+        7.9
+      ]
+    },
+    "sports_with_100_each": 22,
+    "sports_where_heavy_end_gained_more": 18,
+    "share_100kg_then_pct": 3.4,
+    "share_100kg_now_pct": 9.6
+  },
+  "women": {
+    "n_then": 3040,
+    "n_now": 18347,
+    "coverage_then_pct": 97,
+    "coverage_now_pct": 99,
+    "table": {
+      "10": {
+        "then": 50.0,
+        "now": 50.2,
+        "gain": 0.1,
+        "same": -2.2
+      },
+      "25": {
+        "then": 53.9,
+        "now": 55.3,
+        "gain": 1.4,
+        "same": -0.8
+      },
+      "50": {
+        "then": 58.9,
+        "now": 61.4,
+        "gain": 2.5,
+        "same": 0.7
+      },
+      "75": {
+        "then": 64.3,
+        "now": 68.6,
+        "gain": 4.3,
+        "same": 1.7
+      },
+      "90": {
+        "then": 70.3,
+        "now": 75.9,
+        "gain": 5.6,
+        "same": 2.9
+      }
+    },
+    "gain_pct_p10": 0.3,
+    "gain_pct_p90": 8.0,
+    "ci95": {
+      "light": [
+        -0.2,
+        0.5
+      ],
+      "heavy": [
+        4.8,
+        6.1
+      ],
+      "difference": [
+        4.6,
+        6.0
+      ]
+    },
+    "sports_with_100_each": 7,
+    "sports_where_heavy_end_gained_more": 7,
+    "share_100kg_then_pct": 0.2,
+    "share_100kg_now_pct": 1.1
+  }
+}
