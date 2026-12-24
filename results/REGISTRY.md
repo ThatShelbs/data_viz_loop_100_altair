@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (8), 003 (6), 002 (1).
+Named best prior insight by later competitors (votes): 001 (8), 003 (7), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (12), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (13), 002 (2), 006 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 2, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -104,6 +104,13 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Family: distribution
 - Form: overlapping filled area ridges, one per Summer Games stacked down the page in time order; x = age from 0, ridge height = share of women gymnasts at that age, ages 15 and under in a darker fill, white edge between ridges, median marker on each ridge
 - Insight: Women's Olympic gymnastics got five years younger from 1964 to 1980, and by 2024 was five years older again
+- Builds on: nothing
+
+## 015 Chord diagram
+
+- Family: flow and network
+- Form: filled ribbons inside a circle of rim arcs; nodes = national teams grouped by state family, ribbon width = athletes changing from one team to another, two colours split state changes from personal switches; computed circular layout
+- Insight: About 3 in 4 Olympic flag changes happened because the country changed, not the athlete
 - Builds on: nothing
 
 ## 016 Paired proportional-symbol maps
