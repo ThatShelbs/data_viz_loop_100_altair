@@ -1,0 +1,16 @@
+{
+  "round": 33,
+  "chart_type": "Hexbin map (labelled hexagonal tiling of a two-variable plane)",
+  "chart_family": "distribution",
+  "signature": "hexagon cells on a computed hexagonal binning; two panels (men, women), x = weight vs average, y = height vs average, both crossing at 0; colour = share of the cell's athletes in its most common sport, sport name and share printed in each cell; outlined average and extreme groups",
+  "insight_headline": "Guessing an Olympian's sport from body size works 58% of the time for extreme builds, 16% for average builds",
+  "builds_on": [2, 20],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "Readers can find their own build on the map, and it measures how much body size reveals about an athlete's sport."},
+  "columns_used": ["id", "sex", "height", "weight", "year", "season", "sport", "event"],
+  "marks_used": ["point", "rule", "text"],
+  "rows_plotted": 140,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

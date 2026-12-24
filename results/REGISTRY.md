@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (21), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (22), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (26), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (27), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -224,6 +224,13 @@ Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-t
 - Form: equal points on concentric circles forming one ring; one dot per Olympic champion, angular sector and colour = which of their Games brought the first gold, so sector size = share of champions; aligned table of the chance per attempt beside it
 - Insight: 72% of Olympic champions won gold at their very first Games
 - Builds on: 3, 4
+
+## 033 Hexbin map (labelled hexagonal tiling of a two-variable plane)
+
+- Family: distribution
+- Form: hexagon cells on a computed hexagonal binning; two panels (men, women), x = weight vs average, y = height vs average, both crossing at 0; colour = share of the cell's athletes in its most common sport, sport name and share printed in each cell; outlined average and extreme groups
+- Insight: Guessing an Olympian's sport from body size works 58% of the time for extreme builds, 16% for average builds
+- Builds on: 2, 20
 
 ## 035 Stepped area small multiples (rising ceiling)
 
