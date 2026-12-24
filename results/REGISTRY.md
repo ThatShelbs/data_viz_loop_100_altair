@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (12), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (13), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (18), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (19), 002 (2), 006 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 3, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -168,3 +168,10 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Form: floating rect columns + connector rules; x = sports in two ordered groups, each column starts where the last ended, bridging a start total to an end total on one zero-based gold-medal scale; era-to-era change
 - Insight: Britain's Summer Olympic golds jumped from 21 to 95, and 72% of the rise came in sports done sitting down
 - Builds on: 11
+
+## 025 Podium glyph matrix
+
+- Family: unit and pictorial
+- Form: three-step podium pictograms (rect steps of three heights) in an event-by-Games grid; steps filled when won by the same nation, full colour = one nation swept the podium; blank where the event was not held; shaded columns = Games with a two-entry limit
+- Insight: Olympic pool sweeps ended by rule: 34 when nations could enter three, none when limited to two
+- Builds on: nothing
