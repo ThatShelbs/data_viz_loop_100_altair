@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (5), 003 (3), 002 (1).
+Named best prior insight by later competitors (votes): 001 (6), 003 (3), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (7), 002 (2).
+Named best prior chart by later competitors (votes): 001 (8), 002 (2).
 
-Families so far: comparison 1, ranking 0, distribution 1, relationship 2, part-to-whole 1, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 2, ranking 0, distribution 1, relationship 2, part-to-whole 1, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -76,6 +76,13 @@ Families so far: comparison 1, ranking 0, distribution 1, relationship 2, part-t
 - Family: distribution
 - Form: area + line; x = cumulative share of teams ranked smallest to largest, y = cumulative share of athletes and of medals, two bowed curves below a 45-degree equality diagonal, gap shaded
 - Insight: Half of Summer Olympic teams brought ten athletes or fewer, and together they won 25 of 4,743 medals
+- Builds on: nothing
+
+## 011 Paired stacked columns
+
+- Family: comparison
+- Form: stacked rect columns; two side-by-side panels on one shared zero-based y scale; x = Summer Games, y = medals, one tile per country stacked in each column; before and after columns at full strength, other Games faded
+- Insight: The Soviet Union broke up and kept its medal haul; Germany united and lost 70% of its
 - Builds on: nothing
 
 ## 012 Marimekko (variable-width mosaic)
