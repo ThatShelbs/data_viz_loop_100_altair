@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Source and prepared data are hashed: never touch their bytes
+data/** -text
+starting_point/** -text
