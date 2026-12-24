@@ -1,0 +1,16 @@
+{
+  "round": 56,
+  "chart_type": "Radar chart (paired spider webs against a circle)",
+  "chart_family": "comparison",
+  "signature": "closed line polygon over radial spokes from a shared zero centre; two radars (decathlon, heptathlon), one spoke per component event in competition order, radius = mean body weight of that event's specialists in kg, combined-event athlete drawn as a constant-radius circle; group means",
+  "insight_headline": "Olympic decathletes weigh almost exactly the average of their ten specialists, yet even the closest average about 7 kg lighter",
+  "builds_on": [2, 7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The match is a surprise that is quick to retell and the round form suits ten events, but round 3 explains more and round 1 is easier to read precisely."},
+  "columns_used": ["id", "games", "year", "season", "sport", "event", "weight"],
+  "marks_used": ["line", "rule", "circle", "text"],
+  "rows_plotted": 19,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

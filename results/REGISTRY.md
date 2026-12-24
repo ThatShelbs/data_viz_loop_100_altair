@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (44), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (45), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (48), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (49), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 4, ranking 3, distribution 8, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -378,6 +378,13 @@ Families so far: comparison 4, ranking 3, distribution 8, relationship 3, part-t
 - Form: thin full-height rect stripes, one per team, side by side in order of share of roster kept (rebuilt to intact), stripe filled if the team won a medal; two stacked barcodes split by last result, bracketed group rates beneath
 - Insight: Keeping an Olympic medal team together brought no clear edge: 59% won a medal again, against 67% of rebuilt teams
 - Builds on: 3
+
+## 056 Radar chart (paired spider webs against a circle)
+
+- Family: comparison
+- Form: closed line polygon over radial spokes from a shared zero centre; two radars (decathlon, heptathlon), one spoke per component event in competition order, radius = mean body weight of that event's specialists in kg, combined-event athlete drawn as a constant-radius circle; group means
+- Insight: Olympic decathletes weigh almost exactly the average of their ten specialists, yet even the closest average about 7 kg lighter
+- Builds on: 2, 7
 
 ## 057 Back-to-back stem-and-leaf plot
 
