@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (6), 003 (3), 002 (1).
+Named best prior insight by later competitors (votes): 001 (7), 003 (3), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (8), 002 (2).
+Named best prior chart by later competitors (votes): 001 (8), 002 (2), 006 (1).
 
-Families so far: comparison 2, ranking 0, distribution 1, relationship 2, part-to-whole 1, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -91,3 +91,10 @@ Families so far: comparison 2, ranking 0, distribution 1, relationship 2, part-t
 - Form: rect tiles on a computed layout; one full-width row per nation, row thickness = medals won, horizontal split = women's vs men's share, common reference line at the programme-wide women's share, so area past the line = surplus medals
 - Insight: Women won 59% of China's Olympic medals, though only 43% of medals were in women's events
 - Builds on: 5
+
+## 014 Ridgeline plot
+
+- Family: distribution
+- Form: overlapping filled area ridges, one per Summer Games stacked down the page in time order; x = age from 0, ridge height = share of women gymnasts at that age, ages 15 and under in a darker fill, white edge between ridges, median marker on each ridge
+- Insight: Women's Olympic gymnastics got five years younger from 1964 to 1980, and by 2024 was five years older again
+- Builds on: nothing
