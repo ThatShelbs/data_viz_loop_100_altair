@@ -1,0 +1,16 @@
+{
+  "round": 90,
+  "chart_type": "Boat plan (crew seating diagram seen from above)",
+  "chart_family": "unit and pictorial",
+  "signature": "two drawn rowing hulls with oars, nine seats each; seat disc area = mean body weight, number in the disc = share of crews in which that crew member is the oldest, coxswain seat highlighted, rowers seated lightest to heaviest; aligned rows of age and weight under the seats; within-crew ranking",
+  "insight_headline": "The coxswain, the lightest person in an Olympic rowing eight, is the oldest aboard 31% of the time",
+  "builds_on": [3],
+  "best_prior_insight": 3,
+  "best_prior_chart": 47,
+  "claims_to_beat_them": {"value": true, "why": "It finds a surprising pattern inside a single boat, sets it against chance, shows it holds among first-timers and returners alike, and draws the boat itself; round 3 covers far more athletes."},
+  "columns_used": ["id", "name", "sex", "age", "height", "weight", "team", "year", "season", "sport", "event"],
+  "marks_used": ["area", "circle", "rule", "text"],
+  "rows_plotted": 18,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

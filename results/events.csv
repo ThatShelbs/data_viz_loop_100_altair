@@ -695,3 +695,12 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 88,1,qa,reject,duplicate_chart;labelling,,2026-12-24T01:30:24
 86,1,qa,pass,,,2026-12-24T01:30:24
 86,1,accept,,,,2026-12-24T01:30:25
+89,1,qa,revise,truth,,2026-12-24T01:30:26
+95,1,start,,,87,2026-12-24T01:30:29
+88,2,start,,,87,2026-12-24T01:30:33
+90,1,submit,,,,2026-12-24T01:30:36
+92,1,claim,,,,2026-12-24T01:30:47
+92,1,submit,,,,2026-12-24T01:30:54
+89,1,submit,,,,2026-12-24T01:31:00
+90,1,qa,pass,,,2026-12-24T01:31:07
+90,1,accept,,,,2026-12-24T01:31:07

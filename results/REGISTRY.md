@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (74), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (75), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (76), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (76), 002 (2), 044 (2), 047 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 11, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -616,3 +616,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: filled area bands folded onto one thin strip per sport; x = Summer Games 1960-2016, value = mean age minus the sport's own 1976-80 mean, cut into 2-year slices overlaid on a shared zero baseline, darker = further from zero, blue older, grey younger; strips sorted by change; aligned then/now columns
 - Insight: By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older
 - Builds on: 3, 14
+
+## 090 Boat plan (crew seating diagram seen from above)
+
+- Family: unit and pictorial
+- Form: two drawn rowing hulls with oars, nine seats each; seat disc area = mean body weight, number in the disc = share of crews in which that crew member is the oldest, coxswain seat highlighted, rowers seated lightest to heaviest; aligned rows of age and weight under the seats; within-crew ranking
+- Insight: The coxswain, the lightest person in an Olympic rowing eight, is the oldest aboard 31% of the time
+- Builds on: 3

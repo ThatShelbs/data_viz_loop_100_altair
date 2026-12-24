@@ -1,0 +1,214 @@
+{
+  "period_1988_2016": {
+    "crews": 110,
+    "cox_oldest_pct": 31.0,
+    "cox_oldest_or_tied_crews": 40,
+    "cox_oldest_alone_crews": 30,
+    "cox_age": 29.7,
+    "rower_age": 26.0,
+    "age_gap": 3.7,
+    "cox_weight": 51.5,
+    "rower_weight": 84.5
+  },
+  "period_1960_1984": {
+    "crews": 84,
+    "cox_oldest_pct": 25.8,
+    "cox_oldest_or_tied_crews": 24,
+    "cox_oldest_alone_crews": 20,
+    "cox_age": 25.0,
+    "rower_age": 23.8,
+    "age_gap": 1.2,
+    "cox_weight": 50.7,
+    "rower_weight": 83.4
+  },
+  "chance_pct": 11.1,
+  "times_chance": 2.8,
+  "crews_entered_1988_2016": 133,
+  "different_coxswains": 78,
+  "cox_oldest_pct_each_coxswain_once": 24.6,
+  "returning_cox": {
+    "crews": 48,
+    "oldest_pct": 54.9
+  },
+  "first_time_cox": {
+    "crews": 62,
+    "oldest_pct": 12.6
+  },
+  "returning_rowers": {
+    "rowers": 305,
+    "oldest_pct": 18.8
+  },
+  "first_time_rowers": {
+    "rowers": 575,
+    "oldest_pct": 3.2
+  },
+  "coxswain_times_rower": {
+    "first_time": 3.9,
+    "returning": 2.9
+  },
+  "returning_share_pct": {
+    "coxswains": 43.6,
+    "rowers": 34.7
+  },
+  "returning_age": {
+    "coxswains": 34.0,
+    "rowers": 29.2
+  },
+  "most_games_by_one_coxswain": 6,
+  "women": {
+    "crews": 50,
+    "cox_oldest_pct": 33.5,
+    "cox_oldest_or_tied_crews": 19,
+    "cox_oldest_alone_crews": 15,
+    "cox_age": 30.1,
+    "rower_age": 25.9,
+    "age_gap": 4.2,
+    "cox_weight": 48.9,
+    "rower_weight": 74.8
+  },
+  "men": {
+    "crews": 60,
+    "cox_oldest_pct": 28.9,
+    "cox_oldest_or_tied_crews": 21,
+    "cox_oldest_alone_crews": 15,
+    "cox_age": 29.3,
+    "rower_age": 26.0,
+    "age_gap": 3.3,
+    "cox_weight": 53.6,
+    "rower_weight": 92.7
+  },
+  "oldest_coxswain": {
+    "name": "Lesley Allison Thompson-Willie",
+    "age": 56,
+    "year": 2016,
+    "rowers_mean_age": 25.4
+  },
+  "seats": [
+    {
+      "sex": "F",
+      "seat": "Coxswain",
+      "oldest_pct": 33.5,
+      "age": 30.1,
+      "weight": 48.9
+    },
+    {
+      "sex": "F",
+      "seat": "Lightest rower",
+      "oldest_pct": 12.5,
+      "age": 26.6,
+      "weight": 69.2
+    },
+    {
+      "sex": "F",
+      "seat": "2nd",
+      "oldest_pct": 9.5,
+      "age": 26.4,
+      "weight": 71.4
+    },
+    {
+      "sex": "F",
+      "seat": "3rd",
+      "oldest_pct": 9.0,
+      "age": 25.5,
+      "weight": 72.7
+    },
+    {
+      "sex": "F",
+      "seat": "4th",
+      "oldest_pct": 5.5,
+      "age": 25.8,
+      "weight": 74.0
+    },
+    {
+      "sex": "F",
+      "seat": "5th",
+      "oldest_pct": 4.5,
+      "age": 25.6,
+      "weight": 74.9
+    },
+    {
+      "sex": "F",
+      "seat": "6th",
+      "oldest_pct": 8.0,
+      "age": 25.7,
+      "weight": 76.5
+    },
+    {
+      "sex": "F",
+      "seat": "7th",
+      "oldest_pct": 7.5,
+      "age": 25.6,
+      "weight": 78.5
+    },
+    {
+      "sex": "F",
+      "seat": "Heaviest rower",
+      "oldest_pct": 10.0,
+      "age": 25.7,
+      "weight": 81.3
+    },
+    {
+      "sex": "M",
+      "seat": "Coxswain",
+      "oldest_pct": 28.9,
+      "age": 29.3,
+      "weight": 53.6
+    },
+    {
+      "sex": "M",
+      "seat": "Lightest rower",
+      "oldest_pct": 10.9,
+      "age": 26.4,
+      "weight": 85.9
+    },
+    {
+      "sex": "M",
+      "seat": "2nd",
+      "oldest_pct": 4.5,
+      "age": 25.5,
+      "weight": 88.6
+    },
+    {
+      "sex": "M",
+      "seat": "3rd",
+      "oldest_pct": 8.9,
+      "age": 25.7,
+      "weight": 90.3
+    },
+    {
+      "sex": "M",
+      "seat": "4th",
+      "oldest_pct": 8.1,
+      "age": 26.1,
+      "weight": 92.1
+    },
+    {
+      "sex": "M",
+      "seat": "5th",
+      "oldest_pct": 8.6,
+      "age": 26.6,
+      "weight": 93.3
+    },
+    {
+      "sex": "M",
+      "seat": "6th",
+      "oldest_pct": 8.7,
+      "age": 25.8,
+      "weight": 95.0
+    },
+    {
+      "sex": "M",
+      "seat": "7th",
+      "oldest_pct": 4.2,
+      "age": 25.4,
+      "weight": 96.5
+    },
+    {
+      "sex": "M",
+      "seat": "Heaviest rower",
+      "oldest_pct": 17.2,
+      "age": 26.6,
+      "weight": 99.6
+    }
+  ]
+}
