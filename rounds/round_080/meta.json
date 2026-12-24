@@ -1,0 +1,34 @@
+{
+  "round": 80,
+  "chart_type": "Event-aligned spaghetti plot (one line per host, bold average)",
+  "chart_family": "change over time",
+  "signature": "thin line per host nation + bold mean line with points; two side-by-side panels on one zero-based count axis (first-time Olympians sent, those of them who came back); x = Games relative to the home Games (-2 to +2); event-study alignment, mean over hosts",
+  "insight_headline": "Olympic hosts send 67% more first-timers than usual, but for every ten extra, at best about one more comes back",
+  "builds_on": [
+    1,
+    3
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 47,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It tests a legacy hosts hope for and answers it at a glance: debuts spike at a home Games, while the number who return rises only a little."
+  },
+  "columns_used": [
+    "id",
+    "noc",
+    "year",
+    "season",
+    "sport",
+    "event"
+  ],
+  "marks_used": [
+    "line",
+    "point",
+    "rect",
+    "text"
+  ],
+  "rows_plotted": 67,
+  "custom_layout": false,
+  "non_zero_axes": []
+}
