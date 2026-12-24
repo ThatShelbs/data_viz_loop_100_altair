@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (23), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (24), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (28), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (29), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -238,6 +238,13 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-t
 - Form: step-after filled areas in four stacked panels on one calendar axis; y = women's longest race as % of the men's longest from 0 to 100, pale fill above = part closed to women; one panel per discipline
 - Insight: Women waited 88 to 112 years to race the longest distance in Olympic running, pool swimming and skiing
 - Builds on: 5
+
+## 036 Treemap (squarified tiles in era strips)
+
+- Family: hierarchy
+- Form: rect tiles on a computed squarified layout; two levels, period of first woman (four strips, left to right in time) > nation; tile area = medals won before the nation's first woman competed, strip width = the period's total; names inside tiles
+- Insight: 52 nations won Olympic medals before ever sending a woman; 29 sent their first after 1945
+- Builds on: 5, 18
 
 ## 037 Forest plot (rates with confidence intervals)
 

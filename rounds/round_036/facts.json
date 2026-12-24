@@ -1,0 +1,503 @@
+{
+  "nations": 52,
+  "medal_nations": 151,
+  "share_of_medal_nations_pct": 34.4,
+  "first_games_with_women": 1900,
+  "medals_before": 347,
+  "median_wait_after_first_medal": 12.0,
+  "nations_first_woman_after_1945": 29,
+  "of_those_first_competed_after_1945": 19,
+  "of_those_competed_by_1945": 10,
+  "nations_first_woman_1980_or_later": 13,
+  "nations_first_woman_by_1936": 23,
+  "medals_by_nations_first_woman_after_1945": 115,
+  "last_first_woman_year": 2012,
+  "last_nations": [
+    "Qatar",
+    "Saudi Arabia"
+  ],
+  "EGY_medals": 17,
+  "EGY_debut": 1906,
+  "EGY_first": 1928,
+  "EGY_woman": 1984,
+  "EGY_wait": 56,
+  "PAK_medals": 10,
+  "PAK_debut": 1948,
+  "PAK_first": 1956,
+  "PAK_woman": 1996,
+  "PAK_wait": 40,
+  "EGY_men_before": 428,
+  "PAK_men_before": 267,
+  "EGY_all_male_games": 14,
+  "PAK_all_male_games": 11,
+  "table": [
+    {
+      "nation": "GRE",
+      "debut": 1896,
+      "woman": 1906,
+      "medals": 2,
+      "first": 1904,
+      "name": "Greece",
+      "wait": 2
+    },
+    {
+      "nation": "GER",
+      "debut": 1896,
+      "woman": 1908,
+      "medals": 23,
+      "first": 1900,
+      "name": "Germany",
+      "wait": 8
+    },
+    {
+      "nation": "SWE",
+      "debut": 1896,
+      "woman": 1908,
+      "medals": 1,
+      "first": 1900,
+      "name": "Sweden",
+      "wait": 8
+    },
+    {
+      "nation": "AUS",
+      "debut": 1896,
+      "woman": 1912,
+      "medals": 8,
+      "first": 1900,
+      "name": "Australia",
+      "wait": 12
+    },
+    {
+      "nation": "AUT",
+      "debut": 1896,
+      "woman": 1912,
+      "medals": 7,
+      "first": 1900,
+      "name": "Austria",
+      "wait": 12
+    },
+    {
+      "nation": "BEL",
+      "debut": 1900,
+      "woman": 1912,
+      "medals": 26,
+      "first": 1900,
+      "name": "Belgium",
+      "wait": 12
+    },
+    {
+      "nation": "DEN",
+      "debut": 1896,
+      "woman": 1912,
+      "medals": 11,
+      "first": 1900,
+      "name": "Denmark",
+      "wait": 12
+    },
+    {
+      "nation": "NOR",
+      "debut": 1900,
+      "woman": 1912,
+      "medals": 13,
+      "first": 1900,
+      "name": "Norway",
+      "wait": 12
+    },
+    {
+      "nation": "FIN",
+      "debut": 1906,
+      "woman": 1912,
+      "medals": 5,
+      "first": 1908,
+      "name": "Finland",
+      "wait": 4
+    },
+    {
+      "nation": "NED",
+      "debut": 1900,
+      "woman": 1920,
+      "medals": 11,
+      "first": 1900,
+      "name": "Netherlands",
+      "wait": 20
+    },
+    {
+      "nation": "RSA",
+      "debut": 1904,
+      "woman": 1920,
+      "medals": 8,
+      "first": 1908,
+      "name": "South Africa",
+      "wait": 12
+    },
+    {
+      "nation": "HUN",
+      "debut": 1896,
+      "woman": 1924,
+      "medals": 26,
+      "first": 1900,
+      "name": "Hungary",
+      "wait": 24
+    },
+    {
+      "nation": "IND",
+      "debut": 1900,
+      "woman": 1924,
+      "medals": 2,
+      "first": 1900,
+      "name": "India",
+      "wait": 24
+    },
+    {
+      "nation": "ESP",
+      "debut": 1900,
+      "woman": 1924,
+      "medals": 3,
+      "first": 1900,
+      "name": "Spain",
+      "wait": 24
+    },
+    {
+      "nation": "CAN",
+      "debut": 1900,
+      "woman": 1924,
+      "medals": 39,
+      "first": 1904,
+      "name": "Canada",
+      "wait": 20
+    },
+    {
+      "nation": "LUX",
+      "debut": 1900,
+      "woman": 1924,
+      "medals": 1,
+      "first": 1920,
+      "name": "Luxembourg",
+      "wait": 4
+    },
+    {
+      "nation": "JPN",
+      "debut": 1912,
+      "woman": 1928,
+      "medals": 3,
+      "first": 1920,
+      "name": "Japan",
+      "wait": 8
+    },
+    {
+      "nation": "ROU",
+      "debut": 1900,
+      "woman": 1928,
+      "medals": 1,
+      "first": 1924,
+      "name": "Romania",
+      "wait": 4
+    },
+    {
+      "nation": "BRA",
+      "debut": 1900,
+      "woman": 1932,
+      "medals": 3,
+      "first": 1920,
+      "name": "Brazil",
+      "wait": 12
+    },
+    {
+      "nation": "EST",
+      "debut": 1920,
+      "woman": 1936,
+      "medals": 14,
+      "first": 1920,
+      "name": "Estonia",
+      "wait": 16
+    },
+    {
+      "nation": "ARG",
+      "debut": 1900,
+      "woman": 1936,
+      "medals": 17,
+      "first": 1924,
+      "name": "Argentina",
+      "wait": 12
+    },
+    {
+      "nation": "YUG",
+      "debut": 1920,
+      "woman": 1936,
+      "medals": 7,
+      "first": 1924,
+      "name": "Yugoslavia",
+      "wait": 12
+    },
+    {
+      "nation": "CHI",
+      "debut": 1912,
+      "woman": 1936,
+      "medals": 1,
+      "first": 1928,
+      "name": "Chile",
+      "wait": 8
+    },
+    {
+      "nation": "RUS",
+      "debut": 1900,
+      "woman": 1952,
+      "medals": 8,
+      "first": 1908,
+      "name": "Russia/USSR",
+      "wait": 44
+    },
+    {
+      "nation": "POR",
+      "debut": 1912,
+      "woman": 1952,
+      "medals": 5,
+      "first": 1924,
+      "name": "Portugal",
+      "wait": 28
+    },
+    {
+      "nation": "URU",
+      "debut": 1924,
+      "woman": 1952,
+      "medals": 5,
+      "first": 1924,
+      "name": "Uruguay",
+      "wait": 28
+    },
+    {
+      "nation": "CUB",
+      "debut": 1900,
+      "woman": 1956,
+      "medals": 6,
+      "first": 1900,
+      "name": "Cuba",
+      "wait": 56
+    },
+    {
+      "nation": "PHI",
+      "debut": 1924,
+      "woman": 1956,
+      "medals": 5,
+      "first": 1928,
+      "name": "Philippines",
+      "wait": 28
+    },
+    {
+      "nation": "PAN",
+      "debut": 1928,
+      "woman": 1960,
+      "medals": 2,
+      "first": 1948,
+      "name": "Panama",
+      "wait": 12
+    },
+    {
+      "nation": "PUR",
+      "debut": 1948,
+      "woman": 1960,
+      "medals": 1,
+      "first": 1948,
+      "name": "Puerto Rico",
+      "wait": 12
+    },
+    {
+      "nation": "IRI",
+      "debut": 1900,
+      "woman": 1964,
+      "medals": 17,
+      "first": 1948,
+      "name": "Iran",
+      "wait": 16
+    },
+    {
+      "nation": "PER",
+      "debut": 1900,
+      "woman": 1964,
+      "medals": 1,
+      "first": 1948,
+      "name": "Peru",
+      "wait": 16
+    },
+    {
+      "nation": "GHA",
+      "debut": 1952,
+      "woman": 1964,
+      "medals": 1,
+      "first": 1960,
+      "name": "Ghana",
+      "wait": 4
+    },
+    {
+      "nation": "HAI",
+      "debut": 1900,
+      "woman": 1972,
+      "medals": 2,
+      "first": 1924,
+      "name": "Haiti",
+      "wait": 48
+    },
+    {
+      "nation": "TTO",
+      "debut": 1948,
+      "woman": 1972,
+      "medals": 6,
+      "first": 1948,
+      "name": "Trinidad & Tobago",
+      "wait": 24
+    },
+    {
+      "nation": "LIB",
+      "debut": 1948,
+      "woman": 1972,
+      "medals": 2,
+      "first": 1952,
+      "name": "Lebanon",
+      "wait": 20
+    },
+    {
+      "nation": "BAH",
+      "debut": 1952,
+      "woman": 1972,
+      "medals": 2,
+      "first": 1956,
+      "name": "Bahamas",
+      "wait": 16
+    },
+    {
+      "nation": "MAR",
+      "debut": 1960,
+      "woman": 1972,
+      "medals": 1,
+      "first": 1960,
+      "name": "Morocco",
+      "wait": 12
+    },
+    {
+      "nation": "TUN",
+      "debut": 1960,
+      "woman": 1976,
+      "medals": 5,
+      "first": 1964,
+      "name": "Tunisia",
+      "wait": 12
+    },
+    {
+      "nation": "ETH",
+      "debut": 1956,
+      "woman": 1980,
+      "medals": 6,
+      "first": 1960,
+      "name": "Ethiopia",
+      "wait": 20
+    },
+    {
+      "nation": "CMR",
+      "debut": 1964,
+      "woman": 1980,
+      "medals": 1,
+      "first": 1968,
+      "name": "Cameroon",
+      "wait": 12
+    },
+    {
+      "nation": "EGY",
+      "debut": 1906,
+      "woman": 1984,
+      "medals": 17,
+      "first": 1928,
+      "name": "Egypt",
+      "wait": 56
+    },
+    {
+      "nation": "SRI",
+      "debut": 1948,
+      "woman": 1988,
+      "medals": 1,
+      "first": 1948,
+      "name": "Sri Lanka",
+      "wait": 40
+    },
+    {
+      "nation": "ALG",
+      "debut": 1964,
+      "woman": 1988,
+      "medals": 2,
+      "first": 1984,
+      "name": "Algeria",
+      "wait": 4
+    },
+    {
+      "nation": "PAK",
+      "debut": 1948,
+      "woman": 1996,
+      "medals": 10,
+      "first": 1956,
+      "name": "Pakistan",
+      "wait": 40
+    },
+    {
+      "nation": "NIG",
+      "debut": 1964,
+      "woman": 1996,
+      "medals": 1,
+      "first": 1972,
+      "name": "Niger",
+      "wait": 24
+    },
+    {
+      "nation": "IRQ",
+      "debut": 1948,
+      "woman": 2000,
+      "medals": 1,
+      "first": 1960,
+      "name": "Iraq",
+      "wait": 40
+    },
+    {
+      "nation": "DJI",
+      "debut": 1984,
+      "woman": 2000,
+      "medals": 1,
+      "first": 1988,
+      "name": "Djibouti",
+      "wait": 12
+    },
+    {
+      "nation": "KUW",
+      "debut": 1968,
+      "woman": 2004,
+      "medals": 1,
+      "first": 2000,
+      "name": "Kuwait",
+      "wait": 4
+    },
+    {
+      "nation": "UAE",
+      "debut": 1984,
+      "woman": 2008,
+      "medals": 1,
+      "first": 2004,
+      "name": "UAE",
+      "wait": 4
+    },
+    {
+      "nation": "QAT",
+      "debut": 1984,
+      "woman": 2012,
+      "medals": 2,
+      "first": 1992,
+      "name": "Qatar",
+      "wait": 20
+    },
+    {
+      "nation": "KSA",
+      "debut": 1972,
+      "woman": 2012,
+      "medals": 2,
+      "first": 2000,
+      "name": "Saudi Arabia",
+      "wait": 12
+    }
+  ]
+}
