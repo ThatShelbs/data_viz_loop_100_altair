@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (18), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (19), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (23), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (24), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 2, change over time 4, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -195,6 +195,13 @@ Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-t
 - Family: hierarchy
 - Form: nested enclosing circles on a computed packing; outer circle = nation, inner circle = its leading athlete, equal-size discs inside = medals, one enclosure per nation in ranked order
 - Insight: One swimmer won 7 of Zimbabwe's 8 Olympic medals; seven other nations with 4+ owe one athlete half or more
+- Builds on: nothing
+
+## 028 UpSet plot (set-intersection matrix with bars)
+
+- Family: part-to-whole
+- Form: paired rect columns over a dot-and-line membership matrix; one column pair per combination of continents sharing a podium, bar height = share of podiums in each of two eras from 0, matrix rows = five continents, columns grouped into all-European, Europe with others, no European; set intersections
+- Insight: Olympic podiums with no European now outnumber all-European ones, 20% to 13%; it used to be 9% to 40%
 - Builds on: nothing
 
 ## 029 Node-link network diagram

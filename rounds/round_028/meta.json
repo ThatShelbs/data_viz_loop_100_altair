@@ -1,0 +1,16 @@
+{
+  "round": 28,
+  "chart_type": "UpSet plot (set-intersection matrix with bars)",
+  "chart_family": "part-to-whole",
+  "signature": "paired rect columns over a dot-and-line membership matrix; one column pair per combination of continents sharing a podium, bar height = share of podiums in each of two eras from 0, matrix rows = five continents, columns grouped into all-European, Europe with others, no European; set intersections",
+  "insight_headline": "Olympic podiums with no European now outnumber all-European ones, 20% to 13%; it used to be 9% to 40%",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It shows a reversal in who shares the podium that medal totals hide, names the continent that rose most, and uses the form made for overlapping sets."},
+  "columns_used": ["id", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["rect", "rule", "circle", "text"],
+  "rows_plotted": 18,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
