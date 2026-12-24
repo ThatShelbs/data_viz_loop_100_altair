@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (43), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (44), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (47), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (48), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 3, distribution 8, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -378,6 +378,13 @@ Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-t
 - Form: thin full-height rect stripes, one per team, side by side in order of share of roster kept (rebuilt to intact), stripe filled if the team won a medal; two stacked barcodes split by last result, bracketed group rates beneath
 - Insight: Keeping an Olympic medal team together brought no clear edge: 59% won a medal again, against 67% of rebuilt teams
 - Builds on: 3
+
+## 057 Back-to-back stem-and-leaf plot
+
+- Family: distribution
+- Form: text digits; shared central stem column of ages in two-year rows, one printed leaf digit per medal reading outward, riders to the left and all other sports to the right; aligned medal-rate table by age band beneath; raw values shown, no bars
+- Insight: Riders won 45 of the 74 Olympic medals taken by athletes aged 50 and over, 1948-2016
+- Builds on: 13
 
 ## 058 Choropleth map (diverging country fills)
 
