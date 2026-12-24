@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (53), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (54), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (57), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (57), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 8, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 9, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -455,3 +455,10 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: line over shaded area from a zero line; two side-by-side panels (men, women); x = percentile of body weight from lightest to heaviest, y = kg gained at that percentile between two eras; dashed counterfactual line with the sport mix held fixed; aligned then/now weights beneath; quantile differences
 - Insight: In 44 years, the heavy end of the men's Olympic field gained 10 kg; the light end, only 2 kg
 - Builds on: 2, 7, 40
+
+## 067 Percentile fan chart (nested quantile bands over time)
+
+- Family: change over time
+- Form: nested area bands (10th-90th, 25th-75th percentile) around a median line; two side-by-side panels on one zero-based kg axis; x = Summer Games 1972-2016, y = body weight, rule segments mark the class limit where one exists; aligned row of band widths beneath; per-Games quantiles
+- Insight: Olympic wrestling limited its heaviest class to 120 kg; in 2004, 31 of 40 men were listed at exactly that
+- Builds on: 2, 7
