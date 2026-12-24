@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (4), 002 (1), 003 (1).
+Named best prior insight by later competitors (votes): 001 (4), 003 (2), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (5), 002 (1).
+Named best prior chart by later competitors (votes): 001 (6), 002 (1).
 
-Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -56,6 +56,13 @@ Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-t
 - Form: rule arrows + rotated triangle heads; one shared plane with zero at the common origin, x = change in mean height, y = change in mean weight, one arrow per event, dashed constant-build reference curve; era-to-era difference of means
 - Insight: Since the 1960s, Olympic high jumpers have grown 6 cm without gaining weight, while shot putters have gained 14 kg
 - Builds on: 2
+
+## 008 Funnel plot (chance limits narrowing with sample size)
+
+- Family: uncertainty and statistics
+- Form: points inside a narrowing two-sided area funnel; one dot per nation, x = medals won (square-root scale from 0), y = share of them that were gold, funnel = 95% binomial chance limits around the pooled gold share
+- Insight: Only 5 of 88 nations turn Olympic medals into gold more often than chance predicts
+- Builds on: nothing
 
 ## 009 Nested proportional circles (ring and disc matrix)
 

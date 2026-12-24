@@ -85,3 +85,5 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 14,1,submit,,,,2026-12-24T00:07:23
 7,1,qa,pass,,,2026-12-24T00:07:36
 7,1,accept,,,,2026-12-24T00:07:37
+8,1,qa,pass,,,2026-12-24T00:07:46
+8,1,accept,,,,2026-12-24T00:07:46
