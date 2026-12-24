@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (49), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (50), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (53), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (54), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 8, change over time 7, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 8, change over time 8, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -426,4 +426,11 @@ Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-t
 - Family: part-to-whole
 - Form: two overlapping circles per panel sized by area on a computed Euler layout, overlap lens area = athletes in both sets; 2 by 2 panels (swimming, track and field by United States, everyone else), circles = champions with a relay gold and champions with an individual gold, all on one area scale; set membership counts
 - Insight: 71% of US Olympic swimming champions won gold only in relays; for the rest of the world it is 33%
+- Builds on: nothing
+
+## 062 Circular year calendar (ring arcs on a 12-month clock)
+
+- Family: change over time
+- Form: thick curved line arcs on a circular 12-month dial; one arc per Games, angle = opening to closing ceremony day of the year, distance from centre = year of the Games, July-August wedge shaded; Summer and Winter in two colours; aligned count per era beside it
+- Insight: Six of the nine Summer Olympics in 1956-1988 strayed outside July and August; only one of nine has since
 - Builds on: nothing

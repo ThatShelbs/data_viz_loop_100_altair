@@ -1,0 +1,36 @@
+{
+  "summer_games": 24,
+  "winter_games": 25,
+  "outside_1924_1952": 0,
+  "games_1924_1952": 6,
+  "outside_hosts_1924_1952": [],
+  "outside_1956_1988": 6,
+  "games_1956_1988": 9,
+  "outside_hosts_1956_1988": [
+    "Melbourne 1956",
+    "Rome 1960",
+    "Tokyo 1964",
+    "Mexico City 1968",
+    "Munich 1972",
+    "Seoul 1988"
+  ],
+  "outside_1992_2024": 1,
+  "games_1992_2024": 9,
+  "outside_hosts_1992_2024": [
+    "Sydney 2000"
+  ],
+  "tokyo_1964_opening": "10-10",
+  "tokyo_2020_opening": "07-23",
+  "tokyo_days_earlier": 79,
+  "tokyo_weeks_earlier": 11,
+  "winter_earliest_opening": "01-24",
+  "winter_latest_closing": "02-28",
+  "since_2004_games": 6,
+  "since_2004_earliest_opening": "07-23",
+  "since_2004_latest_closing": "08-29",
+  "southern_hosts": [
+    "Melbourne 1956: 11-22 to 12-08",
+    "Sydney 2000: 09-15 to 10-01",
+    "Rio de Janeiro 2016: 08-05 to 08-21"
+  ]
+}
