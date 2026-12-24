@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (3), 002 (1).
+Named best prior insight by later competitors (votes): 001 (3), 002 (1), 003 (1).
 
-Named best prior chart by later competitors (votes): 001 (3), 002 (1).
+Named best prior chart by later competitors (votes): 001 (4), 002 (1).
 
-Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 1, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -49,3 +49,10 @@ Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-t
 - Form: rect name tiles + text; one column per sport, one labelled tile per nation carrying its name and year, stacked from a shared baseline in date order; column height = number of nations; reference share under each column
 - Insight: Track and field or boxing gave 45 of 82 newcomers their first Olympic medal; swimming gave 2
 - Builds on: nothing
+
+## 009 Nested proportional circles (ring and disc matrix)
+
+- Family: comparison
+- Form: concentric circles sized by area; columns = nations, two rows = two Games; pale outlined ring = usual team size (mean of Games before and after), solid disc = team actually sent
+- Insight: Europe sent 47% smaller teams than usual to Melbourne in 1956, but full-size teams to Sydney in 2000
+- Builds on: 1
