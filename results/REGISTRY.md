@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (76), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (77), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (77), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (78), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 9, unit and pictorial 12, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 9, unit and pictorial 12, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -630,6 +630,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: two drawn rowing hulls with oars, nine seats each; seat disc area = mean body weight, number in the disc = share of crews in which that crew member is the oldest, coxswain seat highlighted, rowers seated lightest to heaviest; aligned rows of age and weight under the seats; within-crew ranking
 - Insight: The coxswain, the lightest person in an Olympic rowing eight, is the oldest aboard 31% of the time
 - Builds on: 3
+
+## 091 Mileage-chart triangle (pyramid of area-filled diamonds)
+
+- Family: table and matrix
+- Form: two pyramids of tilted diamond cells standing on a line of race distances, one cell per pair of distances where their diagonals meet; inner diamond area = share of the smaller field that also raced the other distance (full cell = 100%); height = steps apart; block of sprint-to-distance pairs outlined; set overlaps
+- Insight: Of 1,289 Olympic 400 m and 800 m runners in 1988-2016, only 17 raced both
+- Builds on: 17, 29
 
 ## 092 Rarefaction curves (nations found as medals are drawn at random)
 
