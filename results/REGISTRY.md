@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (48), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (49), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (52), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (53), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 7, change over time 7, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 8, change over time 7, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -420,3 +420,10 @@ Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-t
 - Form: centred horizontal rect bars joined by tapering trapezoid areas, four nested stages top to bottom (one medal, two, three, all three colours), width = athletes remaining from a shared zero centre line, pass-through rate printed on each taper; aligned table beside it
 - Insight: Only 1 in 41 Olympic medallists has won gold, silver and bronze
 - Builds on: 4, 39
+
+## 061 Area-proportional Venn diagrams (two-set Euler circles)
+
+- Family: part-to-whole
+- Form: two overlapping circles per panel sized by area on a computed Euler layout, overlap lens area = athletes in both sets; 2 by 2 panels (swimming, track and field by United States, everyone else), circles = champions with a relay gold and champions with an individual gold, all on one area scale; set membership counts
+- Insight: 71% of US Olympic swimming champions won gold only in relays; for the rest of the world it is 33%
+- Builds on: nothing

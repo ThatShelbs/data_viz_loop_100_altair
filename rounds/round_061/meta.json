@@ -1,0 +1,16 @@
+{
+  "round": 61,
+  "chart_type": "Area-proportional Venn diagrams (two-set Euler circles)",
+  "chart_family": "part-to-whole",
+  "signature": "two overlapping circles per panel sized by area on a computed Euler layout, overlap lens area = athletes in both sets; 2 by 2 panels (swimming, track and field by United States, everyone else), circles = champions with a relay gold and champions with an individual gold, all on one area scale; set membership counts",
+  "insight_headline": "71% of US Olympic swimming champions won gold only in relays; for the rest of the world it is 33%",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It is quicker to grasp and more shareable than round 3, but round 3's split of experience from selection goes deeper."},
+  "columns_used": ["id", "noc", "games", "year", "sport", "event", "medal"],
+  "marks_used": ["circle", "line", "rule", "text"],
+  "rows_plotted": 769,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
