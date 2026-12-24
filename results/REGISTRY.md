@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (17), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (18), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (22), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (23), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -189,6 +189,13 @@ Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-t
 - Form: horizontal rect bar per sport from zero with a vertical target tick; bar length = share of hosts' extra medals, tick = the sport's share of all medals (the benchmark); the part of a bar past its tick is solid; rows sorted by bar length
 - Insight: Boxing awards 6% of Olympic medals but supplies 14% of the extra ones hosts win at home
 - Builds on: 1
+
+## 027 Circle packing (nation > athlete > medal)
+
+- Family: hierarchy
+- Form: nested enclosing circles on a computed packing; outer circle = nation, inner circle = its leading athlete, equal-size discs inside = medals, one enclosure per nation in ranked order
+- Insight: One swimmer won 7 of Zimbabwe's 8 Olympic medals; seven other nations with 4+ owe one athlete half or more
+- Builds on: nothing
 
 ## 029 Node-link network diagram
 
