@@ -1,0 +1,179 @@
+{
+  "china_medals": 373,
+  "china_women_medals": 221,
+  "china_women_share": 0.5925,
+  "all_medals": 4582,
+  "all_nations_women_share": 0.4323,
+  "china_surplus": 59.7,
+  "china_share_by_games": {
+    "2000": 0.5965,
+    "2004": 0.629,
+    "2008": 0.5758,
+    "2012": 0.5814,
+    "2016": 0.5942
+  },
+  "china_surplus_within_sports": 46.3,
+  "china_surplus_from_sport_mix": 13.5,
+  "china_judo_women_medals": 16,
+  "china_judo_medals": 17,
+  "china_women_share_of_athletes": 0.5802,
+  "all_women_share_of_athletes": 0.4213,
+  "tied_individual_medals": 3,
+  "mixed_open_medals_excluded": 171,
+  "min_medals": 60,
+  "largest_surplus_noc": "CHN",
+  "nations": {
+    "Romania": {
+      "medals": 66,
+      "women": 46,
+      "share": 0.697,
+      "women_pct": "70%",
+      "men_pct": "30%",
+      "surplus": 17.5
+    },
+    "Netherlands": {
+      "medals": 88,
+      "women": 58,
+      "share": 0.6591,
+      "women_pct": "66%",
+      "men_pct": "34%",
+      "surplus": 20.0
+    },
+    "China": {
+      "medals": 373,
+      "women": 221,
+      "share": 0.5925,
+      "women_pct": "59%",
+      "men_pct": "41%",
+      "surplus": 59.7
+    },
+    "Canada": {
+      "medals": 81,
+      "women": 45,
+      "share": 0.5556,
+      "women_pct": "56%",
+      "men_pct": "44%",
+      "surplus": 10.0
+    },
+    "Belarus": {
+      "medals": 68,
+      "women": 34,
+      "share": 0.5,
+      "women_pct": "50%",
+      "men_pct": "50%",
+      "surplus": 4.6
+    },
+    "United States": {
+      "medals": 506,
+      "women": 249,
+      "share": 0.4921,
+      "women_pct": "49%",
+      "men_pct": "51%",
+      "surplus": 30.2
+    },
+    "Japan": {
+      "medals": 159,
+      "women": 77,
+      "share": 0.4843,
+      "women_pct": "48%",
+      "men_pct": "52%",
+      "surplus": 8.3
+    },
+    "Australia": {
+      "medals": 210,
+      "women": 100,
+      "share": 0.4762,
+      "women_pct": "48%",
+      "men_pct": "52%",
+      "surplus": 9.2
+    },
+    "Russia": {
+      "medals": 388,
+      "women": 179,
+      "share": 0.4613,
+      "women_pct": "46%",
+      "men_pct": "54%",
+      "surplus": 11.3
+    },
+    "Ukraine": {
+      "medals": 102,
+      "women": 46,
+      "share": 0.451,
+      "women_pct": "45%",
+      "men_pct": "55%",
+      "surplus": 1.9
+    },
+    "Hungary": {
+      "medals": 76,
+      "women": 32,
+      "share": 0.4211,
+      "women_pct": "42%",
+      "men_pct": "58%",
+      "surplus": -0.9
+    },
+    "Spain": {
+      "medals": 78,
+      "women": 32,
+      "share": 0.4103,
+      "women_pct": "41%",
+      "men_pct": "59%",
+      "surplus": -1.7
+    },
+    "Germany": {
+      "medals": 204,
+      "women": 82,
+      "share": 0.402,
+      "women_pct": "40%",
+      "men_pct": "60%",
+      "surplus": -6.2
+    },
+    "South Korea": {
+      "medals": 137,
+      "women": 51,
+      "share": 0.3723,
+      "women_pct": "37%",
+      "men_pct": "63%",
+      "surplus": -8.2
+    },
+    "Great Britain": {
+      "medals": 213,
+      "women": 79,
+      "share": 0.3709,
+      "women_pct": "37%",
+      "men_pct": "63%",
+      "surplus": -13.1
+    },
+    "France": {
+      "medals": 183,
+      "women": 61,
+      "share": 0.3333,
+      "women_pct": "33%",
+      "men_pct": "67%",
+      "surplus": -18.1
+    },
+    "Brazil": {
+      "medals": 68,
+      "women": 22,
+      "share": 0.3235,
+      "women_pct": "32%",
+      "men_pct": "68%",
+      "surplus": -7.4
+    },
+    "Italy": {
+      "medals": 147,
+      "women": 47,
+      "share": 0.3197,
+      "women_pct": "32%",
+      "men_pct": "68%",
+      "surplus": -16.6
+    },
+    "Cuba": {
+      "medals": 105,
+      "women": 32,
+      "share": 0.3048,
+      "women_pct": "30%",
+      "men_pct": "70%",
+      "surplus": -13.4
+    }
+  }
+}
