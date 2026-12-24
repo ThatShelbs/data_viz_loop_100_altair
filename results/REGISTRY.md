@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (8), 003 (7), 002 (1).
+Named best prior insight by later competitors (votes): 001 (8), 003 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (13), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (14), 002 (2), 006 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 2, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -126,6 +126,13 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Form: half-ellipse line arcs, one per athlete, joining sport blocks set along one horizontal spine (Summer sports left, Winter sports right); arcs above the spine = Summer first, below = Winter first; computed nested layout
 - Insight: Of the 100 Olympians who did both Summer and Winter Games in 1948-2016, 43 paired track and field with bobsleigh
 - Builds on: nothing
+
+## 018 Survival curves (Kaplan-Meier step plot)
+
+- Family: uncertainty and statistics
+- Form: step lines descending from 100%; x = years since a nation's first Summer Games, y = estimated share still without a medal (product-limit, still-waiting nations censored), three groups, median drop lines, number-still-followed table under the axis
+- Insight: Half of new Olympic nations wait 40 years or more for a first medal; big first teams wait 8
+- Builds on: 6, 10
 
 ## 019 Butterfly chart (back-to-back bars)
 

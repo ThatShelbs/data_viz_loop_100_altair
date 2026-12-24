@@ -1,0 +1,122 @@
+{
+  "nations": 130,
+  "still_without_medal": 60,
+  "nations_by_group": {
+    "all": 130,
+    "small": 62,
+    "large": 13
+  },
+  "still_without_medal_by_group": {
+    "all": 60,
+    "small": 37,
+    "large": 1
+  },
+  "median_wait_years": {
+    "all": 40,
+    "small": 60,
+    "large": 8
+  },
+  "median_wait_all_ci95": [
+    32,
+    60
+  ],
+  "median_wait_6_to_19": 32,
+  "nations_6_to_19": 55,
+  "medal_at_debut": 9,
+  "large_team_nations": {
+    "El Salvador": [
+      1968,
+      60,
+      56,
+      false
+    ],
+    "Guatemala": [
+      1952,
+      21,
+      60,
+      true
+    ],
+    "Israel": [
+      1952,
+      25,
+      40,
+      true
+    ],
+    "Kenya": [
+      1956,
+      25,
+      8,
+      true
+    ],
+    "South Korea": [
+      1948,
+      46,
+      0,
+      true
+    ],
+    "Morocco": [
+      1960,
+      47,
+      0,
+      true
+    ],
+    "Malaysia": [
+      1956,
+      34,
+      36,
+      true
+    ],
+    "Mongolia": [
+      1964,
+      21,
+      4,
+      true
+    ],
+    "Pakistan": [
+      1948,
+      35,
+      8,
+      true
+    ],
+    "North Korea": [
+      1972,
+      37,
+      0,
+      true
+    ],
+    "Qatar": [
+      1984,
+      24,
+      8,
+      true
+    ],
+    "Chinese Taipei": [
+      1956,
+      20,
+      4,
+      true
+    ],
+    "Tunisia": [
+      1960,
+      42,
+      4,
+      true
+    ]
+  },
+  "large_team_won": 12,
+  "large_team_still_waiting": "El Salvador",
+  "large_team_still_waiting_years": 56,
+  "longest_waiting": "Myanmar",
+  "longest_waiting_debut": 1948,
+  "longest_waiting_years": 76,
+  "share_waiting_at_60": {
+    "all": 30.5,
+    "small": 45.6,
+    "large": 0.0
+  },
+  "followed_60_years": {
+    "all": 11,
+    "small": 8,
+    "large": 1
+  }
+}

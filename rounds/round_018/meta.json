@@ -1,0 +1,16 @@
+{
+  "round": 18,
+  "chart_type": "Survival curves (Kaplan-Meier step plot)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "step lines descending from 100%; x = years since a nation's first Summer Games, y = estimated share still without a medal (product-limit, still-waiting nations censored), three groups, median drop lines, number-still-followed table under the axis",
+  "insight_headline": "Half of new Olympic nations wait 40 years or more for a first medal; big first teams wait 8",
+  "builds_on": [6, 10],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It puts a number on a wait most fans have never thought about, counts the 60 nations that have not won yet, and reads directly off three labelled curves."},
+  "columns_used": ["id", "noc", "year", "season", "sport"],
+  "marks_used": ["line", "rule", "point", "text"],
+  "rows_plotted": 130,
+  "custom_layout": false,
+  "non_zero_axes": []
+}
