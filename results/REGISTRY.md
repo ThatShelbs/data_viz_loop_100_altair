@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (2).
+Named best prior insight by later competitors (votes): 001 (3).
 
-Named best prior chart by later competitors (votes): 001 (2).
+Named best prior chart by later competitors (votes): 001 (2), 002 (1).
 
-Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
+Families so far: comparison 0, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -34,4 +34,11 @@ Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-t
 - Family: flow and network
 - Form: area ribbons between rect nodes; three stages left to right (all champions, came back or not, result), ribbon thickness = number of champions, computed node positions
 - Insight: Half of Olympic champions don't defend their title, and only 1 in 9 wins it again
+- Builds on: nothing
+
+## 005 Connected scatterplot with parity diagonal
+
+- Family: relationship
+- Form: line path + points in time order; one equal-scale plane, x = men competing, y = women competing, one point per Summer Games, diagonal parity rule, right-angle legs splitting the 1996-2024 move into men and women
+- Insight: Since 1996, 41% of the closing Olympic gender gap came from fewer men
 - Builds on: nothing
