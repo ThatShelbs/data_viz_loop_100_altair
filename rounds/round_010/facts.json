@@ -1,0 +1,24 @@
+{
+  "teams": 1017,
+  "athletes": 53799,
+  "medals": 4743,
+  "small_teams": 506,
+  "small_team_share_pct": 49.8,
+  "small_athletes": 2536,
+  "small_athlete_share_pct": 4.7,
+  "small_medals": 25,
+  "small_medal_share_pct": 0.5,
+  "small_medals_if_proportional": 224,
+  "small_teams_with_a_medal": 23,
+  "large_teams": 80,
+  "large_team_share_pct": 8,
+  "large_athlete_share_pct": 51,
+  "large_medal_share_pct": 66,
+  "small_medals_by_games": {
+    "2000": 5,
+    "2004": 3,
+    "2008": 5,
+    "2012": 4,
+    "2016": 8
+  }
+}

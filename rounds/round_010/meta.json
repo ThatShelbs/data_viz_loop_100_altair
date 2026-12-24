@@ -1,0 +1,16 @@
+{
+  "round": 10,
+  "chart_type": "Concentration curves (Lorenz plot)",
+  "chart_family": "distribution",
+  "signature": "area + line; x = cumulative share of teams ranked smallest to largest, y = cumulative share of athletes and of medals, two bowed curves below a 45-degree equality diagonal, gap shaded",
+  "insight_headline": "Half of Summer Olympic teams brought ten athletes or fewer, and together they won 25 of 4,743 medals",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "One curve covers every team at five Games and shows both how few medals the smaller half wins and that its size alone does not explain it."},
+  "columns_used": ["id", "noc", "year", "season", "total"],
+  "marks_used": ["area", "line", "rule", "point", "text"],
+  "rows_plotted": 209,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

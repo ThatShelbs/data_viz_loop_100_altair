@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (4), 003 (2), 002 (1).
+Named best prior insight by later competitors (votes): 001 (4), 003 (3), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (6), 002 (1).
+Named best prior chart by later competitors (votes): 001 (7), 002 (1).
 
-Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 1, ranking 0, distribution 1, relationship 2, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -70,3 +70,10 @@ Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-t
 - Form: concentric circles sized by area; columns = nations, two rows = two Games; pale outlined ring = usual team size (mean of Games before and after), solid disc = team actually sent
 - Insight: Europe sent 47% smaller teams than usual to Melbourne in 1956, but full-size teams to Sydney in 2000
 - Builds on: 1
+
+## 010 Concentration curves (Lorenz plot)
+
+- Family: distribution
+- Form: area + line; x = cumulative share of teams ranked smallest to largest, y = cumulative share of athletes and of medals, two bowed curves below a 45-degree equality diagonal, gap shaded
+- Insight: Half of Summer Olympic teams brought ten athletes or fewer, and together they won 25 of 4,743 medals
+- Builds on: nothing
