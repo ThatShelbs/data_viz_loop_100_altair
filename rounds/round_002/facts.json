@@ -1,0 +1,290 @@
+{
+  "taekwondo_tallest_share": 0.5,
+  "weightlifting_tallest_share": 0.2866,
+  "weightlifting_shortest_share": 0.3232,
+  "taekwondo_tallest_medals": 54,
+  "taekwondo_other_two_thirds_medals": 54,
+  "taekwondo_tallest_vs_shortest_ratio": 1.93,
+  "weightlifting_shortest_vs_tallest_ratio": 1.13,
+  "even_share": 0.3333,
+  "gap_cm_by_third": {
+    "shortest": -4.92,
+    "middle": 0.03,
+    "tallest": 4.83
+  },
+  "height_coverage": {
+    "Boxing": 0.9569,
+    "Judo": 0.9815,
+    "Taekwondo": 0.9868,
+    "Weightlifting": 0.9828,
+    "Wrestling": 0.9935
+  },
+  "entries": {
+    "Boxing": 1220,
+    "Judo": 1645,
+    "Taekwondo": 450,
+    "Weightlifting": 915,
+    "Wrestling": 1223
+  },
+  "competitions": {
+    "Boxing": 50,
+    "Judo": 60,
+    "Taekwondo": 30,
+    "Weightlifting": 55,
+    "Wrestling": 64
+  },
+  "by_third": [
+    {
+      "sport": "Boxing",
+      "third": "shortest",
+      "medals": 64,
+      "n": 394,
+      "share": 0.3232,
+      "lo": 0.2663,
+      "hi": 0.3807,
+      "field_share": 0.323,
+      "gap_cm": -4.9593,
+      "tall_minus_short_lo": -0.1066,
+      "tall_minus_short_hi": 0.0758,
+      "label": "32%"
+    },
+    {
+      "sport": "Boxing",
+      "third": "middle",
+      "medals": 73,
+      "n": 429,
+      "share": 0.3687,
+      "lo": 0.303,
+      "hi": 0.435,
+      "field_share": 0.3516,
+      "gap_cm": 0.1139,
+      "tall_minus_short_lo": -0.1066,
+      "tall_minus_short_hi": 0.0758,
+      "label": "37%"
+    },
+    {
+      "sport": "Boxing",
+      "third": "tallest",
+      "medals": 61,
+      "n": 397,
+      "share": 0.3081,
+      "lo": 0.2526,
+      "hi": 0.3636,
+      "field_share": 0.3254,
+      "gap_cm": 4.7988,
+      "tall_minus_short_lo": -0.1066,
+      "tall_minus_short_hi": 0.0758,
+      "label": "31%"
+    },
+    {
+      "sport": "Judo",
+      "third": "shortest",
+      "medals": 89,
+      "n": 549,
+      "share": 0.3708,
+      "lo": 0.3125,
+      "hi": 0.425,
+      "field_share": 0.3337,
+      "gap_cm": -5.0841,
+      "tall_minus_short_lo": -0.1875,
+      "tall_minus_short_hi": -0.0042,
+      "label": "37%"
+    },
+    {
+      "sport": "Judo",
+      "third": "middle",
+      "medals": 85,
+      "n": 559,
+      "share": 0.3542,
+      "lo": 0.3,
+      "hi": 0.4125,
+      "field_share": 0.3398,
+      "gap_cm": 0.1329,
+      "tall_minus_short_lo": -0.1875,
+      "tall_minus_short_hi": -0.0042,
+      "label": "35%"
+    },
+    {
+      "sport": "Judo",
+      "third": "tallest",
+      "medals": 66,
+      "n": 537,
+      "share": 0.275,
+      "lo": 0.225,
+      "hi": 0.325,
+      "field_share": 0.3264,
+      "gap_cm": 5.0594,
+      "tall_minus_short_lo": -0.1875,
+      "tall_minus_short_hi": -0.0042,
+      "label": "28%"
+    },
+    {
+      "sport": "Taekwondo",
+      "third": "shortest",
+      "medals": 28,
+      "n": 148,
+      "share": 0.2593,
+      "lo": 0.1927,
+      "hi": 0.3238,
+      "field_share": 0.3289,
+      "gap_cm": -5.6061,
+      "tall_minus_short_lo": 0.0943,
+      "tall_minus_short_hi": 0.3889,
+      "label": "26%"
+    },
+    {
+      "sport": "Taekwondo",
+      "third": "middle",
+      "medals": 26,
+      "n": 151,
+      "share": 0.2407,
+      "lo": 0.1651,
+      "hi": 0.3211,
+      "field_share": 0.3356,
+      "gap_cm": 0.1148,
+      "tall_minus_short_lo": 0.0943,
+      "tall_minus_short_hi": 0.3889,
+      "label": "24%"
+    },
+    {
+      "sport": "Taekwondo",
+      "third": "tallest",
+      "medals": 54,
+      "n": 151,
+      "share": 0.5,
+      "lo": 0.4019,
+      "hi": 0.5981,
+      "field_share": 0.3356,
+      "gap_cm": 5.3799,
+      "tall_minus_short_lo": 0.0943,
+      "tall_minus_short_hi": 0.3889,
+      "label": "50%"
+    },
+    {
+      "sport": "Weightlifting",
+      "third": "shortest",
+      "medals": 53,
+      "n": 289,
+      "share": 0.3232,
+      "lo": 0.25,
+      "hi": 0.4,
+      "field_share": 0.3158,
+      "gap_cm": -4.8373,
+      "tall_minus_short_lo": -0.1636,
+      "tall_minus_short_hi": 0.0859,
+      "label": "32%"
+    },
+    {
+      "sport": "Weightlifting",
+      "third": "middle",
+      "medals": 64,
+      "n": 320,
+      "share": 0.3902,
+      "lo": 0.3152,
+      "hi": 0.4634,
+      "field_share": 0.3497,
+      "gap_cm": -0.1145,
+      "tall_minus_short_lo": -0.1636,
+      "tall_minus_short_hi": 0.0859,
+      "label": "39%"
+    },
+    {
+      "sport": "Weightlifting",
+      "third": "tallest",
+      "medals": 47,
+      "n": 306,
+      "share": 0.2866,
+      "lo": 0.2182,
+      "hi": 0.3558,
+      "field_share": 0.3344,
+      "gap_cm": 4.6883,
+      "tall_minus_short_lo": -0.1636,
+      "tall_minus_short_hi": 0.0859,
+      "label": "29%"
+    },
+    {
+      "sport": "Wrestling",
+      "third": "shortest",
+      "medals": 79,
+      "n": 387,
+      "share": 0.3435,
+      "lo": 0.2918,
+      "hi": 0.3957,
+      "field_share": 0.3164,
+      "gap_cm": -4.445,
+      "tall_minus_short_lo": -0.1518,
+      "tall_minus_short_hi": 0.047,
+      "label": "34%"
+    },
+    {
+      "sport": "Wrestling",
+      "third": "middle",
+      "medals": 84,
+      "n": 440,
+      "share": 0.3652,
+      "lo": 0.3111,
+      "hi": 0.4188,
+      "field_share": 0.3598,
+      "gap_cm": -0.0869,
+      "tall_minus_short_lo": -0.1518,
+      "tall_minus_short_hi": 0.047,
+      "label": "37%"
+    },
+    {
+      "sport": "Wrestling",
+      "third": "tallest",
+      "medals": 67,
+      "n": 396,
+      "share": 0.2913,
+      "lo": 0.2321,
+      "hi": 0.3519,
+      "field_share": 0.3238,
+      "gap_cm": 4.4406,
+      "tall_minus_short_lo": -0.1518,
+      "tall_minus_short_hi": 0.047,
+      "label": "29%"
+    }
+  ],
+  "tall_minus_short_interval": {
+    "Boxing": [
+      -0.1066,
+      0.0758
+    ],
+    "Judo": [
+      -0.1875,
+      -0.0042
+    ],
+    "Taekwondo": [
+      0.0943,
+      0.3889
+    ],
+    "Weightlifting": [
+      -0.1636,
+      0.0859
+    ],
+    "Wrestling": [
+      -0.1518,
+      0.047
+    ]
+  },
+  "weightlifting_1960_1996": {
+    "shortest": {
+      "share": 0.4278,
+      "lo": 0.3602,
+      "hi": 0.4974,
+      "medals": 83
+    },
+    "middle": {
+      "share": 0.3402,
+      "lo": 0.2821,
+      "hi": 0.4,
+      "medals": 66
+    },
+    "tallest": {
+      "share": 0.232,
+      "lo": 0.1743,
+      "hi": 0.2926,
+      "medals": 45
+    }
+  }
+}
