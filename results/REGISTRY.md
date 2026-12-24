@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (8), 003 (4), 002 (1).
+Named best prior insight by later competitors (votes): 001 (8), 003 (5), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (10), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (11), 002 (2), 006 (1).
 
-Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
+Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 2, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -111,4 +111,11 @@ Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-t
 - Family: geospatial
 - Form: geoshape world basemap + circles sized by area; two stacked maps (Summer, Winter) on one projection and one size scale, one bubble per nation = medals won, latitude band of the tropics shaded, hollow rings = tropical nations that competed and won nothing
 - Insight: The tropics have won 1,122 Summer Olympic medals but only one Winter medal
+- Builds on: nothing
+
+## 017 Arc diagram (two-sided, one line per athlete)
+
+- Family: flow and network
+- Form: half-ellipse line arcs, one per athlete, joining sport blocks set along one horizontal spine (Summer sports left, Winter sports right); arcs above the spine = Summer first, below = Winter first; computed nested layout
+- Insight: Of the 100 Olympians who did both Summer and Winter Games in 1948-2016, 43 paired track and field with bobsleigh
 - Builds on: nothing

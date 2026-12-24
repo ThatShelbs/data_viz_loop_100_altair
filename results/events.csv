@@ -141,3 +141,9 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 21,1,claim,,,,2026-12-24T00:18:09
 13,1,qa,pass,,,2026-12-24T00:18:11
 13,1,accept,,,,2026-12-24T00:18:11
+19,1,submit,,,,2026-12-24T00:19:10
+15,1,submit,,,,2026-12-24T00:19:21
+23,1,start,,,15,2026-12-24T00:20:00
+20,1,qa,revise,craft;labelling;clarity,,2026-12-24T00:20:06
+17,1,qa,pass,,,2026-12-24T00:20:09
+17,1,accept,,,,2026-12-24T00:20:10

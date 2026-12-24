@@ -1,0 +1,16 @@
+{
+  "round": 17,
+  "chart_type": "Arc diagram (two-sided, one line per athlete)",
+  "chart_family": "flow and network",
+  "signature": "half-ellipse line arcs, one per athlete, joining sport blocks set along one horizontal spine (Summer sports left, Winter sports right); arcs above the spine = Summer first, below = Winter first; computed nested layout",
+  "insight_headline": "Of the 100 Olympians who did both Summer and Winter Games in 1948-2016, 43 paired track and field with bobsleigh",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The chart shows every one of the 100 athletes as a line, and one glance gives both the dominant pair and the opposite directions of the two main routes, though round 3's insight remains analytically deeper."},
+  "columns_used": ["olympics.id", "olympics.name", "olympics.year", "olympics.season", "olympics.sport", "olympics.event", "olympics.medal", "editions.year", "editions.season", "editions.opening_ceremony"],
+  "marks_used": ["line", "rect", "text"],
+  "rows_plotted": 104,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
