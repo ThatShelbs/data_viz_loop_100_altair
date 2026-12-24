@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (39), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (40), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (44), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (45), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 2, distribution 7, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 2, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -350,6 +350,13 @@ Families so far: comparison 4, ranking 2, distribution 7, relationship 3, part-t
 - Form: box + whisker rule + median tick + spread dots; two side-by-side panels (pairs, ice dance) on one zero-based y; x = Winter Games in time order, y = height difference in cm between the two partners, one dot per couple; quartile summary
 - Insight: The height gap between Olympic pairs skaters grew from 14 cm in the 1960s to 25 cm in the 2010s
 - Builds on: 7
+
+## 050 Running balance lines (cumulative surplus over fair share) with medal bead strip
+
+- Family: change over time
+- Form: line + point; one zero-centred panel, x = Summer Games, y = running total of medals won by women minus medals expected from their share of riders, one line per discipline; aligned strip of dots beneath, one per medal, coloured by winner's sex
+- Insight: Women have won the last 21 individual dressage medals, though 37% of the riders were men
+- Builds on: 5, 12
 
 ## 051 Split violin plot (men left, women right)
 
