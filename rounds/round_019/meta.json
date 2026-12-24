@@ -1,0 +1,16 @@
+{
+  "round": 19,
+  "chart_type": "Butterfly chart (back-to-back bars)",
+  "chart_family": "comparison",
+  "signature": "horizontal rect bars growing left and right from a central label column; rows = sports sorted by gap, left = share of medals won by nations absent from Moscow 1980, right = absent from Los Angeles 1984; two mirrored zero-based percent axes",
+  "insight_headline": "The smaller Olympic boycott hurt more: nations missing in 1984 normally won 47% of medals, those missing in 1980, 31%",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The finding overturns a common assumption and reads quickly, but the form is conventional and round 3 explains its result more deeply."},
+  "columns_used": ["year", "season", "noc", "sport", "event", "medal"],
+  "marks_used": ["rect", "rule", "text"],
+  "rows_plotted": 48,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

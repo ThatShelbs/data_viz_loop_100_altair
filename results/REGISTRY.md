@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (8), 003 (5), 002 (1).
+Named best prior insight by later competitors (votes): 001 (8), 003 (6), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (11), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (12), 002 (2), 006 (1).
 
-Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 2, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 2, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -118,4 +118,11 @@ Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-t
 - Family: flow and network
 - Form: half-ellipse line arcs, one per athlete, joining sport blocks set along one horizontal spine (Summer sports left, Winter sports right); arcs above the spine = Summer first, below = Winter first; computed nested layout
 - Insight: Of the 100 Olympians who did both Summer and Winter Games in 1948-2016, 43 paired track and field with bobsleigh
+- Builds on: nothing
+
+## 019 Butterfly chart (back-to-back bars)
+
+- Family: comparison
+- Form: horizontal rect bars growing left and right from a central label column; rows = sports sorted by gap, left = share of medals won by nations absent from Moscow 1980, right = absent from Los Angeles 1984; two mirrored zero-based percent axes
+- Insight: The smaller Olympic boycott hurt more: nations missing in 1984 normally won 47% of medals, those missing in 1980, 31%
 - Builds on: nothing

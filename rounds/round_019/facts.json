@@ -1,0 +1,279 @@
+{
+  "medals": 1317,
+  "moscow_medals": 409,
+  "la_medals": 624,
+  "moscow_pct": 31,
+  "la_pct": 47,
+  "moscow_gold_pct": 30,
+  "la_gold_pct": 54,
+  "nations_at_moscow": 80,
+  "nations_at_la": 140,
+  "nations_1976_or_1988_not_at_moscow": 85,
+  "nations_1976_or_1988_not_at_la": 24,
+  "by_benchmark_year_pct": {
+    "1976": {
+      "moscow": 29.69,
+      "la": 50.73
+    },
+    "1988": {
+      "moscow": 32.24,
+      "la": 44.46
+    }
+  },
+  "sports": 23,
+  "sports_hit_harder_by_1984": 17,
+  "sports_dropped": [
+    "Synchronized Swimming",
+    "Table Tennis",
+    "Tennis"
+  ],
+  "medals_dropped": 34,
+  "medal_nations_missing_moscow": [
+    "AHO",
+    "ARG",
+    "BER",
+    "CAN",
+    "CHI",
+    "CHN",
+    "DJI",
+    "FRG",
+    "INA",
+    "IRI",
+    "ISV",
+    "JPN",
+    "KEN",
+    "KOR",
+    "MAR",
+    "NOR",
+    "PAK",
+    "PHI",
+    "SUR",
+    "THA",
+    "TUR",
+    "USA"
+  ],
+  "medal_nations_missing_la": [
+    "BUL",
+    "CUB",
+    "GDR",
+    "HUN",
+    "IRI",
+    "MGL",
+    "POL",
+    "PRK",
+    "TCH",
+    "URS"
+  ],
+  "missing_both": [
+    "IRI"
+  ],
+  "by_sport": [
+    {
+      "sport": "Canoeing",
+      "n": 69,
+      "moscow_n": 3,
+      "la_n": 52,
+      "moscow": 0.0435,
+      "la": 0.7536,
+      "gap": 0.7101
+    },
+    {
+      "sport": "Modern Pentathlon",
+      "n": 12,
+      "moscow_n": 0,
+      "la_n": 8,
+      "moscow": 0.0,
+      "la": 0.6667,
+      "gap": 0.6667
+    },
+    {
+      "sport": "Football",
+      "n": 6,
+      "moscow_n": 1,
+      "la_n": 4,
+      "moscow": 0.1667,
+      "la": 0.6667,
+      "gap": 0.5
+    },
+    {
+      "sport": "Weightlifting",
+      "n": 57,
+      "moscow_n": 15,
+      "la_n": 41,
+      "moscow": 0.2632,
+      "la": 0.7193,
+      "gap": 0.4561
+    },
+    {
+      "sport": "Gymnastics",
+      "n": 91,
+      "moscow_n": 18,
+      "la_n": 55,
+      "moscow": 0.1978,
+      "la": 0.6044,
+      "gap": 0.4066
+    },
+    {
+      "sport": "Handball",
+      "n": 12,
+      "moscow_n": 3,
+      "la_n": 7,
+      "moscow": 0.25,
+      "la": 0.5833,
+      "gap": 0.3333
+    },
+    {
+      "sport": "Cycling",
+      "n": 45,
+      "moscow_n": 7,
+      "la_n": 22,
+      "moscow": 0.1556,
+      "la": 0.4889,
+      "gap": 0.3333
+    },
+    {
+      "sport": "Rowing",
+      "n": 84,
+      "moscow_n": 18,
+      "la_n": 44,
+      "moscow": 0.2143,
+      "la": 0.5238,
+      "gap": 0.3095
+    },
+    {
+      "sport": "Wrestling",
+      "n": 120,
+      "moscow_n": 40,
+      "la_n": 66,
+      "moscow": 0.3333,
+      "la": 0.55,
+      "gap": 0.2167
+    },
+    {
+      "sport": "Shooting",
+      "n": 60,
+      "moscow_n": 16,
+      "la_n": 29,
+      "moscow": 0.2667,
+      "la": 0.4833,
+      "gap": 0.2167
+    },
+    {
+      "sport": "Fencing",
+      "n": 48,
+      "moscow_n": 11,
+      "la_n": 20,
+      "moscow": 0.2292,
+      "la": 0.4167,
+      "gap": 0.1875
+    },
+    {
+      "sport": "Athletics",
+      "n": 238,
+      "moscow_n": 74,
+      "la_n": 118,
+      "moscow": 0.3109,
+      "la": 0.4958,
+      "gap": 0.1849
+    },
+    {
+      "sport": "Water Polo",
+      "n": 6,
+      "moscow_n": 1,
+      "la_n": 2,
+      "moscow": 0.1667,
+      "la": 0.3333,
+      "gap": 0.1667
+    },
+    {
+      "sport": "Basketball",
+      "n": 12,
+      "moscow_n": 4,
+      "la_n": 5,
+      "moscow": 0.3333,
+      "la": 0.4167,
+      "gap": 0.0833
+    },
+    {
+      "sport": "Volleyball",
+      "n": 12,
+      "moscow_n": 5,
+      "la_n": 6,
+      "moscow": 0.4167,
+      "la": 0.5,
+      "gap": 0.0833
+    },
+    {
+      "sport": "Boxing",
+      "n": 92,
+      "moscow_n": 32,
+      "la_n": 38,
+      "moscow": 0.3478,
+      "la": 0.413,
+      "gap": 0.0652
+    },
+    {
+      "sport": "Swimming",
+      "n": 172,
+      "moscow_n": 73,
+      "la_n": 75,
+      "moscow": 0.4244,
+      "la": 0.436,
+      "gap": 0.0116
+    },
+    {
+      "sport": "Judo",
+      "n": 52,
+      "moscow_n": 21,
+      "la_n": 18,
+      "moscow": 0.4038,
+      "la": 0.3462,
+      "gap": -0.0577
+    },
+    {
+      "sport": "Sailing",
+      "n": 42,
+      "moscow_n": 15,
+      "la_n": 7,
+      "moscow": 0.3571,
+      "la": 0.1667,
+      "gap": -0.1905
+    },
+    {
+      "sport": "Hockey",
+      "n": 9,
+      "moscow_n": 3,
+      "la_n": 0,
+      "moscow": 0.3333,
+      "la": 0.0,
+      "gap": -0.3333
+    },
+    {
+      "sport": "Diving",
+      "n": 24,
+      "moscow_n": 16,
+      "la_n": 4,
+      "moscow": 0.6667,
+      "la": 0.1667,
+      "gap": -0.5
+    },
+    {
+      "sport": "Equestrianism",
+      "n": 36,
+      "moscow_n": 20,
+      "la_n": 0,
+      "moscow": 0.5556,
+      "la": 0.0,
+      "gap": -0.5556
+    },
+    {
+      "sport": "Archery",
+      "n": 18,
+      "moscow_n": 13,
+      "la_n": 3,
+      "moscow": 0.7222,
+      "la": 0.1667,
+      "gap": -0.5556
+    }
+  ]
+}
