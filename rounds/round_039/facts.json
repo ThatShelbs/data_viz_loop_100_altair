@@ -1,0 +1,109 @@
+{
+  "pairs": 37134,
+  "athletes": 19740,
+  "events": 342,
+  "counts": {
+    "Gold": {
+      "Gold": 365,
+      "Silver": 219,
+      "Bronze": 164,
+      "No medal": 888
+    },
+    "Silver": {
+      "Gold": 190,
+      "Silver": 179,
+      "Bronze": 148,
+      "No medal": 979
+    },
+    "Bronze": {
+      "Gold": 147,
+      "Silver": 148,
+      "Bronze": 133,
+      "No medal": 1083
+    },
+    "No medal": {
+      "Gold": 722,
+      "Silver": 832,
+      "Bronze": 931,
+      "No medal": 30006
+    }
+  },
+  "n": {
+    "Gold": 1636,
+    "Silver": 1496,
+    "Bronze": 1511,
+    "No medal": 32491
+  },
+  "next_result_pct": {
+    "Gold": {
+      "Gold": 22.3,
+      "Silver": 13.4,
+      "Bronze": 10.0,
+      "No medal": 54.3
+    },
+    "Silver": {
+      "Gold": 12.7,
+      "Silver": 12.0,
+      "Bronze": 9.9,
+      "No medal": 65.4
+    },
+    "Bronze": {
+      "Gold": 9.7,
+      "Silver": 9.8,
+      "Bronze": 8.8,
+      "No medal": 71.7
+    },
+    "No medal": {
+      "Gold": 2.2,
+      "Silver": 2.6,
+      "Bronze": 2.9,
+      "No medal": 92.4
+    }
+  },
+  "medal_again_pct": {
+    "Gold": 45.7,
+    "Silver": 34.6,
+    "Bronze": 28.3,
+    "No medal": 7.6
+  },
+  "squares": {
+    "Gold": {
+      "Gold": 22,
+      "Silver": 14,
+      "Bronze": 10,
+      "No medal": 54
+    },
+    "Silver": {
+      "Gold": 13,
+      "Silver": 12,
+      "Bronze": 10,
+      "No medal": 65
+    },
+    "Bronze": {
+      "Gold": 9,
+      "Silver": 10,
+      "Bronze": 9,
+      "No medal": 72
+    },
+    "No medal": {
+      "Gold": 2,
+      "Silver": 3,
+      "Bronze": 3,
+      "No medal": 92
+    }
+  },
+  "medallists_n": 4643,
+  "medallists_medal_pct": 36,
+  "others_n": 32491,
+  "others_medal_pct": 8,
+  "share_of_medals_won_by_others_pct": 59,
+  "bronze_vs_no_medal_ratio": 3.7,
+  "same_event_medallists_pct": 36,
+  "same_event_others_pct": 10,
+  "entered_again_pct": {
+    "Gold": 48.4,
+    "Silver": 44.3,
+    "Bronze": 40.6,
+    "No medal": 26.5
+  }
+}

@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (27), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (28), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (32), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (33), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -273,3 +273,10 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-t
 - Form: filled annular rings (arc marks) around a centre disc; two bullseyes side by side; ring = distance band of nations from the host city, centre = host itself, fill = percent change in share versus the Games before and after, printed on each ring
 - Insight: Olympic hosts win 25% more medals than usual, but the nations next door get no clear boost
 - Builds on: 1, 26
+
+## 039 Waffle chart small multiples (10 by 10 grids)
+
+- Family: unit and pictorial
+- Form: rect cells in four separate 10x10 grids of 100 squares each; one grid per previous result (gold, silver, bronze, no medal), squares filled from the bottom by next result in the same event, so filled height = chance of a medal; conditional shares
+- Insight: Olympic medallists who come back win another medal 36% of the time; for everyone else who returns, it is 8%
+- Builds on: 3, 4
