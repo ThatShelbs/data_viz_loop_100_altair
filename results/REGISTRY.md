@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (79), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (80), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (80), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (81), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 12, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 10, unit and pictorial 13, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -651,6 +651,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: line + points weaving through a shaded band of chance limits around a centre line; one large panel plus a grid of small ones, one per nation; x = eight Summer Games in order, y = medals won from 0, limits = range if the nation's medals were scattered at random over the Games; points outside the limits flagged; binomial limits
 - Insight: In 28 years, 18 of 25 big Olympic nations never had a Games too good or bad to be luck
 - Builds on: 8, 85
+
+## 094 Tug-of-war pictogram (rope teams and a shifted knot)
+
+- Family: unit and pictorial
+- Form: drawn rope-pulling figures on both ends of one rope per rival nation; figures per team = Olympic golds won (one per 100), knot position = share of gold-silver finishes won, measured from a zero centre line; head-to-head counts
+- Insight: The US outscored Australia 7.1 to 1 in Olympic golds, but only 53–42 when they finished first and second
+- Builds on: nothing
 
 ## 095 Voronoi treemap (paired circles of area-true polygon cells)
 

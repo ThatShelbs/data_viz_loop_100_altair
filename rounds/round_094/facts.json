@@ -1,0 +1,156 @@
+{
+  "rivals": [
+    {
+      "noc": "ITA",
+      "rival": "Italy",
+      "meetings": 43,
+      "us_won": 18,
+      "rival_won": 25,
+      "us_share_pct": 41.9,
+      "us_golds": 1103,
+      "rival_golds": 233,
+      "us_golds_per_rival_gold": 4.7,
+      "p_value_vs_even": 0.3604
+    },
+    {
+      "noc": "GDR",
+      "rival": "East Germany",
+      "meetings": 44,
+      "us_won": 19,
+      "rival_won": 25,
+      "us_share_pct": 43.2,
+      "us_golds": 167,
+      "rival_golds": 145,
+      "us_golds_per_rival_gold": 1.2,
+      "p_value_vs_even": 0.4514
+    },
+    {
+      "noc": "AUS",
+      "rival": "Australia",
+      "meetings": 95,
+      "us_won": 53,
+      "rival_won": 42,
+      "us_share_pct": 55.8,
+      "us_golds": 1044,
+      "rival_golds": 148,
+      "us_golds_per_rival_gold": 7.1,
+      "p_value_vs_even": 0.3049
+    },
+    {
+      "noc": "URS",
+      "rival": "Soviet Union",
+      "meetings": 77,
+      "us_won": 43,
+      "rival_won": 34,
+      "us_share_pct": 55.8,
+      "us_golds": 315,
+      "rival_golds": 393,
+      "us_golds_per_rival_gold": 0.8,
+      "p_value_vs_even": 0.362
+    },
+    {
+      "noc": "CAN",
+      "rival": "Canada",
+      "meetings": 89,
+      "us_won": 52,
+      "rival_won": 37,
+      "us_share_pct": 58.4,
+      "us_golds": 1092,
+      "rival_golds": 125,
+      "us_golds_per_rival_gold": 8.7,
+      "p_value_vs_even": 0.1374
+    },
+    {
+      "noc": "JPN",
+      "rival": "Japan",
+      "meetings": 50,
+      "us_won": 30,
+      "rival_won": 20,
+      "us_share_pct": 60.0,
+      "us_golds": 947,
+      "rival_golds": 152,
+      "us_golds_per_rival_gold": 6.2,
+      "p_value_vs_even": 0.2026
+    },
+    {
+      "noc": "GER",
+      "rival": "Germany",
+      "meetings": 75,
+      "us_won": 47,
+      "rival_won": 28,
+      "us_share_pct": 62.7,
+      "us_golds": 725,
+      "rival_golds": 304,
+      "us_golds_per_rival_gold": 2.4,
+      "p_value_vs_even": 0.037
+    },
+    {
+      "noc": "CHN",
+      "rival": "China",
+      "meetings": 43,
+      "us_won": 27,
+      "rival_won": 16,
+      "us_share_pct": 62.8,
+      "us_golds": 612,
+      "rival_golds": 237,
+      "us_golds_per_rival_gold": 2.6,
+      "p_value_vs_even": 0.1263
+    },
+    {
+      "noc": "GBR",
+      "rival": "Great Britain",
+      "meetings": 100,
+      "us_won": 63,
+      "rival_won": 37,
+      "us_share_pct": 63.0,
+      "us_golds": 1103,
+      "rival_golds": 252,
+      "us_golds_per_rival_gold": 4.4,
+      "p_value_vs_even": 0.012
+    },
+    {
+      "noc": "FRA",
+      "rival": "France",
+      "meetings": 59,
+      "us_won": 39,
+      "rival_won": 20,
+      "us_share_pct": 66.1,
+      "us_golds": 1103,
+      "rival_golds": 212,
+      "us_golds_per_rival_gold": 5.2,
+      "p_value_vs_even": 0.0183
+    }
+  ],
+  "australia": {
+    "noc": "AUS",
+    "rival": "Australia",
+    "meetings": 95,
+    "us_won": 53,
+    "rival_won": 42,
+    "us_share_pct": 55.8,
+    "us_golds": 1044,
+    "rival_golds": 148,
+    "us_golds_per_rival_gold": 7.1,
+    "p_value_vs_even": 0.3049
+  },
+  "australia_swimming": {
+    "meetings": 62,
+    "us_won": 38,
+    "rival_won": 24,
+    "us_golds": 242,
+    "rival_golds": 56,
+    "us_golds_per_rival_gold": 4.3
+  },
+  "clear_us_leads": [
+    "Germany",
+    "Great Britain",
+    "France"
+  ],
+  "rivals_ahead": [
+    "Italy",
+    "East Germany"
+  ],
+  "golds_per_figure": 100,
+  "first_year": 1896,
+  "last_year": 2016
+}
