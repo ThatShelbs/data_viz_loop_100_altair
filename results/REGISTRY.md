@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (37), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (38), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (42), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (43), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 2, distribution 6, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -343,3 +343,10 @@ Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-t
 - Form: drawn seesaws in a 4 by 3 grid; solid beam on a triangular pivot with a disc sized by weight at each end, drop between beam ends = partners' mean weight gap as % of the gap between random rivals, dashed beam = the rivals' gap (100%); within-event permutation benchmark
 - Insight: Synchronized divers are 33% closer in weight to their partner than to rivals; two-person dinghy crews are 23% further apart
 - Builds on: 33
+
+## 051 Split violin plot (men left, women right)
+
+- Family: distribution
+- Form: mirrored half-density areas around a vertical spine, one pair per race distance, mean dots joined by a line; three side-by-side panels (foot, ice, water) on one zero-based kg axis; kernel density of body weight
+- Insight: Male Olympic runners are 16 kg lighter at 10,000 m than at 100 m; speed skaters differ by 1 kg
+- Builds on: 2, 7

@@ -1,0 +1,491 @@
+{
+  "entries": 9080,
+  "with_weight": 8721,
+  "coverage_pct": 96,
+  "lowest_event_coverage_pct": 89,
+  "smallest_n": 74,
+  "In water F": {
+    "shortest_m": 50,
+    "longest_m": 10000,
+    "shortest_kg": 62.6,
+    "longest_kg": 61.2,
+    "lighter_kg": 1.5,
+    "lighter_whole_kg": 1,
+    "lighter_ci95": [
+      -0.1,
+      3.0
+    ],
+    "lighter_pct": 2,
+    "shorter_cm": 1.8
+  },
+  "In water M": {
+    "shortest_m": 50,
+    "longest_m": 10000,
+    "shortest_kg": 80.3,
+    "longest_kg": 77.0,
+    "lighter_kg": 3.4,
+    "lighter_whole_kg": 3,
+    "lighter_ci95": [
+      1.2,
+      5.5
+    ],
+    "lighter_pct": 4,
+    "shorter_cm": 4.0
+  },
+  "On foot F": {
+    "shortest_m": 100,
+    "longest_m": 10000,
+    "shortest_kg": 58.3,
+    "longest_kg": 48.9,
+    "lighter_kg": 9.4,
+    "lighter_whole_kg": 9,
+    "lighter_ci95": [
+      8.5,
+      10.3
+    ],
+    "lighter_pct": 16,
+    "shorter_cm": 3.2
+  },
+  "On foot M": {
+    "shortest_m": 100,
+    "longest_m": 10000,
+    "shortest_kg": 74.6,
+    "longest_kg": 58.7,
+    "lighter_kg": 15.9,
+    "lighter_whole_kg": 16,
+    "lighter_ci95": [
+      14.8,
+      17.0
+    ],
+    "lighter_pct": 21,
+    "shorter_cm": 5.3
+  },
+  "On ice F": {
+    "shortest_m": 500,
+    "longest_m": 5000,
+    "shortest_kg": 63.1,
+    "longest_kg": 62.0,
+    "lighter_kg": 1.1,
+    "lighter_whole_kg": 1,
+    "lighter_ci95": [
+      -0.5,
+      2.6
+    ],
+    "lighter_pct": 2,
+    "shorter_cm": -0.1
+  },
+  "On ice M": {
+    "shortest_m": 500,
+    "longest_m": 10000,
+    "shortest_kg": 78.8,
+    "longest_kg": 77.9,
+    "lighter_kg": 0.9,
+    "lighter_whole_kg": 1,
+    "lighter_ci95": [
+      -1.0,
+      2.8
+    ],
+    "lighter_pct": 1,
+    "shorter_cm": -1.6
+  },
+  "men_10km_skater_minus_runner_kg": 19.1,
+  "men_10km_swimmer_minus_runner_kg": 18.2,
+  "by_event": [
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 0,
+      "metres": 50,
+      "entries": 454,
+      "n": 424,
+      "mean": 62.6,
+      "sd": 6.9,
+      "height": 172.0
+    },
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 1,
+      "metres": 100,
+      "entries": 294,
+      "n": 285,
+      "mean": 63.8,
+      "sd": 6.2,
+      "height": 174.3
+    },
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 2,
+      "metres": 200,
+      "entries": 246,
+      "n": 232,
+      "mean": 63.3,
+      "sd": 6.1,
+      "height": 174.5
+    },
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 3,
+      "metres": 400,
+      "entries": 224,
+      "n": 215,
+      "mean": 62.7,
+      "sd": 6.8,
+      "height": 173.7
+    },
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 4,
+      "metres": 800,
+      "entries": 180,
+      "n": 173,
+      "mean": 62.5,
+      "sd": 6.7,
+      "height": 173.4
+    },
+    {
+      "panel": "In water",
+      "sex": "F",
+      "slot": 6,
+      "metres": 10000,
+      "entries": 75,
+      "n": 75,
+      "mean": 61.2,
+      "sd": 6.3,
+      "height": 170.2
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 0,
+      "metres": 50,
+      "entries": 464,
+      "n": 411,
+      "mean": 80.3,
+      "sd": 10.3,
+      "height": 186.4
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 1,
+      "metres": 100,
+      "entries": 381,
+      "n": 357,
+      "mean": 82.9,
+      "sd": 9.0,
+      "height": 189.2
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 2,
+      "metres": 200,
+      "entries": 297,
+      "n": 277,
+      "mean": 81.9,
+      "sd": 8.2,
+      "height": 188.1
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 3,
+      "metres": 400,
+      "entries": 241,
+      "n": 233,
+      "mean": 79.4,
+      "sd": 8.3,
+      "height": 186.3
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 5,
+      "metres": 1500,
+      "entries": 220,
+      "n": 208,
+      "mean": 77.3,
+      "sd": 8.0,
+      "height": 185.2
+    },
+    {
+      "panel": "In water",
+      "sex": "M",
+      "slot": 6,
+      "metres": 10000,
+      "entries": 75,
+      "n": 74,
+      "mean": 77.0,
+      "sd": 8.3,
+      "height": 182.4
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 0,
+      "metres": 100,
+      "entries": 447,
+      "n": 426,
+      "mean": 58.3,
+      "sd": 5.9,
+      "height": 166.3
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 1,
+      "metres": 200,
+      "entries": 311,
+      "n": 302,
+      "mean": 59.3,
+      "sd": 5.1,
+      "height": 168.9
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 2,
+      "metres": 400,
+      "entries": 302,
+      "n": 290,
+      "mean": 59.4,
+      "sd": 5.6,
+      "height": 170.5
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 3,
+      "metres": 800,
+      "entries": 265,
+      "n": 256,
+      "mean": 55.8,
+      "sd": 4.8,
+      "height": 168.3
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 4,
+      "metres": 1500,
+      "entries": 238,
+      "n": 234,
+      "mean": 52.3,
+      "sd": 4.7,
+      "height": 166.3
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 5,
+      "metres": 5000,
+      "entries": 235,
+      "n": 230,
+      "mean": 49.6,
+      "sd": 5.3,
+      "height": 163.8
+    },
+    {
+      "panel": "On foot",
+      "sex": "F",
+      "slot": 6,
+      "metres": 10000,
+      "entries": 197,
+      "n": 192,
+      "mean": 48.9,
+      "sd": 5.1,
+      "height": 163.1
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 0,
+      "metres": 100,
+      "entries": 523,
+      "n": 496,
+      "mean": 74.6,
+      "sd": 8.0,
+      "height": 177.8
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 1,
+      "metres": 200,
+      "entries": 393,
+      "n": 381,
+      "mean": 75.8,
+      "sd": 7.3,
+      "height": 180.9
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 2,
+      "metres": 400,
+      "entries": 349,
+      "n": 344,
+      "mean": 73.1,
+      "sd": 6.8,
+      "height": 181.3
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 3,
+      "metres": 800,
+      "entries": 359,
+      "n": 350,
+      "mean": 68.2,
+      "sd": 6.2,
+      "height": 180.4
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 4,
+      "metres": 1500,
+      "entries": 269,
+      "n": 258,
+      "mean": 64.6,
+      "sd": 5.9,
+      "height": 178.4
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 5,
+      "metres": 5000,
+      "entries": 241,
+      "n": 227,
+      "mean": 61.1,
+      "sd": 5.7,
+      "height": 175.2
+    },
+    {
+      "panel": "On foot",
+      "sex": "M",
+      "slot": 6,
+      "metres": 10000,
+      "entries": 205,
+      "n": 199,
+      "mean": 58.7,
+      "sd": 6.0,
+      "height": 172.5
+    },
+    {
+      "panel": "On ice",
+      "sex": "F",
+      "slot": 0,
+      "metres": 500,
+      "entries": 170,
+      "n": 170,
+      "mean": 63.1,
+      "sd": 5.8,
+      "height": 168.1
+    },
+    {
+      "panel": "On ice",
+      "sex": "F",
+      "slot": 1,
+      "metres": 1000,
+      "entries": 184,
+      "n": 182,
+      "mean": 63.4,
+      "sd": 5.6,
+      "height": 168.9
+    },
+    {
+      "panel": "On ice",
+      "sex": "F",
+      "slot": 2,
+      "metres": 1500,
+      "entries": 180,
+      "n": 177,
+      "mean": 63.0,
+      "sd": 5.7,
+      "height": 169.2
+    },
+    {
+      "panel": "On ice",
+      "sex": "F",
+      "slot": 3,
+      "metres": 3000,
+      "entries": 147,
+      "n": 144,
+      "mean": 61.8,
+      "sd": 6.0,
+      "height": 168.0
+    },
+    {
+      "panel": "On ice",
+      "sex": "F",
+      "slot": 4,
+      "metres": 5000,
+      "entries": 79,
+      "n": 77,
+      "mean": 62.0,
+      "sd": 5.7,
+      "height": 168.2
+    },
+    {
+      "panel": "On ice",
+      "sex": "M",
+      "slot": 0,
+      "metres": 500,
+      "entries": 196,
+      "n": 194,
+      "mean": 78.8,
+      "sd": 6.6,
+      "height": 179.8
+    },
+    {
+      "panel": "On ice",
+      "sex": "M",
+      "slot": 1,
+      "metres": 1000,
+      "entries": 206,
+      "n": 204,
+      "mean": 79.6,
+      "sd": 6.1,
+      "height": 181.1
+    },
+    {
+      "panel": "On ice",
+      "sex": "M",
+      "slot": 2,
+      "metres": 1500,
+      "entries": 210,
+      "n": 204,
+      "mean": 79.2,
+      "sd": 6.4,
+      "height": 181.8
+    },
+    {
+      "panel": "On ice",
+      "sex": "M",
+      "slot": 4,
+      "metres": 5000,
+      "entries": 146,
+      "n": 143,
+      "mean": 77.5,
+      "sd": 7.3,
+      "height": 181.5
+    },
+    {
+      "panel": "On ice",
+      "sex": "M",
+      "slot": 5,
+      "metres": 10000,
+      "entries": 77,
+      "n": 77,
+      "mean": 77.9,
+      "sd": 7.4,
+      "height": 181.5
+    }
+  ]
+}
