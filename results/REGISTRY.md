@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (38), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (39), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (43), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (44), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 2, distribution 6, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 2, distribution 7, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -343,6 +343,13 @@ Families so far: comparison 4, ranking 2, distribution 6, relationship 3, part-t
 - Form: drawn seesaws in a 4 by 3 grid; solid beam on a triangular pivot with a disc sized by weight at each end, drop between beam ends = partners' mean weight gap as % of the gap between random rivals, dashed beam = the rivals' gap (100%); within-event permutation benchmark
 - Insight: Synchronized divers are 33% closer in weight to their partner than to rivals; two-person dinghy crews are 23% further apart
 - Builds on: 33
+
+## 049 Box plot (box-and-whisker by Games, every couple dotted)
+
+- Family: distribution
+- Form: box + whisker rule + median tick + spread dots; two side-by-side panels (pairs, ice dance) on one zero-based y; x = Winter Games in time order, y = height difference in cm between the two partners, one dot per couple; quartile summary
+- Insight: The height gap between Olympic pairs skaters grew from 14 cm in the 1960s to 25 cm in the 2010s
+- Builds on: 7
 
 ## 051 Split violin plot (men left, women right)
 
