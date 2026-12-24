@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (45), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (46), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (49), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (50), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 3, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -364,6 +364,13 @@ Families so far: comparison 5, ranking 3, distribution 8, relationship 3, part-t
 - Form: mirrored half-density areas around a vertical spine, one pair per race distance, mean dots joined by a line; three side-by-side panels (foot, ice, water) on one zero-based kg axis; kernel density of body weight
 - Insight: Male Olympic runners are 16 kg lighter at 10,000 m than at 100 m; speed skaters differ by 1 kg
 - Builds on: 2, 7
+
+## 052 Decision tree on a probability axis
+
+- Family: hierarchy
+- Form: circle nodes sized by number of athletes joined by yes/no branches, one row per question; node x = medal rate on a zero-based percent axis, depth = question asked; binary splits chosen greedily on 2000-2012 and read out on 2016
+- Insight: Up to three yes-or-no questions sorted Rio's Olympians from a 6% medal rate to 50%
+- Builds on: 3, 39
 
 ## 053 Ranked bar chart (names against one group)
 
