@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (1).
+Named best prior insight by later competitors (votes): 001 (2).
 
-Named best prior chart by later competitors (votes): 001 (1).
+Named best prior chart by later competitors (votes): 001 (2).
 
-Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-to-whole 0, change over time 1, geospatial 0, flow and network 0, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
+Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 1, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -27,4 +27,11 @@ Families so far: comparison 0, ranking 0, distribution 0, relationship 0, part-t
 - Family: change over time
 - Form: vertical arrow rules + sloped connector rules + dots; one path over career stage; each vertical arrow = change from filtering to returners, each connector = same athletes at next stage; cohort-conditional rates
 - Insight: Second-time Olympians win medals more often, but 91% of the gain is who comes back
+- Builds on: nothing
+
+## 004 Sankey diagram
+
+- Family: flow and network
+- Form: area ribbons between rect nodes; three stages left to right (all champions, came back or not, result), ribbon thickness = number of champions, computed node positions
+- Insight: Half of Olympic champions don't defend their title, and only 1 in 9 wins it again
 - Builds on: nothing

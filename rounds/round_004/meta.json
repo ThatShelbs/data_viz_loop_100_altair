@@ -1,0 +1,16 @@
+{
+  "round": 4,
+  "chart_type": "Sankey diagram",
+  "chart_family": "flow and network",
+  "signature": "area ribbons between rect nodes; three stages left to right (all champions, came back or not, result), ribbon thickness = number of champions, computed node positions",
+  "insight_headline": "Half of Olympic champions don't defend their title, and only 1 in 9 wins it again",
+  "builds_on": [],
+  "best_prior_insight": 1,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It splits a familiar rarity into two measured causes, absence and defeat, and one glance at the band widths gives the answer."},
+  "columns_used": ["id", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["area", "rect", "text"],
+  "rows_plotted": 2994,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
