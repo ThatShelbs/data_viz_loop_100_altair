@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (31), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (32), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (36), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (37), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 4, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 4, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -301,3 +301,10 @@ Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-t
 - Form: stacked arc wedges growing outward from an inner circle; one spoke per event, grouped by sport around the circle and ordered by share of all-American events, radius = US share of the athletes in the event from 0 to 100% with the foreign share stacked outside it; radial sport labels, aligned table of other Games beside it
 - Insight: At the 1904 St. Louis Olympics, Americans faced no foreign opponent in 43 of 95 events
 - Builds on: 1
+
+## 043 Track map (era-by-era paths on a basemap)
+
+- Family: geospatial
+- Form: geoshape basemap zoomed to Europe and Africa + two line paths with a dot per era in time order; dot = median latitude and longitude (midpoint) of competing nations and of medals; geographic position
+- Insight: The midpoint of Olympic nations moved 2,800 km south, into Chad; the midpoint of medals moved only 800 km
+- Builds on: 10, 16

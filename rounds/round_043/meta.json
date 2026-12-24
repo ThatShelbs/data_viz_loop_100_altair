@@ -1,0 +1,48 @@
+{
+  "round": 43,
+  "chart_type": "Track map (era-by-era paths on a basemap)",
+  "chart_family": "geospatial",
+  "signature": "geoshape basemap zoomed to Europe and Africa + two line paths with a dot per era in time order; dot = median latitude and longitude (midpoint) of competing nations and of medals; geographic position",
+  "insight_headline": "The midpoint of Olympic nations moved 2,800 km south, into Chad; the midpoint of medals moved only 800 km",
+  "builds_on": [
+    10,
+    16
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It turns a century of Olympic expansion into two paths on one map, and shows that the medals stayed where the athletes did."
+  },
+  "columns_used": [
+    "id",
+    "noc",
+    "year",
+    "season",
+    "sport",
+    "event",
+    "medal",
+    "total",
+    "lat",
+    "lon"
+  ],
+  "marks_used": [
+    "geoshape",
+    "line",
+    "point",
+    "rule",
+    "text"
+  ],
+  "rows_plotted": 12,
+  "custom_layout": true,
+  "non_zero_axes": [
+    {
+      "field": "lat",
+      "reason": "geographic"
+    },
+    {
+      "field": "lon",
+      "reason": "geographic"
+    }
+  ]
+}
