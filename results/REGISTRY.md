@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (84), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (85), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (84), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (85), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 15, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 5, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 15, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -686,6 +686,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: custom drawn headstone shapes standing in rows on ground lines, one stone per dropped Olympic event with its last year carved on it; two plots of equal stone size (held once, held more than once), so plot area = number of events; a front row of large named stones; counts of event lifespans
 - Insight: Of the 277 events the Summer Olympics had dropped by 2016, 169 were held only once
 - Builds on: 1, 73
+
+## 098 Parallel coordinates plot (one line per nation across five measures)
+
+- Family: relationship
+- Form: one unbroken line per nation crossing five parallel vertical axes, each its own measure and unit from zero (athletes sent, events entered, medals won, medals per 100 athletes, share of entered events ending in a medal); three lines highlighted over 41 pale ones; aligned value rows under the axes; totals and ratios over four Games
+- Insight: In 2004-2016 Ethiopia won a medal in 42% of the Olympic events it entered, more often than the US (38%)
+- Builds on: 10
 
 ## 099 Galton board (balls falling through pegs into bins, chance v real)
 
