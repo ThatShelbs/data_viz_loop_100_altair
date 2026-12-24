@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (85), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (86), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (85), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (86), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 5, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 15, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 5, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 16, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -700,3 +700,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 5, part-
 - Form: two side-by-side drawn bean machines; triangular recombining lattice of pegs, one row per Olympic Games attended, step left = no medal, step right = medal, path thickness = athletes; one ball per athlete piled in six bins by number of medal-winning Games; left board = independent chance at the same medal rates, right board = real careers
 - Insight: If medals were luck, 1 of 545 five-time Olympians would have won one at every Games; 32 did
 - Builds on: 3, 39
+
+## 100 Loyalty stamp cards (dated stamps on drawn cards)
+
+- Family: unit and pictorial
+- Form: drawn rounded cards carrying round dated stamps, one stamp per Olympic Games attended in date order; one large card for one nation with a single prize stamp, small cards for the next four nations; ring colour = season; counts of Games attended without a sports medal
+- Insight: Monaco has been to 35 Olympics, and its only medal was for architecture
+- Builds on: 18, 79
