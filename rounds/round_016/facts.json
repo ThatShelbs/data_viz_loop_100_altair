@@ -1,0 +1,54 @@
+{
+  "tropic_latitude": 23.44,
+  "summer": {
+    "all_medals": 18198,
+    "tropical_medals": 1122,
+    "tropical_medal_share_pct": 6.17,
+    "tropical_nations": 119,
+    "tropical_nations_with_medal": 60,
+    "tropical_athlete_appearances": 25129,
+    "tropical_athlete_share_pct": 14.29,
+    "tropical_medals_per_100": 4.46,
+    "other_medals_per_100": 11.32,
+    "medals_tropic_to_35N": 403,
+    "medals_south_of_tropics": 968,
+    "top_tropical": {
+      "Cuba": 244,
+      "Brazil": 170,
+      "Kenya": 124,
+      "Jamaica": 94,
+      "Ethiopia": 62,
+      "India": 41
+    }
+  },
+  "winter": {
+    "all_medals": 3850,
+    "tropical_medals": 1,
+    "tropical_medal_share_pct": 0.03,
+    "tropical_nations": 42,
+    "tropical_nations_with_medal": 1,
+    "tropical_athlete_appearances": 377,
+    "tropical_athlete_share_pct": 1.04,
+    "tropical_medals_per_100": 0.27,
+    "other_medals_per_100": 10.7,
+    "medals_tropic_to_35N": 0,
+    "medals_south_of_tropics": 34,
+    "top_tropical": {
+      "Brazil": 1,
+      "Netherlands Antilles": 0,
+      "American Samoa": 0,
+      "Benin": 0,
+      "Bolivia": 0,
+      "Cayman Islands": 0
+    },
+    "expected_at_other_rate": 40.3,
+    "expected_at_summer_gap": 15.9,
+    "expected_at_tropical_summer_rate": 16.8,
+    "athletes_without_nation_2018_2026": 932
+  },
+  "summer_rate_ratio": 0.39,
+  "border_nations": {
+    "Summer": 126,
+    "Winter": 0
+  }
+}
