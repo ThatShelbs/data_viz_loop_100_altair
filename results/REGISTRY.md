@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (13), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (14), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (19), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (19), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -168,6 +168,13 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Form: floating rect columns + connector rules; x = sports in two ordered groups, each column starts where the last ended, bridging a start total to an end total on one zero-based gold-medal scale; era-to-era change
 - Insight: Britain's Summer Olympic golds jumped from 21 to 95, and 72% of the rise came in sports done sitting down
 - Builds on: 11
+
+## 024 Dumbbell plot (ranked rows with directional heads)
+
+- Family: ranking
+- Form: horizontal rule from hollow dot to filled triangle head, one row per nation in medal-table order; shared rank axis running to 1st at the right; hollow = rank by medals counted once per event, head = rank by medals handed to athletes
+- Insight: Count every medal handed to an athlete, and Serbia jumps from 31st to 11th in the Rio table
+- Builds on: 8
 
 ## 025 Podium glyph matrix
 

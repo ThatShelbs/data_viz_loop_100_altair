@@ -1,0 +1,39 @@
+{
+  "round": 24,
+  "chart_type": "Dumbbell plot (ranked rows with directional heads)",
+  "chart_family": "ranking",
+  "signature": "horizontal rule from hollow dot to filled triangle head, one row per nation in medal-table order; shared rank axis running to 1st at the right; hollow = rank by medals counted once per event, head = rank by medals handed to athletes",
+  "insight_headline": "Count every medal handed to an athlete, and Serbia jumps from 31st to 11th in the Rio table",
+  "builds_on": [
+    8
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 17,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "It is quicker to read than round 17 and questions a number everyone quotes, but it covers one Games and round 3's selection finding is deeper."
+  },
+  "columns_used": [
+    "games",
+    "noc",
+    "sport",
+    "event",
+    "medal",
+    "total",
+    "name"
+  ],
+  "marks_used": [
+    "rule",
+    "point",
+    "rect",
+    "text"
+  ],
+  "rows_plotted": 35,
+  "custom_layout": true,
+  "non_zero_axes": [
+    {
+      "field": "rank",
+      "reason": "rank"
+    }
+  ]
+}
