@@ -502,3 +502,7 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 65,1,submit,,,,2026-12-24T01:11:52
 64,1,qa,pass,,,2026-12-24T01:11:57
 64,1,accept,,,,2026-12-24T01:11:57
+66,1,claim,,,,2026-12-24T01:12:00
+70,1,start,,,62,2026-12-24T01:12:02
+63,1,qa,pass,,,2026-12-24T01:12:04
+63,1,accept,,,,2026-12-24T01:12:04

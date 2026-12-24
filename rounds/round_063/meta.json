@@ -1,0 +1,19 @@
+{
+  "round": 63,
+  "chart_type": "Lollipop chart small multiples (stems from zero by roster rank)",
+  "chart_family": "comparison",
+  "signature": "rule stems from a shared zero line to round heads, twelve per panel; x = teammates ordered shortest to tallest, y = change in mean height in cm between two eras; one large panel over four small comparison panels; rank-by-rank difference of means",
+  "insight_headline": "Olympic women's volleyball teams have grown 5 cm at the tall end and not at all at the short end",
+  "builds_on": [2, 7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It finds a pattern that averages hide, tests it against seven other team line-ups, and shows it as a staircase readable at a glance, though the link to the libero rule is timing, not proof."
+  },
+  "columns_used": ["id", "sex", "height", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["rule", "point", "text"],
+  "rows_plotted": 60,
+  "custom_layout": false,
+  "non_zero_axes": []
+}
