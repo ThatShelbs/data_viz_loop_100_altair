@@ -1,0 +1,227 @@
+{
+  "titles_linked": 3566,
+  "left_n_with_absent": 1808,
+  "absent_n": 129,
+  "absent_by_games": {
+    "1952": 1,
+    "1976": 2,
+    "1980": 35,
+    "1984": 78,
+    "2024": 12,
+    "2026": 1
+  },
+  "absent_by_sport": {
+    "Archery": 3,
+    "Athletics": 23,
+    "Boxing": 13,
+    "Canoeing": 3,
+    "Cycling": 1,
+    "Diving": 4,
+    "Equestrianism": 2,
+    "Fencing": 3,
+    "Figure Skating": 1,
+    "Gymnastics": 8,
+    "Judo": 5,
+    "Modern Pentathlon": 1,
+    "Shooting": 5,
+    "Swimming": 20,
+    "Taekwondo": 2,
+    "Weightlifting": 10,
+    "Wrestling": 25
+  },
+  "left_pct_with_absent": 22.0,
+  "back_country_absent": 6,
+  "left_compatriot_in_event_n": 1493,
+  "left_pct_compatriot_in_event": 26.6,
+  "titles": 3437,
+  "left_n": 1679,
+  "left_passed": 397,
+  "left_pct": 23.6,
+  "back_n": 1758,
+  "back_kept": 406,
+  "back_pct": 23.1,
+  "gap_points": -0.6,
+  "gap_ci95": [
+    -3.4,
+    2.3
+  ],
+  "back_compatriot_pct": 9.7,
+  "left_pct_same_sport_mix": 24.6,
+  "left_pct_no_merging": 22.8,
+  "sports_all": 39,
+  "sports_shown": 17,
+  "pct_of_titles_shown": 86,
+  "min_n": 20,
+  "sports": [
+    {
+      "sport": "Alpine Skiing",
+      "back_n": 65,
+      "kept": 8,
+      "left_n": 80,
+      "passed": 14,
+      "x": 12.3,
+      "y": 17.5,
+      "n": 145
+    },
+    {
+      "sport": "Athletics",
+      "back_n": 349,
+      "kept": 73,
+      "left_n": 273,
+      "passed": 72,
+      "x": 20.9,
+      "y": 26.4,
+      "n": 622
+    },
+    {
+      "sport": "Biathlon",
+      "back_n": 37,
+      "kept": 3,
+      "left_n": 24,
+      "passed": 4,
+      "x": 8.1,
+      "y": 16.7,
+      "n": 61
+    },
+    {
+      "sport": "Boxing",
+      "back_n": 34,
+      "kept": 16,
+      "left_n": 140,
+      "passed": 13,
+      "x": 47.1,
+      "y": 9.3,
+      "n": 174
+    },
+    {
+      "sport": "Canoeing",
+      "back_n": 64,
+      "kept": 15,
+      "left_n": 33,
+      "passed": 9,
+      "x": 23.4,
+      "y": 27.3,
+      "n": 97
+    },
+    {
+      "sport": "Cross Country Skiing",
+      "back_n": 50,
+      "kept": 5,
+      "left_n": 32,
+      "passed": 9,
+      "x": 10.0,
+      "y": 28.1,
+      "n": 82
+    },
+    {
+      "sport": "Cycling",
+      "back_n": 64,
+      "kept": 19,
+      "left_n": 70,
+      "passed": 11,
+      "x": 29.7,
+      "y": 15.7,
+      "n": 134
+    },
+    {
+      "sport": "Diving",
+      "back_n": 31,
+      "kept": 18,
+      "left_n": 37,
+      "passed": 20,
+      "x": 58.1,
+      "y": 54.1,
+      "n": 68
+    },
+    {
+      "sport": "Fencing",
+      "back_n": 59,
+      "kept": 11,
+      "left_n": 20,
+      "passed": 4,
+      "x": 18.6,
+      "y": 20.0,
+      "n": 79
+    },
+    {
+      "sport": "Gymnastics",
+      "back_n": 101,
+      "kept": 28,
+      "left_n": 92,
+      "passed": 23,
+      "x": 27.7,
+      "y": 25.0,
+      "n": 193
+    },
+    {
+      "sport": "Judo",
+      "back_n": 54,
+      "kept": 15,
+      "left_n": 73,
+      "passed": 9,
+      "x": 27.8,
+      "y": 12.3,
+      "n": 127
+    },
+    {
+      "sport": "Shooting",
+      "back_n": 115,
+      "kept": 14,
+      "left_n": 49,
+      "passed": 9,
+      "x": 12.2,
+      "y": 18.4,
+      "n": 164
+    },
+    {
+      "sport": "Short Track Speed Skating",
+      "back_n": 20,
+      "kept": 8,
+      "left_n": 20,
+      "passed": 8,
+      "x": 40.0,
+      "y": 40.0,
+      "n": 40
+    },
+    {
+      "sport": "Speed Skating",
+      "back_n": 97,
+      "kept": 19,
+      "left_n": 65,
+      "passed": 19,
+      "x": 19.6,
+      "y": 29.2,
+      "n": 162
+    },
+    {
+      "sport": "Swimming",
+      "back_n": 159,
+      "kept": 43,
+      "left_n": 198,
+      "passed": 47,
+      "x": 27.0,
+      "y": 23.7,
+      "n": 357
+    },
+    {
+      "sport": "Weightlifting",
+      "back_n": 54,
+      "kept": 19,
+      "left_n": 105,
+      "passed": 28,
+      "x": 35.2,
+      "y": 26.7,
+      "n": 159
+    },
+    {
+      "sport": "Wrestling",
+      "back_n": 116,
+      "kept": 30,
+      "left_n": 175,
+      "passed": 41,
+      "x": 25.9,
+      "y": 23.4,
+      "n": 291
+    }
+  ]
+}

@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (24), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (25), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (29), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (30), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -224,6 +224,13 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-t
 - Form: equal points on concentric circles forming one ring; one dot per Olympic champion, angular sector and colour = which of their Games brought the first gold, so sector size = share of champions; aligned table of the chance per attempt beside it
 - Insight: 72% of Olympic champions won gold at their very first Games
 - Builds on: 3, 4
+
+## 032 Bubble chart (labelled scatter with parity diagonal)
+
+- Family: relationship
+- Form: unconnected circles sized by area, one per sport; equal-scale plane, x = rate at which returning champions keep the title, y = rate at which a compatriot wins when the champion leaves; diagonal parity rule splits the plane; overall value as crosshair
+- Insight: When an Olympic champion leaves, a compatriot wins the next title about as often (24%) as returning champions do (23%)
+- Builds on: 4
 
 ## 033 Hexbin map (labelled hexagonal tiling of a two-variable plane)
 
