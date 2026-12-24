@@ -1,0 +1,16 @@
+{
+  "round": 31,
+  "chart_type": "Dot donut (ring of one dot per champion)",
+  "chart_family": "part-to-whole",
+  "signature": "equal points on concentric circles forming one ring; one dot per Olympic champion, angular sector and colour = which of their Games brought the first gold, so sector size = share of champions; aligned table of the chance per attempt beside it",
+  "insight_headline": "72% of Olympic champions won gold at their very first Games",
+  "builds_on": [3, 4],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It overturns the try-again story of Olympic gold with one number, explains it with vanishing second tries and odds that are level only when team golds count (solo-event odds rise at the second Games), and reads faster than round 1's 15-row grid."},
+  "columns_used": ["id", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["circle", "text", "rule"],
+  "rows_plotted": 5280,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

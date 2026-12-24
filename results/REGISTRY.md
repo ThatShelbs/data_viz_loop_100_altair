@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (19), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (20), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (24), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (25), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 2, change over time 4, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-to-whole 3, change over time 4, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -217,3 +217,10 @@ Families so far: comparison 4, ranking 1, distribution 2, relationship 2, part-t
 - Form: rect day cells with date numbers; three month pages side by side, columns = weekday, rows = week; fill = state of the day (Games really on, extra days needed at the 1932 pace, neither); counterfactual length = events / 1932 events per day
 - Insight: At the pace of 1932, the Paris 2024 Olympics would have lasted 45 days, not 17
 - Builds on: nothing
+
+## 031 Dot donut (ring of one dot per champion)
+
+- Family: part-to-whole
+- Form: equal points on concentric circles forming one ring; one dot per Olympic champion, angular sector and colour = which of their Games brought the first gold, so sector size = share of champions; aligned table of the chance per attempt beside it
+- Insight: 72% of Olympic champions won gold at their very first Games
+- Builds on: 3, 4
