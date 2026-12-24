@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (54), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (55), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (57), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (58), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 9, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -455,6 +455,13 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: line over shaded area from a zero line; two side-by-side panels (men, women); x = percentile of body weight from lightest to heaviest, y = kg gained at that percentile between two eras; dashed counterfactual line with the sport mix held fixed; aligned then/now weights beneath; quantile differences
 - Insight: In 44 years, the heavy end of the men's Olympic field gained 10 kg; the light end, only 2 kg
 - Builds on: 2, 7, 40
+
+## 065 Wedge chart (gap between two paths sliced by cause)
+
+- Family: change over time
+- Form: area wedges + line; two paths fanning out from one zero point (height growth inside sports vs the plain average), the gap between them sliced into cause wedges; panels for women and men; x = Games, y = change in cm since 1976 from 0; chained mix/within decomposition
+- Insight: Sport for sport, Olympic women got 2.7 cm taller from 1976 to 2016; their overall average rose only 0.5 cm
+- Builds on: 3, 7
 
 ## 067 Percentile fan chart (nested quantile bands over time)
 

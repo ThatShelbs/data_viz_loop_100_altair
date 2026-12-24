@@ -1,0 +1,78 @@
+{
+  "women": {
+    "average_change_cm": 0.5,
+    "average_change_cm_2dp": 0.46,
+    "inside_sports_change_cm": 2.7,
+    "sport_mix_effect_cm": -2.2,
+    "newer_sports_effect_cm": -1.1,
+    "older_sports_mix_effect_cm": -1.2,
+    "mean_height_1976": 169.6,
+    "mean_height_2016": 170.0,
+    "newer_share_2016_pct": 37,
+    "newer_mean_height_2016": 168.0,
+    "older_mean_height_2016": 171.2,
+    "tall_share_1976_pct": 30,
+    "tall_share_2016_pct": 11,
+    "sports_1976": 14,
+    "sports_2016": 31,
+    "sports_with_20_athletes_both_years": 12,
+    "of_which_taller_in_2016": 10,
+    "coverage_pct": {
+      "1976": 99,
+      "1988": 98,
+      "1992": 80,
+      "1996": 85,
+      "2000": 99,
+      "2004": 100,
+      "2008": 99,
+      "2012": 99,
+      "2016": 99
+    },
+    "from_1960": {
+      "average": 4.4,
+      "inside": 3.8
+    },
+    "from_1972": {
+      "average": 2.7,
+      "inside": 3.2
+    }
+  },
+  "men": {
+    "average_change_cm": 3.3,
+    "average_change_cm_2dp": 3.3,
+    "inside_sports_change_cm": 3.0,
+    "sport_mix_effect_cm": 0.3,
+    "newer_sports_effect_cm": -0.1,
+    "older_sports_mix_effect_cm": 0.4,
+    "mean_height_1976": 178.9,
+    "mean_height_2016": 182.2,
+    "newer_share_2016_pct": 10,
+    "newer_mean_height_2016": 182.2,
+    "older_mean_height_2016": 182.1,
+    "tall_share_1976_pct": 14,
+    "tall_share_2016_pct": 11,
+    "sports_1976": 23,
+    "sports_2016": 30,
+    "sports_with_20_athletes_both_years": 23,
+    "of_which_taller_in_2016": 21,
+    "coverage_pct": {
+      "1976": 96,
+      "1988": 96,
+      "1992": 80,
+      "1996": 87,
+      "2000": 99,
+      "2004": 100,
+      "2008": 98,
+      "2012": 98,
+      "2016": 98
+    },
+    "from_1960": {
+      "average": 5.8,
+      "inside": 5.2
+    },
+    "from_1972": {
+      "average": 3.9,
+      "inside": 3.8
+    }
+  }
+}

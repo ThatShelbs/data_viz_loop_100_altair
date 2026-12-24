@@ -1,0 +1,16 @@
+{
+  "round": 65,
+  "chart_type": "Wedge chart (gap between two paths sliced by cause)",
+  "chart_family": "change over time",
+  "signature": "area wedges + line; two paths fanning out from one zero point (height growth inside sports vs the plain average), the gap between them sliced into cause wedges; panels for women and men; x = Games, y = change in cm since 1976 from 0; chained mix/within decomposition",
+  "insight_headline": "Sport for sport, Olympic women got 2.7 cm taller from 1976 to 2016; their overall average rose only 0.5 cm",
+  "builds_on": [3, 7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "Like round 3 it splits an average into real change and a change in who is counted, but the split is drawn directly as wedges and men serve as the comparison."},
+  "columns_used": ["id", "sex", "height", "year", "season", "sport"],
+  "marks_used": ["area", "line", "point", "rule", "text"],
+  "rows_plotted": 18,
+  "custom_layout": false,
+  "non_zero_axes": [{"field": "year", "reason": "time"}, {"field": "a", "reason": "time"}, {"field": "x", "reason": "time"}]
+}
