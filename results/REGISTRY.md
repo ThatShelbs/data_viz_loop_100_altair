@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (61), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (62), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (64), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (65), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 8, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 8, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -525,3 +525,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: tapered trail marks with a round head in one plane; one comet per sport, tail = men, head = women; x = entries (square-root scale from 0), y = medals per 100 entries from 0; men-only sports as plain dots; aligned side strip with two aggregate comets, one rising, one falling (Simpson reversal)
 - Insight: Women had better medal odds than men in all 12 Olympic sports with individual events for both, but worse overall
 - Builds on: 5, 12
+
+## 079 Proportional pie chart trellis (pies sized by total)
+
+- Family: part-to-whole
+- Form: arc pie slices; 2 rows (all competitors, Europe only) by 5 Summer Games in time order; pie area = number of competitors on one scale, highlighted slice = artists, so slice area compares counts and angle compares shares; distinct-person counts
+- Insight: At the 1932 Olympics, 31% of competitors were artists
+- Builds on: 9

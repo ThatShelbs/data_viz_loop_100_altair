@@ -1,0 +1,121 @@
+{
+  "all": {
+    "1912": {
+      "competitors": 2409,
+      "artists": 33,
+      "athletes": 2376,
+      "in_both": 1,
+      "artist_pct": 1.4
+    },
+    "1920": {
+      "competitors": 2676,
+      "artists": 11,
+      "athletes": 2665,
+      "in_both": 0,
+      "artist_pct": 0.4
+    },
+    "1924": {
+      "competitors": 3256,
+      "artists": 189,
+      "athletes": 3067,
+      "in_both": 0,
+      "artist_pct": 5.8
+    },
+    "1928": {
+      "competitors": 3247,
+      "artists": 370,
+      "athletes": 2877,
+      "in_both": 0,
+      "artist_pct": 11.4
+    },
+    "1932": {
+      "competitors": 1922,
+      "artists": 588,
+      "athletes": 1334,
+      "in_both": 1,
+      "artist_pct": 30.6
+    },
+    "1936": {
+      "competitors": 4484,
+      "artists": 527,
+      "athletes": 3957,
+      "in_both": 2,
+      "artist_pct": 11.8
+    },
+    "1948": {
+      "competitors": 4402,
+      "artists": 330,
+      "athletes": 4072,
+      "in_both": 2,
+      "artist_pct": 7.5
+    }
+  },
+  "europe": {
+    "1912": {
+      "competitors": 2134,
+      "artists": 29,
+      "athletes": 2105,
+      "in_both": 0,
+      "artist_pct": 1.4
+    },
+    "1920": {
+      "competitors": 2220,
+      "artists": 11,
+      "athletes": 2209,
+      "in_both": 0,
+      "artist_pct": 0.5
+    },
+    "1924": {
+      "competitors": 2602,
+      "artists": 182,
+      "athletes": 2420,
+      "in_both": 0,
+      "artist_pct": 7.0
+    },
+    "1928": {
+      "competitors": 2578,
+      "artists": 323,
+      "athletes": 2255,
+      "in_both": 0,
+      "artist_pct": 12.5
+    },
+    "1932": {
+      "competitors": 935,
+      "artists": 338,
+      "athletes": 597,
+      "in_both": 1,
+      "artist_pct": 36.1
+    },
+    "1936": {
+      "competitors": 3274,
+      "artists": 401,
+      "athletes": 2873,
+      "in_both": 2,
+      "artist_pct": 12.2
+    },
+    "1948": {
+      "competitors": 2846,
+      "artists": 293,
+      "athletes": 2553,
+      "in_both": 2,
+      "artist_pct": 10.3
+    }
+  },
+  "headline_artist_pct_1932": 31,
+  "europe_athletes_fall_pct_1928_1932": 74,
+  "europe_artists_1928": 323,
+  "europe_artists_1932": 338,
+  "artist_pct_1932_if_europe_sent_1928_athletes": 16.4,
+  "nations_with_artists_but_no_athletes_1932": 10,
+  "belgium_1932": {
+    "competitors": 36,
+    "artists": 29,
+    "athletes": 7,
+    "in_both": 0,
+    "artist_pct": 80.6
+  },
+  "non_europe_artists_1928": 47,
+  "non_europe_artists_1932": 250,
+  "usa_artists_1928": 45,
+  "usa_artists_1932": 193
+}
