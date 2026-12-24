@@ -1,0 +1,16 @@
+{
+  "round": 7,
+  "chart_type": "Vector fan from a common origin",
+  "chart_family": "relationship",
+  "signature": "rule arrows + rotated triangle heads; one shared plane with zero at the common origin, x = change in mean height, y = change in mean weight, one arrow per event, dashed constant-build reference curve; era-to-era difference of means",
+  "insight_headline": "Since the 1960s, Olympic high jumpers have grown 6 cm without gaining weight, while shot putters have gained 14 kg",
+  "builds_on": [2],
+  "best_prior_insight": 1,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "One glance shows bodies fanning out in opposite directions, and the same-build line separates growing taller from changing shape."},
+  "columns_used": ["id", "sex", "height", "weight", "games", "year", "season", "sport", "event"],
+  "marks_used": ["rule", "point", "line", "text"],
+  "rows_plotted": 22,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

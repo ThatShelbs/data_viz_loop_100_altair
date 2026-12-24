@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (3), 002 (1), 003 (1).
+Named best prior insight by later competitors (votes): 001 (4), 002 (1), 003 (1).
 
-Named best prior chart by later competitors (votes): 001 (4), 002 (1).
+Named best prior chart by later competitors (votes): 001 (5), 002 (1).
 
-Families so far: comparison 1, ranking 0, distribution 0, relationship 1, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 1, ranking 0, distribution 0, relationship 2, part-to-whole 0, change over time 1, geospatial 0, flow and network 1, hierarchy 0, uncertainty and statistics 1, unit and pictorial 2, table and matrix 0, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -49,6 +49,13 @@ Families so far: comparison 1, ranking 0, distribution 0, relationship 1, part-t
 - Form: rect name tiles + text; one column per sport, one labelled tile per nation carrying its name and year, stacked from a shared baseline in date order; column height = number of nations; reference share under each column
 - Insight: Track and field or boxing gave 45 of 82 newcomers their first Olympic medal; swimming gave 2
 - Builds on: nothing
+
+## 007 Vector fan from a common origin
+
+- Family: relationship
+- Form: rule arrows + rotated triangle heads; one shared plane with zero at the common origin, x = change in mean height, y = change in mean weight, one arrow per event, dashed constant-build reference curve; era-to-era difference of means
+- Insight: Since the 1960s, Olympic high jumpers have grown 6 cm without gaining weight, while shot putters have gained 14 kg
+- Builds on: 2
 
 ## 009 Nested proportional circles (ring and disc matrix)
 
