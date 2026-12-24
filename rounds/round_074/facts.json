@@ -1,0 +1,181 @@
+{
+  "shared_sports": 12,
+  "all_sports": 20,
+  "one_sex_sports": 8,
+  "shared_sports_women_higher": 12,
+  "same_games_only_women_higher": 12,
+  "shared_odds_women": 7.8,
+  "shared_odds_men": 6.2,
+  "all_odds_women": 7.8,
+  "all_odds_men": 8.4,
+  "entries_women": 10817,
+  "entries_men": 30333,
+  "medals_women": 841,
+  "medals_men": 2561,
+  "combat_entries": 7743,
+  "combat_medals": 1158,
+  "combat_odds": 15.0,
+  "men_odds_without_combat": 6.2,
+  "combat_share_of_men_entries_pct": 26,
+  "combat_share_of_men_medals_pct": 45,
+  "combat_first_women_year": {
+    "Boxing": 2012,
+    "Judo": 1992,
+    "Weightlifting": 2000,
+    "Wrestling": 2004
+  },
+  "combat_first_women_earliest": 1992,
+  "other_men_only_entries": 522,
+  "other_men_only_medals": 30,
+  "other_men_only_sports": {
+    "Equestrianism": {
+      "entries": 73,
+      "games": [
+        1960
+      ]
+    },
+    "Modern Pentathlon": {
+      "entries": 411,
+      "games": [
+        1960,
+        1964,
+        1968,
+        1972,
+        1976,
+        1980,
+        1984,
+        1988
+      ]
+    },
+    "Sailing": {
+      "entries": 38,
+      "games": [
+        1984
+      ]
+    }
+  },
+  "women_only_sports": [
+    "Synchronized Swimming"
+  ],
+  "women_only_entries": 96,
+  "women_only_medals": 6,
+  "entrants_per_event_women": 39,
+  "entrants_per_event_men": 49,
+  "nations_per_event_women": 19,
+  "nations_per_event_men": 25,
+  "gymnastics_share_of_women_entries_pct": 34,
+  "athlete_level_women": 10.8,
+  "athlete_level_men": 10.7,
+  "later_1992_2016_women": 8.6,
+  "later_1992_2016_men": 8.4,
+  "later_shared_sports": 22,
+  "later_women_higher": 18,
+  "sports": [
+    {
+      "sport": "Archery",
+      "men_entries": 276,
+      "women_entries": 205,
+      "men_odds": 5.43,
+      "women_odds": 7.32
+    },
+    {
+      "sport": "Athletics",
+      "men_entries": 7098,
+      "women_entries": 2837,
+      "men_odds": 7.42,
+      "women_odds": 10.4
+    },
+    {
+      "sport": "Canoeing",
+      "men_entries": 445,
+      "women_entries": 128,
+      "men_odds": 17.53,
+      "women_odds": 21.09
+    },
+    {
+      "sport": "Cycling",
+      "men_entries": 1832,
+      "women_entries": 110,
+      "men_odds": 5.35,
+      "women_odds": 8.18
+    },
+    {
+      "sport": "Diving",
+      "men_entries": 464,
+      "women_entries": 369,
+      "men_odds": 10.34,
+      "women_odds": 13.01
+    },
+    {
+      "sport": "Fencing",
+      "men_entries": 1372,
+      "women_entries": 345,
+      "men_odds": 5.25,
+      "women_odds": 6.96
+    },
+    {
+      "sport": "Gymnastics",
+      "men_entries": 5608,
+      "women_entries": 3717,
+      "men_odds": 3.16,
+      "women_odds": 3.5
+    },
+    {
+      "sport": "Rowing",
+      "men_entries": 128,
+      "women_entries": 51,
+      "men_odds": 18.75,
+      "women_odds": 23.53
+    },
+    {
+      "sport": "Shooting",
+      "men_entries": 1301,
+      "women_entries": 244,
+      "men_odds": 5.76,
+      "women_odds": 8.61
+    },
+    {
+      "sport": "Swimming",
+      "men_entries": 3416,
+      "women_entries": 2619,
+      "men_odds": 7.38,
+      "women_odds": 9.43
+    },
+    {
+      "sport": "Table Tennis",
+      "men_entries": 64,
+      "women_entries": 48,
+      "men_odds": 4.69,
+      "women_odds": 6.25
+    },
+    {
+      "sport": "Tennis",
+      "men_entries": 64,
+      "women_entries": 48,
+      "men_odds": 6.25,
+      "women_odds": 8.33
+    }
+  ],
+  "men_only": [
+    {
+      "sport": "Boxing",
+      "entries": 2534,
+      "odds": 13.89
+    },
+    {
+      "sport": "Judo",
+      "entries": 1040,
+      "odds": 14.9
+    },
+    {
+      "sport": "Weightlifting",
+      "entries": 1426,
+      "odds": 14.52
+    },
+    {
+      "sport": "Wrestling",
+      "entries": 2743,
+      "odds": 16.19
+    }
+  ]
+}
