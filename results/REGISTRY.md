@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 001 (7), 003 (4), 002 (1).
+Named best prior insight by later competitors (votes): 001 (8), 003 (4), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (9), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (10), 002 (2), 006 (1).
 
-Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 0, hybrid 0.
+Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 1, geospatial 1, flow and network 1, hierarchy 0, uncertainty and statistics 2, unit and pictorial 2, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -91,6 +91,13 @@ Families so far: comparison 2, ranking 0, distribution 2, relationship 2, part-t
 - Form: rect tiles on a computed layout; one full-width row per nation, row thickness = medals won, horizontal split = women's vs men's share, common reference line at the programme-wide women's share, so area past the line = surplus medals
 - Insight: Women won 59% of China's Olympic medals, though only 43% of medals were in women's events
 - Builds on: 5
+
+## 013 Heatmap (sport by age-band matrix)
+
+- Family: table and matrix
+- Form: rect cells with printed values in a regular matrix; rows = 42 sports split into three blocks by whether the gap between two age bands is statistically clear, ordered by their ratio, columns = five age bands, diverging colour = medal rate relative to the sport's own average
+- Insight: In 15 Olympic sports, ages 30-34 clearly won medals more often than ages 20-24; the reverse held in 5
+- Builds on: 3
 
 ## 014 Ridgeline plot
 

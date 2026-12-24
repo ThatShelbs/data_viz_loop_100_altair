@@ -1,0 +1,34 @@
+{
+  "round": 13,
+  "chart_type": "Heatmap (sport by age-band matrix)",
+  "chart_family": "table and matrix",
+  "signature": "rect cells with printed values in a regular matrix; rows = 42 sports split into three blocks by whether the gap between two age bands is statistically clear, ordered by their ratio, columns = five age bands, diverging colour = medal rate relative to the sport's own average",
+  "insight_headline": "In 15 Olympic sports, ages 30-34 clearly won medals more often than ages 20-24; the reverse held in 5",
+  "builds_on": [
+    3
+  ],
+  "best_prior_insight": 1,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "It corrects a common belief across 42 sports in one readable matrix, but round 001 has a sharper single number and a more striking picture."
+  },
+  "columns_used": [
+    "id",
+    "sex",
+    "age",
+    "noc",
+    "games",
+    "year",
+    "sport",
+    "medal"
+  ],
+  "marks_used": [
+    "rect",
+    "text",
+    "rule"
+  ],
+  "rows_plotted": 210,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
