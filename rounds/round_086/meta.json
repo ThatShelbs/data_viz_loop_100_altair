@@ -1,0 +1,35 @@
+{
+  "round": 86,
+  "chart_type": "Filled contour map (topographic medal-odds surface)",
+  "chart_family": "relationship",
+  "signature": "filled isoline bands (rect runs) + contour lines (rules) on a smoothed surface; x = years older or younger than the average rival in the event, y = previous Games attended from 0, colour = medals won relative to an even share; kernel-smoothed observed/expected ratio, blank where too few athletes",
+  "insight_headline": "Older Olympians beat the odds only if they have been before; older first-timers win 15% fewer medals than their share",
+  "builds_on": [
+    3,
+    13
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It overturns a reading most fans would make, that older athletes have an edge, and one surface shows both the reversal and where it ends."
+  },
+  "columns_used": [
+    "id",
+    "age",
+    "games",
+    "year",
+    "season",
+    "sport",
+    "event",
+    "medal"
+  ],
+  "marks_used": [
+    "rect",
+    "rule",
+    "text"
+  ],
+  "rows_plotted": 2765,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

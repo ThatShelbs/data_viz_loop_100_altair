@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (73), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (74), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (75), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (76), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 10, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -602,6 +602,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: points sorted by result around a zero line, one per analysis variant (48), over an aligned dot matrix marking which choice of season, medal, window, average and period made each variant; pale second series = home-Games boost under the same variants; yes-count column per choice
 - Insight: Does hosting the Olympics bring lasting medal gains? It depends how you ask: 29 ways say yes, 19 say no
 - Builds on: 1, 26, 38
+
+## 086 Filled contour map (topographic medal-odds surface)
+
+- Family: relationship
+- Form: filled isoline bands (rect runs) + contour lines (rules) on a smoothed surface; x = years older or younger than the average rival in the event, y = previous Games attended from 0, colour = medals won relative to an even share; kernel-smoothed observed/expected ratio, blank where too few athletes
+- Insight: Older Olympians beat the odds only if they have been before; older first-timers win 15% fewer medals than their share
+- Builds on: 3, 13
 
 ## 087 Horizon chart (folded two-year bands, one strip per sport)
 
