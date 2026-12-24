@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (61), 001 (8), 002 (1), 047 (1).
+Named best prior insight by later competitors (votes): 003 (61), 001 (8), 002 (1), 047 (1), 026 (1).
 
 Named best prior chart by later competitors (votes): 001 (64), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 8, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -511,6 +511,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: tilted closed ellipses, one per sport, each drawn from the mean and covariance of its athletes to hold about the middle half, with a centre dot; two side-by-side panels (1960s, 2008-2016) on one plane, x = weight and y = height versus the average sport, both crossing at 0; average gap between sport centres
 - Insight: The height gap between Olympic men's sports has grown 57% since the 1960s
 - Builds on: 7, 33
+
+## 073 Tally chart (five-bar gates)
+
+- Family: unit and pictorial
+- Form: slanted and upright rule strokes in groups of five, four uprights crossed by a slash; one row per Summer host, one stroke per event new to the Olympics, stroke highlighted if the host won it; aligned rate columns for new and established events; counts
+- Insight: From 1988 to 2016, Summer Olympic hosts won 20% of brand-new events but only 7% of established ones
+- Builds on: 1, 26
 
 ## 074 Comet chart (tapered trails from men to women)
 

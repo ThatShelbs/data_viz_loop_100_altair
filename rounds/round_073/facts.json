@@ -1,0 +1,137 @@
+{
+  "new_won": 22,
+  "new_n": 112,
+  "new_pct": 19.64,
+  "old_won": 156,
+  "old_n": 2164,
+  "old_pct": 7.21,
+  "ratio": 2.7,
+  "by_games": {
+    "1988": {
+      "new": [
+        4,
+        13,
+        30.77
+      ],
+      "established": [
+        8,
+        224,
+        3.57
+      ]
+    },
+    "1992": {
+      "new": [
+        2,
+        16,
+        12.5
+      ],
+      "established": [
+        11,
+        241,
+        4.56
+      ]
+    },
+    "1996": {
+      "new": [
+        6,
+        21,
+        28.57
+      ],
+      "established": [
+        38,
+        250,
+        15.2
+      ]
+    },
+    "2000": {
+      "new": [
+        3,
+        34,
+        8.82
+      ],
+      "established": [
+        13,
+        266,
+        4.89
+      ]
+    },
+    "2004": {
+      "new": [
+        0,
+        6,
+        0.0
+      ],
+      "established": [
+        6,
+        295,
+        2.03
+      ]
+    },
+    "2008": {
+      "new": [
+        2,
+        8,
+        25.0
+      ],
+      "established": [
+        49,
+        294,
+        16.67
+      ]
+    },
+    "2012": {
+      "new": [
+        4,
+        9,
+        44.44
+      ],
+      "established": [
+        25,
+        293,
+        8.53
+      ]
+    },
+    "2016": {
+      "new": [
+        1,
+        5,
+        20.0
+      ],
+      "established": [
+        6,
+        301,
+        1.99
+      ]
+    }
+  },
+  "games_with_higher_new_rate": 7,
+  "same_sport_n": 89,
+  "same_sport_won": 17,
+  "same_sport_expected": 8.3,
+  "new_sport_n": 23,
+  "new_sport_won": 5,
+  "shuffle_mean": 9.1,
+  "shuffle_p": 4e-05,
+  "later_n": 106,
+  "later_won_home": 21,
+  "later_won_away": 13,
+  "later_home_pct": 19.8,
+  "later_away_pct": 12.3,
+  "later_old_n": 1803,
+  "later_old_won_home": 147,
+  "later_old_won_away": 112,
+  "later_old_away_pct": 6.2,
+  "strict_new_won": 15,
+  "strict_new_n": 91,
+  "strict_new_pct": 16.48,
+  "early_new_won": 5,
+  "early_new_n": 85,
+  "early_new_pct": 5.88,
+  "early_old_won": 62,
+  "early_old_n": 1226,
+  "early_old_pct": 5.06,
+  "boycott_new_pct": 40.0,
+  "boycott_old_pct": 38.12,
+  "continued_n": 15,
+  "early_continued_n": 13
+}
