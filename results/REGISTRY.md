@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (75), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (76), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (76), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (77), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 12, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 9, unit and pictorial 12, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -630,3 +630,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: two drawn rowing hulls with oars, nine seats each; seat disc area = mean body weight, number in the disc = share of crews in which that crew member is the oldest, coxswain seat highlighted, rowers seated lightest to heaviest; aligned rows of age and weight under the seats; within-crew ranking
 - Insight: The coxswain, the lightest person in an Olympic rowing eight, is the oldest aboard 31% of the time
 - Builds on: 3
+
+## 092 Rarefaction curves (nations found as medals are drawn at random)
+
+- Family: uncertainty and statistics
+- Form: rising saturating lines from zero ending at different lengths, one per Summer Games; x = medals handed out in random order, y = expected number of different nations holding one; vertical equal-medals cut line where curves are compared, gap split by bracket; hypergeometric expectation
+- Insight: 305 extra medals explain only 6 of the 40 nations added to the Summer Olympic medal table since 1988
+- Builds on: 10, 83
