@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (68), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (69), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (70), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (71), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 10, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -567,6 +567,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: thin line per host nation + bold mean line with points; two side-by-side panels on one zero-based count axis (first-time Olympians sent, those of them who came back); x = Games relative to the home Games (-2 to +2); event-study alignment, mean over hosts
 - Insight: Olympic hosts send 67% more first-timers than usual, but for every ten extra, at best about one more comes back
 - Builds on: 1, 3
+
+## 081 Diverging stacked bars (Likert-style, centred on zero)
+
+- Family: part-to-whole
+- Form: horizontal rect segments stacked outward in both directions from a shared zero line, four ordered categories summing to 100% per row; rows = nations ordered by height against rivals in the same event, left = share of medals in shorter people's events, right = taller; three groups of rows with pooled share beside each
+- Insight: The 19 nations tallest for their events win 53% of their medals in tall people's events; the 19 shortest, 26%
+- Builds on: 2, 45
 
 ## 083 Parliament chart (paired hemicycles, one seat per gold)
 
