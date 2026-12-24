@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (62), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (63), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (65), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (66), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 8, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 11, geospatial 6, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 8, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -525,6 +525,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: tapered trail marks with a round head in one plane; one comet per sport, tail = men, head = women; x = entries (square-root scale from 0), y = medals per 100 entries from 0; men-only sports as plain dots; aligned side strip with two aggregate comets, one rising, one falling (Simpson reversal)
 - Insight: Women had better medal odds than men in all 12 Olympic sports with individual events for both, but worse overall
 - Builds on: 5, 12
+
+## 076 Tile grid map (one equal square per nation)
+
+- Family: geospatial
+- Form: equal rect tiles on a hand-placed world grid, one per national Olympic committee; code and year printed in tile; fill = sex of the winner of the nation's first gold, split tile = both, faded = before 1980; first-event lookup
+- Insight: Since 1980, women have won the first Olympic gold for 20 nations; before that, for 1
+- Builds on: 6, 36
 
 ## 079 Proportional pie chart trellis (pies sized by total)
 

@@ -1,0 +1,16 @@
+{
+  "round": 76,
+  "chart_type": "Tile grid map (one equal square per nation)",
+  "chart_family": "geospatial",
+  "signature": "equal rect tiles on a hand-placed world grid, one per national Olympic committee; code and year printed in tile; fill = sex of the winner of the nation's first gold, split tile = both, faded = before 1980; first-event lookup",
+  "insight_headline": "Since 1980, women have won the first Olympic gold for 20 nations; before that, for 1",
+  "builds_on": [6, 36],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The contrast of 20 against 1 is quicker to grasp than round 3's split, and every reader can look up their own nation on the map."},
+  "columns_used": ["id", "sex", "noc", "games", "year", "season", "sport", "event", "medal", "gold"],
+  "marks_used": ["rect", "text"],
+  "rows_plotted": 206,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

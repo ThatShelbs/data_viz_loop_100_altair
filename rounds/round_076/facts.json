@@ -1,0 +1,204 @@
+{
+  "before_1980": {
+    "F": 1,
+    "M": 48,
+    "Both": 0,
+    "n": 49
+  },
+  "since_1980": {
+    "F": 20,
+    "M": 29,
+    "Both": 7,
+    "n": 56
+  },
+  "since_1980_women_pct_of_single_sex_firsts": 41,
+  "since_1980_women_pct_of_all_firsts": 36,
+  "women_pct_of_athletes_before_1980": 12,
+  "women_pct_of_athletes_since_1980": 38,
+  "women_pct_of_single_sex_golds_before_1980": 16,
+  "women_pct_of_single_sex_golds_since_1980": 41,
+  "before_1980_women_pct_of_single_sex_firsts": 2,
+  "nations_on_map": 206,
+  "nations_with_gold": 105,
+  "nations_without_gold": 101,
+  "women_first": {
+    "BER": 2020,
+    "GUA": 2024,
+    "PUR": 2016,
+    "DMA": 2024,
+    "CRC": 1996,
+    "LCA": 2024,
+    "COL": 2000,
+    "BLR": 1996,
+    "POL": 1928,
+    "UKR": 1994,
+    "LIE": 1980,
+    "SRB": 2012,
+    "KOS": 2016,
+    "ALG": 1992,
+    "ZIM": 1980,
+    "MOZ": 2000,
+    "UZB": 1994,
+    "SYR": 1996,
+    "HKG": 1996,
+    "BRN": 2016,
+    "PHI": 2020
+  },
+  "men_first_since_1980": {
+    "DOM": 2004,
+    "PAN": 2008,
+    "GRN": 2012,
+    "ECU": 1996,
+    "SUR": 1988,
+    "CHI": 2004,
+    "LAT": 2000,
+    "LTU": 1992,
+    "SVK": 1996,
+    "GEO": 2004,
+    "ARM": 1996,
+    "SLO": 2000,
+    "CRO": 1996,
+    "POR": 1984,
+    "CIV": 2016,
+    "CMR": 2000,
+    "BDI": 1996,
+    "BOT": 2024,
+    "KAZ": 1994,
+    "MGL": 2008,
+    "TJK": 2016,
+    "JOR": 2016,
+    "VIE": 2016,
+    "ISR": 2004,
+    "QAT": 2020,
+    "THA": 1996,
+    "UAE": 2004,
+    "SGP": 2016,
+    "FIJ": 2016
+  },
+  "both_first": {
+    "CZE": 1996,
+    "AZE": 2000,
+    "MAR": 1984,
+    "NGR": 1996,
+    "CHN": 1984,
+    "TPE": 2004,
+    "INA": 1992
+  },
+  "earlier_golds_not_credited": {
+    "CAN": {
+      "athlete_records": 1900,
+      "shown": 1904,
+      "events": [
+        "Athletics Men's 2,500 metres Steeplechase"
+      ]
+    },
+    "HAI": {
+      "athlete_records": 1900,
+      "shown": null,
+      "events": [
+        "Rugby Men's Rugby"
+      ]
+    },
+    "IND": {
+      "athlete_records": 1924,
+      "shown": 1928,
+      "events": [
+        "Alpinism Mixed Alpinism"
+      ]
+    },
+    "LUX": {
+      "athlete_records": 1900,
+      "shown": 1952,
+      "events": [
+        "Athletics Men's Marathon"
+      ]
+    },
+    "NEP": {
+      "athlete_records": 1924,
+      "shown": null,
+      "events": [
+        "Alpinism Mixed Alpinism"
+      ]
+    },
+    "NOR": {
+      "athlete_records": 1904,
+      "shown": 1908,
+      "events": [
+        "Wrestling Men's Heavyweight, Freestyle",
+        "Wrestling Men's Welterweight, Freestyle"
+      ]
+    },
+    "NZL": {
+      "athlete_records": 1900,
+      "shown": 1928,
+      "events": [
+        "Water Polo Men's Water Polo"
+      ]
+    },
+    "SWE": {
+      "athlete_records": 1900,
+      "shown": 1908,
+      "events": [
+        "Tug-Of-War Men's Tug-Of-War"
+      ]
+    }
+  },
+  "by_cut_year": {
+    "1972": {
+      "before": {
+        "F": 1,
+        "M": 44,
+        "Both": 0,
+        "n": 45
+      },
+      "since": {
+        "F": 20,
+        "M": 33,
+        "Both": 7,
+        "n": 60
+      }
+    },
+    "1976": {
+      "before": {
+        "F": 1,
+        "M": 46,
+        "Both": 0,
+        "n": 47
+      },
+      "since": {
+        "F": 20,
+        "M": 31,
+        "Both": 7,
+        "n": 58
+      }
+    },
+    "1984": {
+      "before": {
+        "F": 3,
+        "M": 48,
+        "Both": 0,
+        "n": 51
+      },
+      "since": {
+        "F": 18,
+        "M": 29,
+        "Both": 7,
+        "n": 54
+      }
+    },
+    "1992": {
+      "before": {
+        "F": 3,
+        "M": 50,
+        "Both": 2,
+        "n": 55
+      },
+      "since": {
+        "F": 18,
+        "M": 27,
+        "Both": 5,
+        "n": 50
+      }
+    }
+  }
+}

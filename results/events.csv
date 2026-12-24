@@ -604,3 +604,10 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 82,1,start,,,74,2026-12-24T01:21:09
 79,1,qa,pass,,,2026-12-24T01:21:21
 79,1,accept,,,,2026-12-24T01:21:21
+80,1,claim,,,,2026-12-24T01:21:24
+77,1,qa,revise,truth;labelling;craft,,2026-12-24T01:21:24
+75,1,qa,revise,craft;truth,,2026-12-24T01:21:27
+83,1,start,,,75,2026-12-24T01:21:28
+78,1,qa,revise,truth;clarity,,2026-12-24T01:21:29
+76,1,qa,pass,,,2026-12-24T01:21:35
+76,1,accept,,,,2026-12-24T01:21:35
