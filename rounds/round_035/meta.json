@@ -1,0 +1,16 @@
+{
+  "round": 35,
+  "chart_type": "Stepped area small multiples (rising ceiling)",
+  "chart_family": "change over time",
+  "signature": "step-after filled areas in four stacked panels on one calendar axis; y = women's longest race as % of the men's longest from 0 to 100, pale fill above = part closed to women; one panel per discipline",
+  "insight_headline": "Women waited 88 to 112 years to race the longest distance in Olympic running, pool swimming and skiing",
+  "builds_on": [5],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It gives a century-long exclusion one honest scale and shows it is still open in speed skating, which a reader can see in seconds."},
+  "columns_used": ["sex", "year", "season", "sport", "event"],
+  "marks_used": ["area", "text", "rect"],
+  "rows_plotted": 21,
+  "custom_layout": false,
+  "non_zero_axes": [{"field": "x", "reason": "time"}]
+}
