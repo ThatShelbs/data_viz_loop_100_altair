@@ -1,0 +1,331 @@
+{
+  "nations": 40,
+  "closest_match_on_another_continent": 17,
+  "crossing_links": 14,
+  "crossing_links_mutual": 3,
+  "expected_if_continents_shuffled": 25.3,
+  "shuffles_at_or_below_observed_pct": 0.8,
+  "cuba_uzbekistan_overlap_pct": 64,
+  "cuba_kazakhstan_overlap_pct": 60,
+  "cuba_jamaica_overlap_pct": 17,
+  "cuba_match_when_resampled_pct": {
+    "UZB": 64,
+    "KAZ": 29,
+    "AZE": 3,
+    "UKR": 2,
+    "RUS": 1,
+    "JPN": 1,
+    "TUR": 0,
+    "BUL": 0,
+    "PRK": 0
+  },
+  "medals": {
+    "Australia": 286,
+    "Azerbaijan": 44,
+    "Belarus": 84,
+    "Brazil": 92,
+    "Bulgaria": 66,
+    "Canada": 125,
+    "China": 482,
+    "Croatia": 33,
+    "Cuba": 161,
+    "Czechia": 54,
+    "Denmark": 57,
+    "Spain": 122,
+    "Ethiopia": 43,
+    "France": 255,
+    "Great Britain": 273,
+    "Georgia": 32,
+    "Germany": 379,
+    "Greece": 51,
+    "Hungary": 128,
+    "Iran": 38,
+    "Italy": 203,
+    "Jamaica": 56,
+    "Japan": 195,
+    "Kazakhstan": 70,
+    "Kenya": 69,
+    "South Korea": 193,
+    "Netherlands": 136,
+    "Norway": 47,
+    "New Zealand": 65,
+    "Poland": 91,
+    "North Korea": 42,
+    "Romania": 103,
+    "South Africa": 35,
+    "Russia": 564,
+    "Switzerland": 40,
+    "Sweden": 63,
+    "Turkey": 48,
+    "Ukraine": 126,
+    "United States": 735,
+    "Uzbekistan": 33
+  },
+  "boxing_judo_wrestling_pct": {
+    "Cuba": 63,
+    "Uzbekistan": 91
+  },
+  "rowing_sailing_pct": {
+    "Denmark": 39,
+    "New Zealand": 42
+  },
+  "median_overlap_pct": 31,
+  "pairs": [
+    {
+      "a": "Australia",
+      "b": "Great Britain",
+      "mutual": false,
+      "overlap": 63,
+      "away": true,
+      "shared": "Cycling, rowing"
+    },
+    {
+      "a": "Georgia",
+      "b": "Azerbaijan",
+      "mutual": true,
+      "overlap": 70,
+      "away": false,
+      "shared": "Wrestling, judo"
+    },
+    {
+      "a": "Poland",
+      "b": "Belarus",
+      "mutual": true,
+      "overlap": 76,
+      "away": false,
+      "shared": "Track and field, weightlifting"
+    },
+    {
+      "a": "Brazil",
+      "b": "France",
+      "mutual": false,
+      "overlap": 52,
+      "away": true,
+      "shared": "Judo, swimming"
+    },
+    {
+      "a": "Bulgaria",
+      "b": "Belarus",
+      "mutual": false,
+      "overlap": 74,
+      "away": false,
+      "shared": "Weightlifting, wrestling"
+    },
+    {
+      "a": "Canada",
+      "b": "Germany",
+      "mutual": false,
+      "overlap": 66,
+      "away": true,
+      "shared": "Track and field, swimming"
+    },
+    {
+      "a": "China",
+      "b": "Russia",
+      "mutual": false,
+      "overlap": 59,
+      "away": true,
+      "shared": "Gymnastics, shooting"
+    },
+    {
+      "a": "Croatia",
+      "b": "Norway",
+      "mutual": false,
+      "overlap": 59,
+      "away": false,
+      "shared": "Track and field, rowing"
+    },
+    {
+      "a": "Cuba",
+      "b": "Uzbekistan",
+      "mutual": true,
+      "overlap": 64,
+      "away": true,
+      "shared": "Boxing, judo"
+    },
+    {
+      "a": "Czechia",
+      "b": "Poland",
+      "mutual": false,
+      "overlap": 59,
+      "away": false,
+      "shared": "Track and field, canoeing"
+    },
+    {
+      "a": "New Zealand",
+      "b": "Denmark",
+      "mutual": true,
+      "overlap": 73,
+      "away": true,
+      "shared": "Rowing, sailing"
+    },
+    {
+      "a": "Spain",
+      "b": "Great Britain",
+      "mutual": false,
+      "overlap": 63,
+      "away": false,
+      "shared": "Cycling, sailing"
+    },
+    {
+      "a": "Kenya",
+      "b": "Ethiopia",
+      "mutual": true,
+      "overlap": 100,
+      "away": false,
+      "shared": "Track and field"
+    },
+    {
+      "a": "Italy",
+      "b": "France",
+      "mutual": true,
+      "overlap": 72,
+      "away": false,
+      "shared": "Fencing, swimming"
+    },
+    {
+      "a": "Great Britain",
+      "b": "New Zealand",
+      "mutual": false,
+      "overlap": 67,
+      "away": true,
+      "shared": "Track and field, cycling"
+    },
+    {
+      "a": "Germany",
+      "b": "France",
+      "mutual": false,
+      "overlap": 68,
+      "away": false,
+      "shared": "Cycling, swimming"
+    },
+    {
+      "a": "Greece",
+      "b": "Belarus",
+      "mutual": false,
+      "overlap": 62,
+      "away": false,
+      "shared": "Track and field, weightlifting"
+    },
+    {
+      "a": "Hungary",
+      "b": "France",
+      "mutual": false,
+      "overlap": 51,
+      "away": false,
+      "shared": "Fencing, swimming"
+    },
+    {
+      "a": "Turkey",
+      "b": "Iran",
+      "mutual": true,
+      "overlap": 82,
+      "away": true,
+      "shared": "Wrestling, weightlifting"
+    },
+    {
+      "a": "Jamaica",
+      "b": "Ethiopia",
+      "mutual": false,
+      "overlap": 100,
+      "away": true,
+      "shared": "Track and field"
+    },
+    {
+      "a": "Japan",
+      "b": "United States",
+      "mutual": false,
+      "overlap": 48,
+      "away": true,
+      "shared": "Swimming, gymnastics"
+    },
+    {
+      "a": "Kazakhstan",
+      "b": "Turkey",
+      "mutual": false,
+      "overlap": 65,
+      "away": true,
+      "shared": "Wrestling, weightlifting"
+    },
+    {
+      "a": "South Korea",
+      "b": "China",
+      "mutual": false,
+      "overlap": 50,
+      "away": false,
+      "shared": "Badminton, shooting"
+    },
+    {
+      "a": "Netherlands",
+      "b": "Great Britain",
+      "mutual": false,
+      "overlap": 61,
+      "away": false,
+      "shared": "Cycling, rowing"
+    },
+    {
+      "a": "Norway",
+      "b": "Poland",
+      "mutual": false,
+      "overlap": 65,
+      "away": false,
+      "shared": "Track and field, canoeing"
+    },
+    {
+      "a": "North Korea",
+      "b": "Bulgaria",
+      "mutual": false,
+      "overlap": 58,
+      "away": true,
+      "shared": "Weightlifting, wrestling"
+    },
+    {
+      "a": "Romania",
+      "b": "Ukraine",
+      "mutual": false,
+      "overlap": 60,
+      "away": false,
+      "shared": "Gymnastics, track and field"
+    },
+    {
+      "a": "South Africa",
+      "b": "United States",
+      "mutual": false,
+      "overlap": 59,
+      "away": true,
+      "shared": "Swimming, track and field"
+    },
+    {
+      "a": "Ukraine",
+      "b": "Russia",
+      "mutual": true,
+      "overlap": 82,
+      "away": false,
+      "shared": "Gymnastics, track and field"
+    },
+    {
+      "a": "Switzerland",
+      "b": "Great Britain",
+      "mutual": false,
+      "overlap": 48,
+      "away": false,
+      "shared": "Cycling, rowing"
+    },
+    {
+      "a": "Sweden",
+      "b": "Germany",
+      "mutual": false,
+      "overlap": 58,
+      "away": false,
+      "shared": "Canoeing, track and field"
+    },
+    {
+      "a": "United States",
+      "b": "Australia",
+      "mutual": false,
+      "overlap": 60,
+      "away": true,
+      "shared": "Swimming, track and field"
+    }
+  ]
+}

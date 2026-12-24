@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (52), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (53), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (56), 002 (2), 006 (1), 017 (1), 044 (1).
+Named best prior chart by later competitors (votes): 001 (57), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 8, geospatial 4, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 8, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -413,6 +413,13 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: geoshape countries filled in five diverging steps; fill = share of a nation's medals from track and field minus share from combat sports; circles for nations too small to draw; aligned continent table beneath
 - Insight: Africa wins 71% of its Summer Olympic medals in track and field; Asia wins 4% there
 - Builds on: 16, 41, 45
+
+## 059 Connection map (curved links between places on a world map)
+
+- Family: geospatial
+- Form: geoshape world basemap + curved line arcs joining pairs of places; one arc from each of 40 nations to the nation with the most similar medal mix, arcs crossing continents highlighted; aligned text list of the crossing pairs; nearest neighbour by share overlap
+- Insight: By the sports it wins in, Cuba's closest Olympic match is Uzbekistan; 17 of 40 nations match across continents
+- Builds on: 45
 
 ## 060 Funnel chart (centred narrowing stages)
 

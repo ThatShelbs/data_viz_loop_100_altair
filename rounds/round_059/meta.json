@@ -1,0 +1,16 @@
+{
+  "round": 59,
+  "chart_type": "Connection map (curved links between places on a world map)",
+  "chart_family": "geospatial",
+  "signature": "geoshape world basemap + curved line arcs joining pairs of places; one arc from each of 40 nations to the nation with the most similar medal mix, arcs crossing continents highlighted; aligned text list of the crossing pairs; nearest neighbour by share overlap",
+  "insight_headline": "By the sports it wins in, Cuba's closest Olympic match is Uzbekistan; 17 of 40 nations match across continents",
+  "builds_on": [45],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The pairings are surprising and the map is more striking than round 1's grid, but round 3 explains a mechanism and this round only describes a resemblance."},
+  "columns_used": ["noc", "games", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["geoshape", "line", "point", "text"],
+  "rows_plotted": 40,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
