@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (59), 001 (8), 002 (1), 047 (1).
+Named best prior insight by later competitors (votes): 003 (60), 001 (8), 002 (1), 047 (1).
 
-Named best prior chart by later competitors (votes): 001 (62), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (63), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 6, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 10, relationship 3, part-to-whole 8, change over time 11, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -462,6 +462,13 @@ Families so far: comparison 6, ranking 3, distribution 10, relationship 3, part-
 - Form: area wedges + line; two paths fanning out from one zero point (height growth inside sports vs the plain average), the gap between them sliced into cause wedges; panels for women and men; x = Games, y = change in cm since 1976 from 0; chained mix/within decomposition
 - Insight: Sport for sport, Olympic women got 2.7 cm taller from 1976 to 2016; their overall average rose only 0.5 cm
 - Builds on: 3, 7
+
+## 066 Spiral chart (birth years coiled on a four-year cycle)
+
+- Family: change over time
+- Form: filled band segments standing on an Archimedean spiral baseline; two side-by-side coils (men, women), one turn = four birth years, one quarter-turn segment per birth year, band thickness = number of players from zero at the spiral line; quarters compared by total; counts of distinct athletes
+- Insight: The right birth year doubles a man's chance of playing Olympic football: 430 players against 203
+- Builds on: 14
 
 ## 067 Percentile fan chart (nested quantile bands over time)
 
