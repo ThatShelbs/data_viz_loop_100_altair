@@ -1,0 +1,32 @@
+{
+  "round": 20,
+  "chart_type": "Height lineup (human figures drawn to scale)",
+  "chart_family": "unit and pictorial",
+  "signature": "filled line polygons (drawn human silhouettes) standing on one zero baseline; x = groups sorted by height, figure height = mean height in cm from 0, figure area = mean weight, one highlighted figure with a level line across the lineup",
+  "insight_headline": "The average woman in Olympic basketball is taller than 55% of Olympic men",
+  "builds_on": [
+    2
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "The lineup shows the finding literally, at true scale, so it reads faster than round 1's grid, and it measures the effect of sport against the effect of sex; round 3's insight remains the deeper analysis."
+  },
+  "columns_used": [
+    "id",
+    "sex",
+    "height",
+    "weight",
+    "year",
+    "sport"
+  ],
+  "marks_used": [
+    "line",
+    "rule",
+    "text"
+  ],
+  "rows_plotted": 19,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

@@ -1,0 +1,176 @@
+{
+  "her_mean_cm": 182.8,
+  "her_n": 543,
+  "men_n": 26172,
+  "men_shorter_pct": 55,
+  "men_shorter_or_183_pct": 60,
+  "men_shorter_than_average_woman_pct": 9,
+  "men_mean_cm": 181.5,
+  "women_mean_cm": 169.5,
+  "sex_gap_cm": 12.0,
+  "basketball_gap_cm": 13.3,
+  "tallest_womens_sport": "Basketball",
+  "womens_sports": 46,
+  "second_tallest_womens_sport": "Volleyball",
+  "second_tallest_womens_sport_cm": 181.6,
+  "big_sports": 17,
+  "big_sports_below": 11,
+  "all_sports": 46,
+  "all_sports_below": 35,
+  "male_basketball_cm": 200.0,
+  "men_with_height_pct": 98,
+  "groups": [
+    {
+      "sport": "All women",
+      "n": 18562,
+      "h": 169.5,
+      "w": 62.1,
+      "shorter": null,
+      "kind": "all"
+    },
+    {
+      "sport": "Weightlifting",
+      "n": 572,
+      "h": 170.5,
+      "w": 85.3,
+      "shorter": 89.2,
+      "kind": "below"
+    },
+    {
+      "sport": "Wrestling",
+      "n": 1018,
+      "h": 174.7,
+      "w": 79.6,
+      "shorter": 78.6,
+      "kind": "below"
+    },
+    {
+      "sport": "Boxing",
+      "n": 1084,
+      "h": 174.8,
+      "w": 66.8,
+      "shorter": 78.7,
+      "kind": "below"
+    },
+    {
+      "sport": "Shooting",
+      "n": 749,
+      "h": 177.6,
+      "w": 80.4,
+      "shorter": 77.4,
+      "kind": "below"
+    },
+    {
+      "sport": "Judo",
+      "n": 827,
+      "h": 177.8,
+      "w": 84.7,
+      "shorter": 68.4,
+      "kind": "below"
+    },
+    {
+      "sport": "Hockey",
+      "n": 648,
+      "h": 178.9,
+      "w": 76.3,
+      "shorter": 71.3,
+      "kind": "below"
+    },
+    {
+      "sport": "Cycling",
+      "n": 1147,
+      "h": 179.4,
+      "w": 72.6,
+      "shorter": 68.4,
+      "kind": "below"
+    },
+    {
+      "sport": "Football",
+      "n": 1289,
+      "h": 179.7,
+      "w": 74.6,
+      "shorter": 65.1,
+      "kind": "below"
+    },
+    {
+      "sport": "Athletics",
+      "n": 3941,
+      "h": 181.2,
+      "w": 75.6,
+      "shorter": 53.9,
+      "kind": "below"
+    },
+    {
+      "sport": "Sailing",
+      "n": 816,
+      "h": 181.4,
+      "w": 79.2,
+      "shorter": 54.7,
+      "kind": "below"
+    },
+    {
+      "sport": "Canoeing",
+      "n": 780,
+      "h": 181.9,
+      "w": 81.3,
+      "shorter": 52.2,
+      "kind": "below"
+    },
+    {
+      "sport": "Women's basketball",
+      "n": 543,
+      "h": 182.8,
+      "w": 74.5,
+      "shorter": null,
+      "kind": "her"
+    },
+    {
+      "sport": "Ice Hockey",
+      "n": 817,
+      "h": 184.3,
+      "w": 89.4,
+      "shorter": 35.7,
+      "kind": "above"
+    },
+    {
+      "sport": "Swimming",
+      "n": 1780,
+      "h": 185.2,
+      "w": 78.9,
+      "shorter": 33.8,
+      "kind": "above"
+    },
+    {
+      "sport": "Rowing",
+      "n": 1194,
+      "h": 189.4,
+      "w": 85.4,
+      "shorter": 17.1,
+      "kind": "above"
+    },
+    {
+      "sport": "Handball",
+      "n": 643,
+      "h": 190.9,
+      "w": 93.1,
+      "shorter": 13.1,
+      "kind": "above"
+    },
+    {
+      "sport": "Volleyball",
+      "n": 723,
+      "h": 196.1,
+      "w": 89.5,
+      "shorter": 2.9,
+      "kind": "above"
+    },
+    {
+      "sport": "Basketball",
+      "n": 531,
+      "h": 200.0,
+      "w": 99.2,
+      "shorter": 3.0,
+      "kind": "above"
+    }
+  ]
+}

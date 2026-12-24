@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (9), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (10), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (15), 002 (2), 006 (1).
+Named best prior chart by later competitors (votes): 001 (16), 002 (2), 006 (1).
 
-Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 2, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 2, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-to-whole 1, change over time 2, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 3, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -140,6 +140,13 @@ Families so far: comparison 3, ranking 0, distribution 2, relationship 2, part-t
 - Form: horizontal rect bars growing left and right from a central label column; rows = sports sorted by gap, left = share of medals won by nations absent from Moscow 1980, right = absent from Los Angeles 1984; two mirrored zero-based percent axes
 - Insight: The smaller Olympic boycott hurt more: nations missing in 1984 normally won 47% of medals, those missing in 1980, 31%
 - Builds on: nothing
+
+## 020 Height lineup (human figures drawn to scale)
+
+- Family: unit and pictorial
+- Form: filled line polygons (drawn human silhouettes) standing on one zero baseline; x = groups sorted by height, figure height = mean height in cm from 0, figure area = mean weight, one highlighted figure with a level line across the lineup
+- Insight: The average woman in Olympic basketball is taller than 55% of Olympic men
+- Builds on: 2
 
 ## 021 Lexis diagram (age-by-year life lines)
 
