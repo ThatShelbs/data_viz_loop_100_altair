@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (22), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (23), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (27), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (28), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-to-whole 3, change over time 5, geospatial 1, flow and network 4, hierarchy 1, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -238,3 +238,10 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 2, part-t
 - Form: step-after filled areas in four stacked panels on one calendar axis; y = women's longest race as % of the men's longest from 0 to 100, pale fill above = part closed to women; one panel per discipline
 - Insight: Women waited 88 to 112 years to race the longest distance in Olympic running, pool swimming and skiing
 - Builds on: 5
+
+## 037 Forest plot (rates with confidence intervals)
+
+- Family: uncertainty and statistics
+- Form: point + horizontal interval rule; one row per group on one shared zero-based percent axis with a dashed reference line, aligned count and value columns; rows = titles won in a row before defeat, then a subgroup block (USA, all others); x = share winning the title back next time, 95% Wilson interval
+- Insight: After six or more straight Olympic titles, 48% of beaten nations won straight back, against 13% after a single title
+- Builds on: 4

@@ -1,0 +1,319 @@
+{
+  "six_or_more": {
+    "won_back": 12,
+    "beaten": 25,
+    "pct": 48.0,
+    "ci95": [
+      30.0,
+      66.5
+    ]
+  },
+  "one_title": {
+    "won_back": 276,
+    "beaten": 2149,
+    "pct": 12.8,
+    "ci95": [
+      11.5,
+      14.3
+    ]
+  },
+  "entered_next_six_or_more": {
+    "won_back": 12,
+    "beaten": 24,
+    "pct": 50.0,
+    "ci95": [
+      31.4,
+      68.6
+    ]
+  },
+  "entered_next_one_title": {
+    "won_back": 276,
+    "beaten": 1850,
+    "pct": 14.9,
+    "ci95": [
+      13.4,
+      16.6
+    ]
+  },
+  "ratio_six_to_one": 3.7,
+  "rows": {
+    "One title": {
+      "won_back": 276,
+      "beaten": 2149,
+      "pct": 12.8,
+      "ci95": [
+        11.5,
+        14.3
+      ]
+    },
+    "Two in a row": {
+      "won_back": 78,
+      "beaten": 403,
+      "pct": 19.4,
+      "ci95": [
+        15.8,
+        23.5
+      ]
+    },
+    "Three in a row": {
+      "won_back": 25,
+      "beaten": 112,
+      "pct": 22.3,
+      "ci95": [
+        15.6,
+        30.9
+      ]
+    },
+    "Four in a row": {
+      "won_back": 17,
+      "beaten": 44,
+      "pct": 38.6,
+      "ci95": [
+        25.7,
+        53.4
+      ]
+    },
+    "Five in a row": {
+      "won_back": 11,
+      "beaten": 20,
+      "pct": 55.0,
+      "ci95": [
+        34.2,
+        74.2
+      ]
+    },
+    "Six or more in a row": {
+      "won_back": 12,
+      "beaten": 25,
+      "pct": 48.0,
+      "ci95": [
+        30.0,
+        66.5
+      ]
+    },
+    "USA, one title": {
+      "won_back": 60,
+      "beaten": 286,
+      "pct": 21.0,
+      "ci95": [
+        16.7,
+        26.1
+      ]
+    },
+    "USA, four or more in a row": {
+      "won_back": 23,
+      "beaten": 45,
+      "pct": 51.1,
+      "ci95": [
+        37.0,
+        65.0
+      ]
+    },
+    "All others, one title": {
+      "won_back": 216,
+      "beaten": 1863,
+      "pct": 11.6,
+      "ci95": [
+        10.2,
+        13.1
+      ]
+    },
+    "All others, four or more in a row": {
+      "won_back": 17,
+      "beaten": 44,
+      "pct": 38.6,
+      "ci95": [
+        25.7,
+        53.4
+      ]
+    }
+  },
+  "four_or_more": {
+    "won_back": 40,
+    "beaten": 89,
+    "pct": 44.9,
+    "ci95": [
+      35.0,
+      55.3
+    ]
+  },
+  "long_streaks_ended_by_absence": 2,
+  "long_streaks_unbroken_in_2016": 9,
+  "long_streaks": [
+    {
+      "event": "Figure Skating Mixed Pairs",
+      "nation": "URS",
+      "titles": 12,
+      "beaten": 2010,
+      "won_back_next": true
+    },
+    {
+      "event": "Diving Men's Springboard",
+      "nation": "USA",
+      "titles": 11,
+      "beaten": 1972,
+      "won_back_next": true
+    },
+    {
+      "event": "Athletics Men's 4 x 100 metres Relay",
+      "nation": "USA",
+      "titles": 8,
+      "beaten": 1960,
+      "won_back_next": true
+    },
+    {
+      "event": "Athletics Men's High Jump",
+      "nation": "USA",
+      "titles": 8,
+      "beaten": 1932,
+      "won_back_next": true
+    },
+    {
+      "event": "Athletics Men's Long Jump",
+      "nation": "USA",
+      "titles": 8,
+      "beaten": 1964,
+      "won_back_next": true
+    },
+    {
+      "event": "Rowing Men's Coxed Eights",
+      "nation": "USA",
+      "titles": 8,
+      "beaten": 1960,
+      "won_back_next": true
+    },
+    {
+      "event": "Basketball Men's Basketball",
+      "nation": "USA",
+      "titles": 7,
+      "beaten": 1972,
+      "won_back_next": true
+    },
+    {
+      "event": "Diving Men's Platform",
+      "nation": "USA",
+      "titles": 7,
+      "beaten": 1956,
+      "won_back_next": true
+    },
+    {
+      "event": "Archery Women's Individual",
+      "nation": "KOR",
+      "titles": 6,
+      "beaten": 2008,
+      "won_back_next": true
+    },
+    {
+      "event": "Athletics Men's Decathlon",
+      "nation": "USA",
+      "titles": 6,
+      "beaten": 1964,
+      "won_back_next": true
+    },
+    {
+      "event": "Diving Women's Platform",
+      "nation": "USA",
+      "titles": 6,
+      "beaten": 1960,
+      "won_back_next": true
+    },
+    {
+      "event": "Hockey Men's Hockey",
+      "nation": "IND",
+      "titles": 6,
+      "beaten": 1960,
+      "won_back_next": true
+    },
+    {
+      "event": "Athletics Men's Pole Vault",
+      "nation": "USA",
+      "titles": 16,
+      "beaten": 1972,
+      "won_back_next": false
+    },
+    {
+      "event": "Athletics Men's 110 metres Hurdles",
+      "nation": "USA",
+      "titles": 9,
+      "beaten": 1976,
+      "won_back_next": false
+    },
+    {
+      "event": "Fencing Men's Sabre, Individual",
+      "nation": "HUN",
+      "titles": 9,
+      "beaten": 1968,
+      "won_back_next": false
+    },
+    {
+      "event": "Diving Women's Springboard",
+      "nation": "USA",
+      "titles": 8,
+      "beaten": 1960,
+      "won_back_next": false
+    },
+    {
+      "event": "Athletics Men's 400 metres",
+      "nation": "USA",
+      "titles": 7,
+      "beaten": 2012,
+      "won_back_next": false
+    },
+    {
+      "event": "Fencing Men's Sabre, Team",
+      "nation": "HUN",
+      "titles": 7,
+      "beaten": 1964,
+      "won_back_next": false
+    },
+    {
+      "event": "Swimming Men's 4 x 100 metres Freestyle Relay",
+      "nation": "USA",
+      "titles": 7,
+      "beaten": 2000,
+      "won_back_next": false
+    },
+    {
+      "event": "Athletics Men's 400 metres Hurdles",
+      "nation": "USA",
+      "titles": 6,
+      "beaten": 1968,
+      "won_back_next": false
+    },
+    {
+      "event": "Athletics Men's Hammer Throw",
+      "nation": "USA",
+      "titles": 6,
+      "beaten": 1928,
+      "won_back_next": false
+    },
+    {
+      "event": "Athletics Men's Shot Put",
+      "nation": "USA",
+      "titles": 6,
+      "beaten": 1972,
+      "won_back_next": false
+    },
+    {
+      "event": "Biathlon Men's 4 x 7.5 kilometres Relay",
+      "nation": "URS",
+      "titles": 6,
+      "beaten": 1992,
+      "won_back_next": false
+    },
+    {
+      "event": "Fencing Men's epee, Individual",
+      "nation": "ITA",
+      "titles": 6,
+      "beaten": 1964,
+      "won_back_next": false
+    },
+    {
+      "event": "Ski Jumping Men's Normal Hill, Individual",
+      "nation": "NOR",
+      "titles": 6,
+      "beaten": 1956,
+      "won_back_next": false
+    }
+  ]
+}
