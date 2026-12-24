@@ -1,0 +1,179 @@
+{
+  "games": [
+    1964,
+    1968,
+    1972,
+    1992,
+    1996,
+    2000,
+    2004,
+    2008,
+    2012
+  ],
+  "rings": [
+    {
+      "label": "Host nation",
+      "what": "medals",
+      "ring": 0,
+      "nations": 9,
+      "entries": 9,
+      "change": 24.55,
+      "low": 13.06,
+      "high": 48.19
+    },
+    {
+      "label": "Under 1,500 km",
+      "what": "medals",
+      "ring": 1,
+      "nations": 53,
+      "entries": 94,
+      "change": 3.03,
+      "low": -4.62,
+      "high": 10.27
+    },
+    {
+      "label": "1,500-3,000 km",
+      "what": "medals",
+      "ring": 2,
+      "nations": 95,
+      "entries": 128,
+      "change": -3.25,
+      "low": -13.36,
+      "high": 6.97
+    },
+    {
+      "label": "3,000-6,000 km",
+      "what": "medals",
+      "ring": 3,
+      "nations": 109,
+      "entries": 207,
+      "change": 0.96,
+      "low": -15.83,
+      "high": 10.83
+    },
+    {
+      "label": "6,000-9,000 km",
+      "what": "medals",
+      "ring": 4,
+      "nations": 161,
+      "entries": 312,
+      "change": -3.36,
+      "low": -7.85,
+      "high": 2.14
+    },
+    {
+      "label": "Over 9,000 km",
+      "what": "medals",
+      "ring": 5,
+      "nations": 206,
+      "entries": 577,
+      "change": 2.39,
+      "low": -1.31,
+      "high": 6.67
+    },
+    {
+      "label": "Host nation",
+      "what": "team",
+      "ring": 0,
+      "nations": 9,
+      "entries": 9,
+      "change": 57.95,
+      "low": 34.25,
+      "high": 91.7
+    },
+    {
+      "label": "Under 1,500 km",
+      "what": "team",
+      "ring": 1,
+      "nations": 53,
+      "entries": 94,
+      "change": 7.0,
+      "low": 2.03,
+      "high": 13.69
+    },
+    {
+      "label": "1,500-3,000 km",
+      "what": "team",
+      "ring": 2,
+      "nations": 95,
+      "entries": 128,
+      "change": 3.89,
+      "low": -0.26,
+      "high": 8.71
+    },
+    {
+      "label": "3,000-6,000 km",
+      "what": "team",
+      "ring": 3,
+      "nations": 109,
+      "entries": 207,
+      "change": 6.93,
+      "low": 1.21,
+      "high": 12.52
+    },
+    {
+      "label": "6,000-9,000 km",
+      "what": "team",
+      "ring": 4,
+      "nations": 161,
+      "entries": 312,
+      "change": -1.12,
+      "low": -4.33,
+      "high": 2.52
+    },
+    {
+      "label": "Over 9,000 km",
+      "what": "team",
+      "ring": 5,
+      "nations": 206,
+      "entries": 577,
+      "change": -6.35,
+      "low": -8.74,
+      "high": -4.12
+    }
+  ],
+  "host_medals_change_pct": 24.55,
+  "host_medals_ci95": [
+    13.06,
+    48.19
+  ],
+  "near_medals_change_pct": 3.03,
+  "near_medals_ci95": [
+    -4.62,
+    10.27
+  ],
+  "host_team_change_pct": 57.95,
+  "near_team_change_pct": 7.0,
+  "near_team_ci95": [
+    2.03,
+    13.69
+  ],
+  "near_entries_by_games": {
+    "1964": 1,
+    "1968": 0,
+    "1972": 22,
+    "1992": 17,
+    "1996": 1,
+    "2000": 0,
+    "2004": 26,
+    "2008": 3,
+    "2012": 24
+  },
+  "near_entries": 94,
+  "near_entries_european_games": 89,
+  "near_games_with_no_entries": [
+    "1968",
+    "2000"
+  ],
+  "far_team_change_pct": -6.35,
+  "hosts_with_more_medals": 9,
+  "hosts": 9,
+  "medals_change_with_2016_2020": {
+    "Host nation": 23.94,
+    "Under 1,500 km": 2.17,
+    "1,500-3,000 km": -2.15,
+    "3,000-6,000 km": -1.25,
+    "6,000-9,000 km": -2.71,
+    "Over 9,000 km": 1.24
+  }
+}

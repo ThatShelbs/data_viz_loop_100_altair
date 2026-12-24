@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (26), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (27), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (31), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (32), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 1, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -266,3 +266,10 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-t
 - Form: point + horizontal interval rule; one row per group on one shared zero-based percent axis with a dashed reference line, aligned count and value columns; rows = titles won in a row before defeat, then a subgroup block (USA, all others); x = share winning the title back next time, 95% Wilson interval
 - Insight: After six or more straight Olympic titles, 48% of beaten nations won straight back, against 13% after a single title
 - Builds on: 4
+
+## 038 Bullseye chart (concentric distance rings)
+
+- Family: geospatial
+- Form: filled annular rings (arc marks) around a centre disc; two bullseyes side by side; ring = distance band of nations from the host city, centre = host itself, fill = percent change in share versus the Games before and after, printed on each ring
+- Insight: Olympic hosts win 25% more medals than usual, but the nations next door get no clear boost
+- Builds on: 1, 26
