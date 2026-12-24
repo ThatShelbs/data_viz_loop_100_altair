@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (35), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (36), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (40), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (41), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 6, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 6, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -308,6 +308,13 @@ Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-t
 - Form: geoshape basemap zoomed to Europe and Africa + two line paths with a dot per era in time order; dot = median latitude and longitude (midpoint) of competing nations and of medals; geographic position
 - Insight: The midpoint of Olympic nations moved 2,800 km south, into Chad; the midpoint of medals moved only 800 km
 - Builds on: 10, 16
+
+## 044 Bump chart (rank lines with nation badges)
+
+- Family: ranking
+- Form: line + coded circle badges; x = Summer Games 1952-2016, y = medal-table rank 1 to 14 (1st at top), one line per team across Games, one nation split into two highlighted series against pale nations; ranks recomputed from golds, silvers, bronzes; aligned share rows underneath
+- Insight: US women alone would have finished 2nd at Rio 2016, ahead of the US men, up from 13th in 1976
+- Builds on: 5, 12
 
 ## 045 Ternary plot (triangle of three shares)
 
