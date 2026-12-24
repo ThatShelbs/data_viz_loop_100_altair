@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (34), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (35), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (39), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (40), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 6, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -322,3 +322,10 @@ Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-t
 - Form: area layers stacked to 100%; two side-by-side panels (men, women); x = ordered weight-class groups light to heavy, y = share of medals from 0 to 100%, four nation groups stacked with one highlighted at the base; computed shares
 - Insight: China, Japan and the Koreas win 6% of men's heaviest-class combat and lifting medals but 37% of women's
 - Builds on: 2
+
+## 047 Pictogram queue (one-in-N isotype rows)
+
+- Family: unit and pictorial
+- Form: custom two-person glyph points on a computed layout; one queue per sport, queue length = pairs you meet before one shares a surname (1 in N), last glyph highlighted; a wrapped 421-glyph block shows the chance benchmark at the same scale
+- Insight: 1 in 17 Olympic pairs share a surname, 25 times more often than chance
+- Builds on: nothing

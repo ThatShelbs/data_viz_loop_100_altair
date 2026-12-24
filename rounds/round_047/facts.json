@@ -1,0 +1,100 @@
+{
+  "pairs": 6208,
+  "shared": 364,
+  "shared_pct": 5.9,
+  "one_in": 17.1,
+  "chance_pct": 0.24,
+  "chance_one_in": 421,
+  "times_chance": 24.7,
+  "different_pairs": 261,
+  "shared_medal_pct": 15.1,
+  "shared_medals": 55,
+  "same_events_medal_pct": 16.6,
+  "asia_pairs": 810,
+  "asia_shared": 19,
+  "with_asia_one_in": 18.3,
+  "with_asia_chance_one_in": 404,
+  "one_in_1948_1980": 14.2,
+  "one_in_1984_2016": 18.4,
+  "sports": {
+    "Synchronized Swimming": {
+      "pairs": 144,
+      "shared": 17,
+      "one_in": 8.5
+    },
+    "Luge": {
+      "pairs": 250,
+      "shared": 27,
+      "one_in": 9.3
+    },
+    "Sailing": {
+      "pairs": 1184,
+      "shared": 126,
+      "one_in": 9.4
+    },
+    "Figure Skating": {
+      "pairs": 481,
+      "shared": 46,
+      "one_in": 10.5
+    },
+    "Tennis": {
+      "pairs": 441,
+      "shared": 22,
+      "one_in": 20.0
+    },
+    "Canoeing": {
+      "pairs": 1205,
+      "shared": 56,
+      "one_in": 21.5
+    },
+    "Rowing": {
+      "pairs": 901,
+      "shared": 39,
+      "one_in": 23.1
+    },
+    "Table Tennis": {
+      "pairs": 208,
+      "shared": 9,
+      "one_in": 23.1
+    },
+    "Volleyball": {
+      "pairs": 260,
+      "shared": 7,
+      "one_in": 37.1
+    },
+    "Bobsleigh": {
+      "pairs": 521,
+      "shared": 7,
+      "one_in": 74.4
+    },
+    "Badminton": {
+      "pairs": 224,
+      "shared": 4,
+      "one_in": 56.0
+    },
+    "Cycling": {
+      "pairs": 147,
+      "shared": 2,
+      "one_in": 73.5
+    },
+    "Cross Country Skiing": {
+      "pairs": 109,
+      "shared": 1,
+      "one_in": 109.0
+    },
+    "Diving": {
+      "pairs": 133,
+      "shared": 1,
+      "one_in": 133.0
+    }
+  },
+  "examples": {
+    "Synchronized Swimming": "Karen and Sarah Josephson, United States: 2 medals",
+    "Luge": "Andreas and Wolfgang Linger, Austria: 3 medals",
+    "Sailing": "Tõnu and Toomas Tõniste, Soviet Union and Estonia: 2 medals",
+    "Figure Skating": "László and Marianna Nagy, Hungary: 2 medals",
+    "Tennis": "Serena and Venus Williams, United States: 3 medals",
+    "Canoeing": "Pavol and Peter Hochschorner, Slovakia: 4 medals",
+    "Rowing": "Caroline and Georgina Evers-Swindell, New Zealand: 2 medals"
+  }
+}

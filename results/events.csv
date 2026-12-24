@@ -375,3 +375,10 @@ round,attempt,step,verdict,defect_tags,rounds_visible,at
 49,1,submit,,,,2026-12-24T00:50:44
 45,1,qa,pass,,,2026-12-24T00:50:50
 45,1,accept,,,,2026-12-24T00:50:51
+48,1,qa,revise,truth;labelling,,2026-12-24T00:50:58
+53,1,start,,,45,2026-12-24T00:51:02
+47,1,submit,,,,2026-12-24T00:51:05
+44,1,qa,revise,truth,,2026-12-24T00:51:18
+50,1,claim,,,,2026-12-24T00:51:22
+47,1,qa,pass,,,2026-12-24T00:51:44
+47,1,accept,,,,2026-12-24T00:51:44
