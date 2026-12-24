@@ -1,0 +1,145 @@
+{
+  "us_only_events_1904": 43,
+  "events_1904": 95,
+  "us_only_pct_1904": 45.3,
+  "us_golds_in_us_only_events": 43,
+  "events_with_foreigners_1904": 52,
+  "us_won_with_foreigners_1904": 32,
+  "us_won_with_foreigners_pct": 61.5,
+  "mixed_gold_teams_1904": {
+    "Fencing Men's Foil, Team": {
+      "us_gold_medallists": 1,
+      "gold_medallists": 3,
+      "counted_as_us_win": false
+    },
+    "Gymnastics Men's Team All-Around": {
+      "us_gold_medallists": 5,
+      "gold_medallists": 6,
+      "counted_as_us_win": true
+    }
+  },
+  "medal_table_us_golds_1904": 80,
+  "events_won_by_us_1904": 75,
+  "us_only_share_of_us_wins_pct": 57.3,
+  "median_us_share_1904_pct": 90.9,
+  "host_only_events_1928_2016": 0,
+  "host_only_events_1896_2016": 62,
+  "by_games": [
+    {
+      "year": 1896,
+      "city": "Athens",
+      "host_only": 1,
+      "events": 43
+    },
+    {
+      "year": 1900,
+      "city": "Paris",
+      "host_only": 4,
+      "events": 90
+    },
+    {
+      "year": 1904,
+      "city": "St. Louis",
+      "host_only": 43,
+      "events": 95
+    },
+    {
+      "year": 1908,
+      "city": "London",
+      "host_only": 10,
+      "events": 109
+    },
+    {
+      "year": 1912,
+      "city": "Stockholm",
+      "host_only": 0,
+      "events": 102
+    },
+    {
+      "year": 1920,
+      "city": "Antwerp",
+      "host_only": 4,
+      "events": 153
+    },
+    {
+      "year": 1924,
+      "city": "Paris",
+      "host_only": 0,
+      "events": 126
+    }
+  ],
+  "by_sport": {
+    "Boxing": [
+      7,
+      7
+    ],
+    "Archery": [
+      6,
+      6
+    ],
+    "Roque": [
+      1,
+      1
+    ],
+    "Water Polo": [
+      1,
+      1
+    ],
+    "Cycling": [
+      6,
+      7
+    ],
+    "Rowing": [
+      4,
+      5
+    ],
+    "Gymnastics": [
+      8,
+      12
+    ],
+    "Golf": [
+      1,
+      2
+    ],
+    "Athletics": [
+      5,
+      24
+    ],
+    "Swimming": [
+      2,
+      10
+    ],
+    "Fencing": [
+      1,
+      5
+    ],
+    "Wrestling": [
+      1,
+      7
+    ],
+    "Tennis": [
+      0,
+      2
+    ],
+    "Weightlifting": [
+      0,
+      2
+    ],
+    "Football": [
+      0,
+      1
+    ],
+    "Tug-Of-War": [
+      0,
+      1
+    ],
+    "Diving": [
+      0,
+      1
+    ],
+    "Lacrosse": [
+      0,
+      1
+    ]
+  }
+}

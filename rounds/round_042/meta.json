@@ -1,0 +1,16 @@
+{
+  "round": 42,
+  "chart_type": "Radial bar chart (one spoke per event, split by nationality)",
+  "chart_family": "part-to-whole",
+  "signature": "stacked arc wedges growing outward from an inner circle; one spoke per event, grouped by sport around the circle and ordered by share of all-American events, radius = US share of the athletes in the event from 0 to 100% with the foreign share stacked outside it; radial sport labels, aligned table of other Games beside it",
+  "insight_headline": "At the 1904 St. Louis Olympics, Americans faced no foreign opponent in 43 of 95 events",
+  "builds_on": [1],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The finding is striking and quick to read, but round 3 explains more and a radial layout is less exact to read than round 1's grid."},
+  "columns_used": ["id", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["arc", "text", "rect"],
+  "rows_plotted": 95,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
