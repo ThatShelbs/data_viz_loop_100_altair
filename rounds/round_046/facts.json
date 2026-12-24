@@ -1,0 +1,446 @@
+{
+  "men_heaviest_ci95": [
+    0.0329,
+    0.0931
+  ],
+  "women_heaviest_ci95": [
+    0.2772,
+    0.481
+  ],
+  "men_lightest_share": 0.1494,
+  "men_heaviest_share": 0.0558,
+  "women_lightest_share": 0.2941,
+  "women_heaviest_share": 0.3735,
+  "judo_weightlifting_heaviest": {
+    "M": {
+      "medals": 101,
+      "four": 11,
+      "share": 0.1089
+    },
+    "F": {
+      "medals": 83,
+      "four": 31,
+      "share": 0.3735
+    }
+  },
+  "heaviest_men_iran_uzbekistan_kazakhstan": {
+    "IRI": 19,
+    "UZB": 15,
+    "KAZ": 11,
+    "total": 45
+  },
+  "heaviest_women_by_nation": {
+    "CHN": 16,
+    "JPN": 8,
+    "KOR": 6,
+    "PRK": 1
+  },
+  "heaviest_by_sport": {
+    "F Judo": [
+      20,
+      56
+    ],
+    "F Weightlifting": [
+      11,
+      27
+    ],
+    "M Boxing": [
+      1,
+      28
+    ],
+    "M Judo": [
+      10,
+      56
+    ],
+    "M Weightlifting": [
+      1,
+      45
+    ],
+    "M Wrestling": [
+      1,
+      104
+    ]
+  },
+  "heaviest_judo_weightlifting_entrants_2000_2016": {
+    "F rest": {
+      "entries": 230,
+      "medals": 32,
+      "medal_rate": 0.1391
+    },
+    "F four": {
+      "entries": 42,
+      "medals": 23,
+      "medal_rate": 0.5476
+    },
+    "M rest": {
+      "entries": 481,
+      "medals": 63,
+      "medal_rate": 0.131
+    },
+    "M four": {
+      "entries": 35,
+      "medals": 7,
+      "medal_rate": 0.2
+    }
+  },
+  "shares": [
+    {
+      "sex": "F",
+      "band": 0,
+      "layer": "four",
+      "medals": 30,
+      "share": 0.2941
+    },
+    {
+      "sex": "F",
+      "band": 0,
+      "layer": "asia",
+      "medals": 23,
+      "share": 0.2255
+    },
+    {
+      "sex": "F",
+      "band": 0,
+      "layer": "europe",
+      "medals": 32,
+      "share": 0.3137
+    },
+    {
+      "sex": "F",
+      "band": 0,
+      "layer": "other",
+      "medals": 17,
+      "share": 0.1667
+    },
+    {
+      "sex": "F",
+      "band": 1,
+      "layer": "four",
+      "medals": 31,
+      "share": 0.3647
+    },
+    {
+      "sex": "F",
+      "band": 1,
+      "layer": "asia",
+      "medals": 15,
+      "share": 0.1765
+    },
+    {
+      "sex": "F",
+      "band": 1,
+      "layer": "europe",
+      "medals": 24,
+      "share": 0.2824
+    },
+    {
+      "sex": "F",
+      "band": 1,
+      "layer": "other",
+      "medals": 15,
+      "share": 0.1765
+    },
+    {
+      "sex": "F",
+      "band": 2,
+      "layer": "four",
+      "medals": 28,
+      "share": 0.2523
+    },
+    {
+      "sex": "F",
+      "band": 2,
+      "layer": "asia",
+      "medals": 22,
+      "share": 0.1982
+    },
+    {
+      "sex": "F",
+      "band": 2,
+      "layer": "europe",
+      "medals": 39,
+      "share": 0.3514
+    },
+    {
+      "sex": "F",
+      "band": 2,
+      "layer": "other",
+      "medals": 22,
+      "share": 0.1982
+    },
+    {
+      "sex": "F",
+      "band": 3,
+      "layer": "four",
+      "medals": 21,
+      "share": 0.2763
+    },
+    {
+      "sex": "F",
+      "band": 3,
+      "layer": "asia",
+      "medals": 12,
+      "share": 0.1579
+    },
+    {
+      "sex": "F",
+      "band": 3,
+      "layer": "europe",
+      "medals": 35,
+      "share": 0.4605
+    },
+    {
+      "sex": "F",
+      "band": 3,
+      "layer": "other",
+      "medals": 8,
+      "share": 0.1053
+    },
+    {
+      "sex": "F",
+      "band": 4,
+      "layer": "four",
+      "medals": 37,
+      "share": 0.2202
+    },
+    {
+      "sex": "F",
+      "band": 4,
+      "layer": "asia",
+      "medals": 15,
+      "share": 0.0893
+    },
+    {
+      "sex": "F",
+      "band": 4,
+      "layer": "europe",
+      "medals": 75,
+      "share": 0.4464
+    },
+    {
+      "sex": "F",
+      "band": 4,
+      "layer": "other",
+      "medals": 41,
+      "share": 0.244
+    },
+    {
+      "sex": "F",
+      "band": 5,
+      "layer": "four",
+      "medals": 31,
+      "share": 0.3735
+    },
+    {
+      "sex": "F",
+      "band": 5,
+      "layer": "asia",
+      "medals": 1,
+      "share": 0.012
+    },
+    {
+      "sex": "F",
+      "band": 5,
+      "layer": "europe",
+      "medals": 30,
+      "share": 0.3614
+    },
+    {
+      "sex": "F",
+      "band": 5,
+      "layer": "other",
+      "medals": 21,
+      "share": 0.253
+    },
+    {
+      "sex": "M",
+      "band": 0,
+      "layer": "four",
+      "medals": 13,
+      "share": 0.1494
+    },
+    {
+      "sex": "M",
+      "band": 0,
+      "layer": "asia",
+      "medals": 15,
+      "share": 0.1724
+    },
+    {
+      "sex": "M",
+      "band": 0,
+      "layer": "europe",
+      "medals": 38,
+      "share": 0.4368
+    },
+    {
+      "sex": "M",
+      "band": 0,
+      "layer": "other",
+      "medals": 21,
+      "share": 0.2414
+    },
+    {
+      "sex": "M",
+      "band": 1,
+      "layer": "four",
+      "medals": 46,
+      "share": 0.2421
+    },
+    {
+      "sex": "M",
+      "band": 1,
+      "layer": "asia",
+      "medals": 44,
+      "share": 0.2316
+    },
+    {
+      "sex": "M",
+      "band": 1,
+      "layer": "europe",
+      "medals": 61,
+      "share": 0.3211
+    },
+    {
+      "sex": "M",
+      "band": 1,
+      "layer": "other",
+      "medals": 39,
+      "share": 0.2053
+    },
+    {
+      "sex": "M",
+      "band": 2,
+      "layer": "four",
+      "medals": 31,
+      "share": 0.1703
+    },
+    {
+      "sex": "M",
+      "band": 2,
+      "layer": "asia",
+      "medals": 33,
+      "share": 0.1813
+    },
+    {
+      "sex": "M",
+      "band": 2,
+      "layer": "europe",
+      "medals": 83,
+      "share": 0.456
+    },
+    {
+      "sex": "M",
+      "band": 2,
+      "layer": "other",
+      "medals": 35,
+      "share": 0.1923
+    },
+    {
+      "sex": "M",
+      "band": 3,
+      "layer": "four",
+      "medals": 22,
+      "share": 0.135
+    },
+    {
+      "sex": "M",
+      "band": 3,
+      "layer": "asia",
+      "medals": 33,
+      "share": 0.2025
+    },
+    {
+      "sex": "M",
+      "band": 3,
+      "layer": "europe",
+      "medals": 74,
+      "share": 0.454
+    },
+    {
+      "sex": "M",
+      "band": 3,
+      "layer": "other",
+      "medals": 34,
+      "share": 0.2086
+    },
+    {
+      "sex": "M",
+      "band": 4,
+      "layer": "four",
+      "medals": 26,
+      "share": 0.1176
+    },
+    {
+      "sex": "M",
+      "band": 4,
+      "layer": "asia",
+      "medals": 28,
+      "share": 0.1267
+    },
+    {
+      "sex": "M",
+      "band": 4,
+      "layer": "europe",
+      "medals": 127,
+      "share": 0.5747
+    },
+    {
+      "sex": "M",
+      "band": 4,
+      "layer": "other",
+      "medals": 40,
+      "share": 0.181
+    },
+    {
+      "sex": "M",
+      "band": 5,
+      "layer": "four",
+      "medals": 13,
+      "share": 0.0558
+    },
+    {
+      "sex": "M",
+      "band": 5,
+      "layer": "asia",
+      "medals": 54,
+      "share": 0.2318
+    },
+    {
+      "sex": "M",
+      "band": 5,
+      "layer": "europe",
+      "medals": 138,
+      "share": 0.5923
+    },
+    {
+      "sex": "M",
+      "band": 5,
+      "layer": "other",
+      "medals": 28,
+      "share": 0.1202
+    }
+  ],
+  "no_continent_medals_in_other": [
+    {
+      "noc": "EOR",
+      "year": 2024,
+      "sex": "F",
+      "sport": "Boxing",
+      "medal": "Bronze",
+      "band": 4
+    },
+    {
+      "noc": "AIN",
+      "year": 2024,
+      "sex": "M",
+      "sport": "Weightlifting",
+      "medal": "Bronze",
+      "band": 5
+    }
+  ],
+  "medals_total": {
+    "F": 625,
+    "M": 1076
+  }
+}

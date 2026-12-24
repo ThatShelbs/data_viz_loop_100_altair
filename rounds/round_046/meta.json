@@ -1,0 +1,16 @@
+{
+  "round": 46,
+  "chart_type": "100% stacked area chart (paired panels)",
+  "chart_family": "part-to-whole",
+  "signature": "area layers stacked to 100%; two side-by-side panels (men, women); x = ordered weight-class groups light to heavy, y = share of medals from 0 to 100%, four nation groups stacked with one highlighted at the base; computed shares",
+  "insight_headline": "China, Japan and the Koreas win 6% of men's heaviest-class combat and lifting medals but 37% of women's",
+  "builds_on": [2],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The men-women reversal is surprising and reads quickly, but round 3 explains its pattern more fully and round 1's form is more striking."},
+  "columns_used": ["id", "sex", "weight", "noc", "year", "sport", "event", "medal"],
+  "marks_used": ["area", "line", "text"],
+  "rows_plotted": 48,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

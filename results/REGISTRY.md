@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (32), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (33), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (37), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (38), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 4, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 5, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -308,3 +308,10 @@ Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-t
 - Form: geoshape basemap zoomed to Europe and Africa + two line paths with a dot per era in time order; dot = median latitude and longitude (midpoint) of competing nations and of medals; geographic position
 - Insight: The midpoint of Olympic nations moved 2,800 km south, into Chad; the midpoint of medals moved only 800 km
 - Builds on: 10, 16
+
+## 046 100% stacked area chart (paired panels)
+
+- Family: part-to-whole
+- Form: area layers stacked to 100%; two side-by-side panels (men, women); x = ordered weight-class groups light to heavy, y = share of medals from 0 to 100%, four nation groups stacked with one highlighted at the base; computed shares
+- Insight: China, Japan and the Koreas win 6% of men's heaviest-class combat and lifting medals but 37% of women's
+- Builds on: 2
