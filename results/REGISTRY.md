@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (30), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (31), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (35), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (36), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 4, relationship 3, part-to-whole 4, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 5, relationship 3, part-to-whole 4, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -287,6 +287,13 @@ Families so far: comparison 4, ranking 1, distribution 4, relationship 3, part-t
 - Form: contiguous thin columns, one per 1 kg of body weight, in two stacked panels (USA, rest of the world) on one kg axis from 0; y = percent of athletes; round-number bins highlighted against a smoothed expected-frequency line
 - Insight: US Olympians' weights cluster on round pounds, 34% at a multiple of ten; everyone else's cluster on round kilos
 - Builds on: nothing
+
+## 041 Beeswarm (packed dots on one shared axis)
+
+- Family: distribution
+- Form: points sized by area, packed without overlap along one zero-based percent axis; one dot per nation, x = share of its medals from sports added since 1964, two swarm bands (Asia, rest of world) with pooled-share lines; computed collision layout
+- Insight: Asia won 34% of its Summer medals in sports added since 1964; the rest of the world, 10%
+- Builds on: 6
 
 ## 042 Radial bar chart (one spoke per event, split by nationality)
 
