@@ -1,0 +1,16 @@
+{
+  "round": 78,
+  "chart_type": "Flower glyph field (petals show events entered)",
+  "chart_family": "unit and pictorial",
+  "signature": "drawn five-petal flower glyphs (custom point shapes) in rows; one flower per medal, one row per Summer Games in time order, one column per apparatus, petal position = apparatus, petal filled if the medallist also competed on it, pale if not; aligned share columns at right",
+  "insight_headline": "All-rounders won all 210 medals on five men's Olympic gymnastics apparatus in 1936-1992, but only half in 1996-2016",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The break is absolute (210 of 210, then half), it is tied to a visible change in team entries, and the picture shows it at a glance as flowers losing petals."},
+  "columns_used": ["id", "name", "sex", "noc", "year", "sport", "event", "medal"],
+  "marks_used": ["point", "rect", "rule", "text"],
+  "rows_plotted": 302,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

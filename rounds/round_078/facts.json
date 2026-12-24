@@ -1,0 +1,200 @@
+{
+  "medals_1936_1992": 210,
+  "all_rounder_medals_1936_1992": 210,
+  "also_vaulted_1936_1992": 208,
+  "medals_1996_2016": 92,
+  "all_rounder_medals_1996_2016": 46,
+  "all_rounder_medal_pct_1996_2016": 50,
+  "field_pct_1936_1992": 99.1,
+  "field_pct_1996_2016": 55,
+  "one_apparatus_medals_1996_2016": 10,
+  "team_size": {
+    "1992": 6,
+    "1996": 7,
+    "2000": 6,
+    "2012": 5
+  },
+  "most_per_apparatus": {
+    "1992": 6,
+    "1996": 7,
+    "2000": 5,
+    "2012": 4
+  },
+  "teams_1996": {
+    "teams": 12,
+    "teams_of_seven": 11,
+    "fewest_on_an_apparatus": 6,
+    "team_apparatus_pairs": 55,
+    "pairs_with_six_entered": 33,
+    "pairs_with_seven_entered": 22
+  },
+  "games_1932": {
+    "medals": 15,
+    "all_rounder": 5,
+    "gymnasts": 35,
+    "all_rounders_in_field": 2,
+    "specialist": 10
+  },
+  "by_games": [
+    {
+      "year": 1936,
+      "medals": 16,
+      "all_rounder": 16,
+      "gymnasts": 111,
+      "field_pct": 98
+    },
+    {
+      "year": 1948,
+      "medals": 16,
+      "all_rounder": 16,
+      "gymnasts": 123,
+      "field_pct": 98
+    },
+    {
+      "year": 1952,
+      "medals": 16,
+      "all_rounder": 16,
+      "gymnasts": 185,
+      "field_pct": 100
+    },
+    {
+      "year": 1956,
+      "medals": 18,
+      "all_rounder": 18,
+      "gymnasts": 63,
+      "field_pct": 100
+    },
+    {
+      "year": 1960,
+      "medals": 16,
+      "all_rounder": 16,
+      "gymnasts": 130,
+      "field_pct": 98
+    },
+    {
+      "year": 1964,
+      "medals": 15,
+      "all_rounder": 15,
+      "gymnasts": 130,
+      "field_pct": 98
+    },
+    {
+      "year": 1968,
+      "medals": 15,
+      "all_rounder": 15,
+      "gymnasts": 117,
+      "field_pct": 98
+    },
+    {
+      "year": 1972,
+      "medals": 15,
+      "all_rounder": 15,
+      "gymnasts": 113,
+      "field_pct": 98
+    },
+    {
+      "year": 1976,
+      "medals": 17,
+      "all_rounder": 17,
+      "gymnasts": 90,
+      "field_pct": 100
+    },
+    {
+      "year": 1980,
+      "medals": 15,
+      "all_rounder": 15,
+      "gymnasts": 65,
+      "field_pct": 100
+    },
+    {
+      "year": 1984,
+      "medals": 16,
+      "all_rounder": 16,
+      "gymnasts": 71,
+      "field_pct": 100
+    },
+    {
+      "year": 1988,
+      "medals": 17,
+      "all_rounder": 17,
+      "gymnasts": 89,
+      "field_pct": 100
+    },
+    {
+      "year": 1992,
+      "medals": 18,
+      "all_rounder": 18,
+      "gymnasts": 93,
+      "field_pct": 100
+    },
+    {
+      "year": 1996,
+      "medals": 17,
+      "all_rounder": 15,
+      "gymnasts": 111,
+      "field_pct": 78
+    },
+    {
+      "year": 2000,
+      "medals": 15,
+      "all_rounder": 10,
+      "gymnasts": 96,
+      "field_pct": 58
+    },
+    {
+      "year": 2004,
+      "medals": 15,
+      "all_rounder": 5,
+      "gymnasts": 98,
+      "field_pct": 49
+    },
+    {
+      "year": 2008,
+      "medals": 15,
+      "all_rounder": 6,
+      "gymnasts": 97,
+      "field_pct": 47
+    },
+    {
+      "year": 2012,
+      "medals": 15,
+      "all_rounder": 4,
+      "gymnasts": 97,
+      "field_pct": 42
+    },
+    {
+      "year": 2016,
+      "medals": 15,
+      "all_rounder": 6,
+      "gymnasts": 96,
+      "field_pct": 54
+    }
+  ],
+  "by_apparatus_1996_2016": {
+    "Floor Exercise": [
+      10,
+      18
+    ],
+    "Horizontal Bar": [
+      15,
+      20
+    ],
+    "Parallel Bars": [
+      10,
+      18
+    ],
+    "Pommelled Horse": [
+      5,
+      18
+    ],
+    "Rings": [
+      6,
+      18
+    ]
+  },
+  "example_petals": {
+    "Uchimura 2012": 5,
+    "Petrounias 2016": 1
+  },
+  "marks_drawn": 302
+}
