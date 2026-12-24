@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (77), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (78), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (78), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (79), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 9, unit and pictorial 12, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 9, unit and pictorial 12, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -644,3 +644,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: rising saturating lines from zero ending at different lengths, one per Summer Games; x = medals handed out in random order, y = expected number of different nations holding one; vertical equal-medals cut line where curves are compared, gap split by bracket; hypergeometric expectation
 - Insight: 305 extra medals explain only 6 of the 40 nations added to the Summer Olympic medal table since 1988
 - Builds on: 10, 83
+
+## 095 Voronoi treemap (paired circles of area-true polygon cells)
+
+- Family: hierarchy
+- Form: filled irregular polygon cells packed inside two equal-scale circles on a computed power diagram; circle and cell area = medals; left circle split by sport (Finland), right circle split by nation (Africa); cells coloured Summer or Winter; aligned era table beside them; counts
+- Insight: Finland has won more Olympic medals than all of Africa, 490 to 479
+- Builds on: 16
