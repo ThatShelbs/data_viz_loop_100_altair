@@ -1,0 +1,19 @@
+{
+  "round": 40,
+  "chart_type": "Histogram (1 kg bars with smooth expected curve)",
+  "chart_family": "distribution",
+  "signature": "contiguous thin columns, one per 1 kg of body weight, in two stacked panels (USA, rest of the world) on one kg axis from 0; y = percent of athletes; round-number bins highlighted against a smoothed expected-frequency line",
+  "insight_headline": "US Olympians' weights cluster on round pounds, 34% at a multiple of ten; everyone else's cluster on round kilos",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "The spikes show at a glance a pattern few would guess, and it changes how far any body-size figure in this record can be trusted."
+  },
+  "columns_used": ["id", "noc", "year", "season", "sport", "weight"],
+  "marks_used": ["bar", "line", "text", "rect"],
+  "rows_plotted": 192,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

@@ -1,0 +1,97 @@
+{
+  "athletes_with_weight": 100679,
+  "coverage_pct": 75.3,
+  "usa_ten_lb": {
+    "n": 7284,
+    "actual_pct": 34.05,
+    "expected_pct": 22.03
+  },
+  "usa_five_lb_between": {
+    "n": 7284,
+    "actual_pct": 33.42,
+    "expected_pct": 22.12
+  },
+  "usa_any_five_lb": {
+    "n": 7284,
+    "actual_pct": 67.46,
+    "expected_pct": 44.16
+  },
+  "usa_five_kg": {
+    "n": 7284,
+    "actual_pct": 22.69,
+    "expected_pct": 20.0
+  },
+  "rest_five_kg": {
+    "n": 93395,
+    "actual_pct": 29.58,
+    "expected_pct": 20.0
+  },
+  "rest_ten_lb": {
+    "n": 93395,
+    "actual_pct": 21.57,
+    "expected_pct": 21.96
+  },
+  "usa_ten_lb_no_weight_classes": {
+    "n": 6722,
+    "actual_pct": 34.9,
+    "expected_pct": 22.04
+  },
+  "rest_five_kg_no_weight_classes": {
+    "n": 80982,
+    "actual_pct": 29.85,
+    "expected_pct": 20.0
+  },
+  "usa_ten_lb_debut_2000_2016": {
+    "n": 2262,
+    "actual_pct": 32.36,
+    "expected_pct": 21.99
+  },
+  "canada_to_1976_ten_lb": {
+    "n": 1040,
+    "actual_pct": 24.52,
+    "expected_pct": 21.91
+  },
+  "canada_to_1976_five_kg": {
+    "n": 1040,
+    "actual_pct": 25.1,
+    "expected_pct": 20.0
+  },
+  "canada_after_1976_ten_lb": {
+    "n": 2772,
+    "actual_pct": 27.42,
+    "expected_pct": 21.96
+  },
+  "canada_after_1976_five_kg": {
+    "n": 2772,
+    "actual_pct": 26.48,
+    "expected_pct": 20.0
+  },
+  "grey_spikes_kg_to_lb": {
+    "57": 125,
+    "61": 135,
+    "66": 145,
+    "70": 155,
+    "75": 165,
+    "79": 175
+  },
+  "usa_pct_at_70_75_77_kg": [
+    4.46,
+    4.78,
+    4.72
+  ],
+  "round_in_both_units_to_120kg": {
+    "multiples_of_10_lb": [
+      45,
+      50,
+      95,
+      100
+    ],
+    "other_multiples_of_5_lb": [
+      70,
+      75,
+      120
+    ]
+  },
+  "usa_not_shown_over_120kg": 63,
+  "rest_not_shown_over_120kg": 566
+}

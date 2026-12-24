@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (28), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (29), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (33), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (34), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-to-whole 3, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 1, distribution 4, relationship 3, part-to-whole 3, change over time 6, geospatial 2, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 5, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -280,3 +280,10 @@ Families so far: comparison 4, ranking 1, distribution 3, relationship 3, part-t
 - Form: rect cells in four separate 10x10 grids of 100 squares each; one grid per previous result (gold, silver, bronze, no medal), squares filled from the bottom by next result in the same event, so filled height = chance of a medal; conditional shares
 - Insight: Olympic medallists who come back win another medal 36% of the time; for everyone else who returns, it is 8%
 - Builds on: 3, 4
+
+## 040 Histogram (1 kg bars with smooth expected curve)
+
+- Family: distribution
+- Form: contiguous thin columns, one per 1 kg of body weight, in two stacked panels (USA, rest of the world) on one kg axis from 0; y = percent of athletes; round-number bins highlighted against a smoothed expected-frequency line
+- Insight: US Olympians' weights cluster on round pounds, 34% at a multiple of ten; everyone else's cluster on round kilos
+- Builds on: nothing
