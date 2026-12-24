@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (70), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (71), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (72), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (73), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 7, unit and pictorial 9, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 7, unit and pictorial 10, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -581,6 +581,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: equal dots seated in concentric half-circle rows, one dot per gold medal; two hemicycles side by side (1988, 2024), nations as angular blocs seated largest first from the left, blocs needed to pass a vertical halfway line highlighted; aligned per-Games table of the bloc count beneath
 - Insight: In 1988, three countries won most of the Olympic golds; in 2024 it took eight
 - Builds on: 10, 11
+
+## 084 Lane diagram (pool and track seen from above)
+
+- Family: unit and pictorial
+- Form: drawn swimmers (tapered trail bodies, arms, heads) touching a finish wall in horizontal pool lanes, one lane per tied race in date order, beside a running track drawn at the same lane height with one lane per tied race; number of lanes = number of races with a shared medal; aligned rate per race held
+- Insight: Medals were shared in 13 Olympic pool races since 1972, but in only 2 on the running track
+- Builds on: nothing
 
 ## 085 Specification curve (one dot per way of asking, choices marked below)
 

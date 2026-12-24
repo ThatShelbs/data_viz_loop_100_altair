@@ -1,0 +1,16 @@
+{
+  "round": 84,
+  "chart_type": "Lane diagram (pool and track seen from above)",
+  "chart_family": "unit and pictorial",
+  "signature": "drawn swimmers (tapered trail bodies, arms, heads) touching a finish wall in horizontal pool lanes, one lane per tied race in date order, beside a running track drawn at the same lane height with one lane per tied race; number of lanes = number of races with a shared medal; aligned rate per race held",
+  "insight_headline": "Medals were shared in 13 Olympic pool races since 1972, but in only 2 on the running track",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The finding is quick to grasp, names every case and points to a concrete reason, and the drawing is the subject itself; round 3 remains analytically deeper."},
+  "columns_used": ["id", "name", "sex", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["trail", "line", "circle", "rect", "text"],
+  "rows_plotted": 31,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
