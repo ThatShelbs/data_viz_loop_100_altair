@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (75), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (75), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (76), 002 (2), 044 (2), 047 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (76), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 11, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 11, change over time 14, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 8, unit and pictorial 12, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -616,6 +616,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: filled area bands folded onto one thin strip per sport; x = Summer Games 1960-2016, value = mean age minus the sport's own 1976-80 mean, cut into 2-year slices overlaid on a shared zero baseline, darker = further from zero, blue older, grey younger; strips sorted by change; aligned then/now columns
 - Insight: By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older
 - Builds on: 3, 14
+
+## 089 Chain-link diagram (interlocking drawn links)
+
+- Family: unit and pictorial
+- Form: drawn oval links woven through each other into literal chains, one chain per sport; each link = one athlete's Olympic career from first to last Games on a shared calendar scale, links hook where the two competed at the same Games; number of links = fewest athletes needed; shortest-path chain
+- Insight: Three sailors link the Olympics of 1912 to 2016; modern pentathlon needs 12 athletes
+- Builds on: 21
 
 ## 090 Boat plan (crew seating diagram seen from above)
 

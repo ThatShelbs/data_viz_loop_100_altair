@@ -1,0 +1,19 @@
+{
+  "round": 89,
+  "chart_type": "Chain-link diagram (interlocking drawn links)",
+  "chart_family": "unit and pictorial",
+  "signature": "drawn oval links woven through each other into literal chains, one chain per sport; each link = one athlete's Olympic career from first to last Games on a shared calendar scale, links hook where the two competed at the same Games; number of links = fewest athletes needed; shortest-path chain",
+  "insight_headline": "Three sailors link the Olympics of 1912 to 2016; modern pentathlon needs 12 athletes",
+  "builds_on": [21],
+  "best_prior_insight": 47,
+  "best_prior_chart": 47,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It turns a century into three named lives, a fact people will repeat, and the drawn chain shows both the idea and the comparison at a glance."
+  },
+  "columns_used": ["id", "year", "season", "sport", "age"],
+  "marks_used": ["line", "circle", "rule", "text"],
+  "rows_plotted": 99,
+  "custom_layout": true,
+  "non_zero_axes": [{"field": "x", "reason": "time"}]
+}
