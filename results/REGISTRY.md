@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (36), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (37), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (41), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (42), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 6, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-to-whole 6, change over time 6, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 4, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -336,3 +336,10 @@ Families so far: comparison 4, ranking 2, distribution 5, relationship 3, part-t
 - Form: custom two-person glyph points on a computed layout; one queue per sport, queue length = pairs you meet before one shares a surname (1 in N), last glyph highlighted; a wrapped 421-glyph block shows the chance benchmark at the same scale
 - Insight: 1 in 17 Olympic pairs share a surname, 25 times more often than chance
 - Builds on: nothing
+
+## 048 Seesaw pictogram (balance beams tilted by the gap)
+
+- Family: unit and pictorial
+- Form: drawn seesaws in a 4 by 3 grid; solid beam on a triangular pivot with a disc sized by weight at each end, drop between beam ends = partners' mean weight gap as % of the gap between random rivals, dashed beam = the rivals' gap (100%); within-event permutation benchmark
+- Insight: Synchronized divers are 33% closer in weight to their partner than to rivals; two-person dinghy crews are 23% further apart
+- Builds on: 33
