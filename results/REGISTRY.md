@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (42), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (43), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (47), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (47), 002 (2), 006 (1), 017 (1), 044 (1).
 
-Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 3, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-to-whole 6, change over time 7, geospatial 4, flow and network 4, hierarchy 2, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -378,3 +378,10 @@ Families so far: comparison 4, ranking 3, distribution 7, relationship 3, part-t
 - Form: thin full-height rect stripes, one per team, side by side in order of share of roster kept (rebuilt to intact), stripe filled if the team won a medal; two stacked barcodes split by last result, bracketed group rates beneath
 - Insight: Keeping an Olympic medal team together brought no clear edge: 59% won a medal again, against 67% of rebuilt teams
 - Builds on: 3
+
+## 058 Choropleth map (diverging country fills)
+
+- Family: geospatial
+- Form: geoshape countries filled in five diverging steps; fill = share of a nation's medals from track and field minus share from combat sports; circles for nations too small to draw; aligned continent table beneath
+- Insight: Africa wins 71% of its Summer Olympic medals in track and field; Asia wins 4% there
+- Builds on: 16, 41, 45
