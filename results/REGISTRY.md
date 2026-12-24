@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (15), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (16), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (20), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (21), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 2, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -188,4 +188,11 @@ Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-t
 - Family: flow and network
 - Form: circle nodes sized by area joined by straight links whose thickness = members shared, hand-placed 2D layout, dashed links where nothing is shared; nodes = four swimming strokes, links = swimmers with medals in both
 - Insight: Of 117 Olympic breaststroke medallists since 1968, only Léon Marchand has won a medal in another stroke
+- Builds on: nothing
+
+## 030 Wall calendar (dated month pages)
+
+- Family: table and matrix
+- Form: rect day cells with date numbers; three month pages side by side, columns = weekday, rows = week; fill = state of the day (Games really on, extra days needed at the 1932 pace, neither); counterfactual length = events / 1932 events per day
+- Insight: At the pace of 1932, the Paris 2024 Olympics would have lasted 45 days, not 17
 - Builds on: nothing
