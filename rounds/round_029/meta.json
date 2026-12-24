@@ -1,0 +1,19 @@
+{
+  "round": 29,
+  "chart_type": "Node-link network diagram",
+  "chart_family": "flow and network",
+  "signature": "circle nodes sized by area joined by straight links whose thickness = members shared, hand-placed 2D layout, dashed links where nothing is shared; nodes = four swimming strokes, links = swimmers with medals in both",
+  "insight_headline": "Of 117 Olympic breaststroke medallists since 1968, only Léon Marchand has won a medal in another stroke",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "It reads faster than round 1 and its finding is more surprising, but it explains less than round 3's split of the experience gain."
+  },
+  "columns_used": ["id", "name", "sex", "year", "sport", "event", "medal"],
+  "marks_used": ["rule", "point", "text"],
+  "rows_plotted": 10,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

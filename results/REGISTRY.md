@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (14), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (15), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (19), 002 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (20), 002 (2), 006 (1), 017 (1).
 
-Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 3, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
+Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-to-whole 1, change over time 4, geospatial 1, flow and network 4, hierarchy 0, uncertainty and statistics 3, unit and pictorial 4, table and matrix 1, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -181,4 +181,11 @@ Families so far: comparison 3, ranking 1, distribution 2, relationship 2, part-t
 - Family: unit and pictorial
 - Form: three-step podium pictograms (rect steps of three heights) in an event-by-Games grid; steps filled when won by the same nation, full colour = one nation swept the podium; blank where the event was not held; shaded columns = Games with a two-entry limit
 - Insight: Olympic pool sweeps ended by rule: 34 when nations could enter three, none when limited to two
+- Builds on: nothing
+
+## 029 Node-link network diagram
+
+- Family: flow and network
+- Form: circle nodes sized by area joined by straight links whose thickness = members shared, hand-placed 2D layout, dashed links where nothing is shared; nodes = four swimming strokes, links = swimmers with medals in both
+- Insight: Of 117 Olympic breaststroke medallists since 1968, only Léon Marchand has won a medal in another stroke
 - Builds on: nothing

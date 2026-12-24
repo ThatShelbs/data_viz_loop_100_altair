@@ -1,0 +1,191 @@
+{
+  "medallists_by_stroke": {
+    "Freestyle": 251,
+    "Backstroke": 119,
+    "Breaststroke": 117,
+    "Butterfly": 132
+  },
+  "shared_medallists": {
+    "Freestyle + Backstroke": 6,
+    "Freestyle + Breaststroke": 0,
+    "Freestyle + Butterfly": 29,
+    "Backstroke + Breaststroke": 0,
+    "Backstroke + Butterfly": 3,
+    "Breaststroke + Butterfly": 1
+  },
+  "breaststroke_medallists": 117,
+  "breaststroke_with_another_stroke": 1,
+  "other_medallists": 464,
+  "other_medallists_two_or_more_strokes": 36,
+  "merged_athlete_numbers": 9,
+  "three_strokes": 1,
+  "entered_another_stroke_same_games_pct": {
+    "Freestyle": 14,
+    "Backstroke": 17,
+    "Breaststroke": 4,
+    "Butterfly": 28
+  },
+  "breaststroke_with_another_stroke_before_1968": 3,
+  "crossers": [
+    {
+      "name": "Mireia Belmonte Garca",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Matthew Nicholas \"Matt\" Biondi",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Natalie Anne Coughlin (-Hall)",
+      "strokes": "Backstroke + Freestyle"
+    },
+    {
+      "name": "Inge de Bruijn",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Kornelia Ender (-Matthes, -Grummt)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Michelle Jan Ford (-Eriksson)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Michael Gro",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Andrea Gyarmati (-Hesz)",
+      "strokes": "Backstroke + Butterfly"
+    },
+    {
+      "name": "Dagmar Hase",
+      "strokes": "Backstroke + Freestyle"
+    },
+    {
+      "name": "Jerme Alan \"Jerry\" Heidenreich",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Otylia Jdrzejczak",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Chad Guy Bertrand le Clos",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Lisbeth Constance \"Libby\" Lenton-Trickett",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Danyon Joseph Loader",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Laure Manaudou",
+      "strokes": "Backstroke + Freestyle"
+    },
+    {
+      "name": "Angelina L. \"Angel\" Martino (Myers-, -Sims)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Emma McKeon",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Caren Metschuck (-Mahn)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Martina Moravcov",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "John Phillips Naber",
+      "strokes": "Backstroke + Freestyle"
+    },
+    {
+      "name": "Penelope \"Penny\" Oleksiak",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Susan \"Susie\" O'Neill",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Kristin Otto",
+      "strokes": "Backstroke + Butterfly + Freestyle"
+    },
+    {
+      "name": "Michael Fred Phelps, II",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Catherine Franoise Marella Plewinski (-Arie)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Sarah Frederica Sjstrm",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Michelle Marie Smith (-De Bruin)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Mark Andrew Spitz",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Dara Grace Torres (-Hoffman, -Minas)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Amy Deloris Van Dyken (-Rouen)",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Zhang Yufei",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Caeleb Dressel",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Kliment Kolesnikov",
+      "strokes": "Backstroke + Freestyle"
+    },
+    {
+      "name": "Léon Marchand",
+      "strokes": "Breaststroke + Butterfly"
+    },
+    {
+      "name": "Summer McIntosh",
+      "strokes": "Butterfly + Freestyle"
+    },
+    {
+      "name": "Regan Smith",
+      "strokes": "Backstroke + Butterfly"
+    },
+    {
+      "name": "Torri Huske",
+      "strokes": "Butterfly + Freestyle"
+    }
+  ],
+  "marchand": [
+    {
+      "year": 2024,
+      "event": "Swimming 200 metres Breaststroke, Men",
+      "medal": "Gold"
+    },
+    {
+      "year": 2024,
+      "event": "Swimming 200 metres Butterfly, Men",
+      "medal": "Gold"
+    }
+  ]
+}
