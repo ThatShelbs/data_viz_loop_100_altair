@@ -1,0 +1,175 @@
+{
+  "rio_2016": {
+    "events": 306,
+    "contests": 143,
+    "extra_sex": 102,
+    "extra_weight": 61
+  },
+  "tokyo_1964": {
+    "events": 163,
+    "contests": 105,
+    "extra_sex": 26,
+    "extra_weight": 32
+  },
+  "sports_2016": 31,
+  "events_growth_pct": 87.7,
+  "contests_growth_pct": 36.2,
+  "events_added": 143,
+  "contests_added": 38,
+  "extra_sex_added": 76,
+  "extra_weight_added": 29,
+  "new_contests_pct_of_growth": 57.3,
+  "growth_1964_2016": {
+    "contests_not_held_1964": 50,
+    "events_in_contests_not_held_1964": 94,
+    "contests_dropped": 12,
+    "events_in_contests_dropped": 12,
+    "contests_in_both": 93,
+    "events_in_both_1964": 151,
+    "events_in_both_2016": 212,
+    "added_by_new_net_of_dropped": 82,
+    "added_by_contests_in_both": 61,
+    "contests_in_both_pct_of_growth": 42.7
+  },
+  "five_weight_sports": {
+    "events": 68,
+    "contests": 6,
+    "events_pct": 22.2
+  },
+  "contest_events_labelled": {
+    "Weightlifting": 15,
+    "Judo": 14,
+    "Boxing": 13,
+    "Freestyle": 12,
+    "Greco-Roman": 6,
+    "Taekwondo": 8,
+    "Double sculls": 4
+  },
+  "contests_not_divided": 41,
+  "by_sport_events_contests": {
+    "Weightlifting": [
+      15,
+      1
+    ],
+    "Judo": [
+      14,
+      1
+    ],
+    "Boxing": [
+      13,
+      1
+    ],
+    "Wrestling": [
+      18,
+      2
+    ],
+    "Taekwondo": [
+      8,
+      1
+    ],
+    "Badminton": [
+      5,
+      2
+    ],
+    "Tennis": [
+      5,
+      2
+    ],
+    "Rowing": [
+      14,
+      6
+    ],
+    "Cycling": [
+      18,
+      9
+    ],
+    "Sailing": [
+      10,
+      5
+    ],
+    "Diving": [
+      8,
+      4
+    ],
+    "Archery": [
+      4,
+      2
+    ],
+    "Table Tennis": [
+      4,
+      2
+    ],
+    "Volleyball": [
+      4,
+      2
+    ],
+    "Basketball": [
+      2,
+      1
+    ],
+    "Football": [
+      2,
+      1
+    ],
+    "Golf": [
+      2,
+      1
+    ],
+    "Handball": [
+      2,
+      1
+    ],
+    "Hockey": [
+      2,
+      1
+    ],
+    "Modern Pentathlon": [
+      2,
+      1
+    ],
+    "Rugby Sevens": [
+      2,
+      1
+    ],
+    "Triathlon": [
+      2,
+      1
+    ],
+    "Water Polo": [
+      2,
+      1
+    ],
+    "Swimming": [
+      34,
+      18
+    ],
+    "Athletics": [
+      47,
+      25
+    ],
+    "Fencing": [
+      10,
+      6
+    ],
+    "Shooting": [
+      15,
+      10
+    ],
+    "Gymnastics": [
+      18,
+      13
+    ],
+    "Canoeing": [
+      16,
+      14
+    ],
+    "Equestrianism": [
+      6,
+      6
+    ],
+    "Synchronized Swimming": [
+      2,
+      2
+    ]
+  }
+}

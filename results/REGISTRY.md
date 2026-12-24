@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (56), 001 (8), 002 (1), 047 (1).
+Named best prior insight by later competitors (votes): 003 (57), 001 (8), 002 (1), 047 (1).
 
-Named best prior chart by later competitors (votes): 001 (59), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (60), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 5, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 6, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -476,6 +476,13 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: arc segments in two concentric rings; two sunbursts side by side (smallest teams, largest teams); inner ring = sport, outer ring = event within sport, angle = share of the group's athletes, four events highlighted where they meet at 12 o'clock; hierarchical part-to-whole
 - Insight: A third of athletes from the tiniest Olympic teams enter one of four sprints; from the biggest, it is 1.5%
 - Builds on: 10
+
+## 069 Icicle chart (left-to-right partition)
+
+- Family: hierarchy
+- Form: rect blocks in three adjoining vertical columns, each block split into its children to the right; sports > different contests > one equal slice per gold medal event coloured by sex category; block height = number of events; events merged by sex category and weight class; aligned 1964 vs 2016 table
+- Insight: Rio 2016 had 306 gold medal events but only 143 different contests
+- Builds on: 5, 30
 
 ## 070 Origin-destination dot matrix (one dot per boxer, staircase)
 
