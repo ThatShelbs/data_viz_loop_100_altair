@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (69), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (70), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (71), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (72), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 11, change over time 13, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 7, unit and pictorial 9, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -581,3 +581,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: equal dots seated in concentric half-circle rows, one dot per gold medal; two hemicycles side by side (1988, 2024), nations as angular blocs seated largest first from the left, blocs needed to pass a vertical halfway line highlighted; aligned per-Games table of the bloc count beneath
 - Insight: In 1988, three countries won most of the Olympic golds; in 2024 it took eight
 - Builds on: 10, 11
+
+## 085 Specification curve (one dot per way of asking, choices marked below)
+
+- Family: uncertainty and statistics
+- Form: points sorted by result around a zero line, one per analysis variant (48), over an aligned dot matrix marking which choice of season, medal, window, average and period made each variant; pale second series = home-Games boost under the same variants; yes-count column per choice
+- Insight: Does hosting the Olympics bring lasting medal gains? It depends how you ask: 29 ways say yes, 19 say no
+- Builds on: 1, 26, 38

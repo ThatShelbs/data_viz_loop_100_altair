@@ -1,0 +1,16 @@
+{
+  "round": 85,
+  "chart_type": "Specification curve (one dot per way of asking, choices marked below)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "points sorted by result around a zero line, one per analysis variant (48), over an aligned dot matrix marking which choice of season, medal, window, average and period made each variant; pale second series = home-Games boost under the same variants; yes-count column per choice",
+  "insight_headline": "Does hosting the Olympics bring lasting medal gains? It depends how you ask: 29 ways say yes, 19 say no",
+  "builds_on": [1, 26, 38],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It tests a claim that is used to justify hosting and shows which hidden choice flips the answer, though round 3 is quicker to read."},
+  "columns_used": ["year", "season", "noc", "gold", "total", "host_noc", "sport", "event", "medal"],
+  "marks_used": ["point", "rule", "rect", "text"],
+  "rows_plotted": 48,
+  "custom_layout": false,
+  "non_zero_axes": []
+}
