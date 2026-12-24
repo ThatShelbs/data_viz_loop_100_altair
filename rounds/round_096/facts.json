@@ -1,0 +1,92 @@
+{
+  "korea_medals": 372,
+  "korea_medals_official": 378,
+  "korea_south_north": [
+    316,
+    56
+  ],
+  "korea_medallists": 533,
+  "korea_surnames": 90,
+  "korea_top5": [
+    {
+      "surname": "Kim",
+      "medals": 106,
+      "athletes": 114
+    },
+    {
+      "surname": "Lee",
+      "medals": 66,
+      "athletes": 61
+    },
+    {
+      "surname": "Park",
+      "medals": 42,
+      "athletes": 31
+    },
+    {
+      "surname": "Jeong",
+      "medals": 23,
+      "athletes": 27
+    },
+    {
+      "surname": "Jang",
+      "medals": 22,
+      "athletes": 17
+    }
+  ],
+  "kim_medals": 106,
+  "kim_golds": 38,
+  "kim_athletes": 114,
+  "kim_medal_share_pct": 28.5,
+  "kim_athlete_share_pct": 21.4,
+  "kim_lee_park_medals": 179,
+  "kim_lee_park_share_pct": 48.1,
+  "kenya_medals_official": 103,
+  "usa_medals": 2791,
+  "usa_medals_official": 2825,
+  "usa_medallists": 3822,
+  "usa_surnames": 2740,
+  "usa_top5": [
+    {
+      "surname": "Johnson",
+      "medals": 46,
+      "athletes": 35
+    },
+    {
+      "surname": "Smith",
+      "medals": 41,
+      "athletes": 32
+    },
+    {
+      "surname": "Williams",
+      "medals": 38,
+      "athletes": 26
+    },
+    {
+      "surname": "Davis",
+      "medals": 34,
+      "athletes": 20
+    },
+    {
+      "surname": "Jones",
+      "medals": 30,
+      "athletes": 25
+    }
+  ],
+  "usa_top_share_pct": 1.6,
+  "usa_surnames_to_reach_kim_share_about": 80,
+  "usa_surnames_to_reach_kim_share_range": [
+    79,
+    85
+  ],
+  "korea_medal_years": [
+    1948,
+    2016
+  ],
+  "usa_medal_years": [
+    1896,
+    2016
+  ],
+  "usa_surnames_drawn": 190,
+  "usa_min_medals_drawn": 5
+}

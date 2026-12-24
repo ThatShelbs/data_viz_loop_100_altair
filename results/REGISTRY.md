@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (83), 001 (8), 047 (2), 002 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (84), 001 (8), 047 (2), 002 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (83), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (84), 047 (3), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 14, table and matrix 4, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-to-whole 12, change over time 14, geospatial 7, flow and network 4, hierarchy 7, uncertainty and statistics 11, unit and pictorial 15, table and matrix 4, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -672,6 +672,13 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 4, part-
 - Form: filled irregular polygon cells packed inside two equal-scale circles on a computed power diagram; circle and cell area = medals; left circle split by sport (Finland), right circle split by nation (Africa); cells coloured Summer or Winter; aligned era table beside them; counts
 - Insight: Finland has won more Olympic medals than all of Africa, 490 to 479
 - Builds on: 16
+
+## 096 Word cloud (paired surname clouds packed in circles)
+
+- Family: unit and pictorial
+- Form: surnames as text packed without overlap outward from the centre of two same-scale round clouds, the two Koreas and the United States; letter size (area) = share of the country's Olympic medals won with someone of that surname, top name highlighted in each cloud; event-level medal counts by surname
+- Insight: Athletes named Kim shared in 28% of the two Koreas' Olympic medals; America's top surname, Johnson, reached 1.6%
+- Builds on: 47, 53
 
 ## 097 Graveyard pictogram (rows of drawn headstones)
 

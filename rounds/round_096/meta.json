@@ -1,0 +1,16 @@
+{
+  "round": 96,
+  "chart_type": "Word cloud (paired surname clouds packed in circles)",
+  "chart_family": "unit and pictorial",
+  "signature": "surnames as text packed without overlap outward from the centre of two same-scale round clouds, the two Koreas and the United States; letter size (area) = share of the country's Olympic medals won with someone of that surname, top name highlighted in each cloud; event-level medal counts by surname",
+  "insight_headline": "Athletes named Kim shared in 28% of the two Koreas' Olympic medals; America's top surname, Johnson, reached 1.6%",
+  "builds_on": [47, 53],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It is quicker to grasp and more shareable than either, but it describes a naming pattern, while round 3 explains a cause of medal success."},
+  "columns_used": ["id", "name", "noc", "year", "sport", "event", "medal"],
+  "marks_used": ["text"],
+  "rows_plotted": 280,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
