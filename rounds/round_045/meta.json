@@ -1,0 +1,16 @@
+{
+  "round": 45,
+  "chart_type": "Ternary plot (triangle of three shares)",
+  "chart_family": "part-to-whole",
+  "signature": "circles sized by area in an equilateral triangle; three barycentric axes each 0-100% (medals won against the clock or measure, against an opponent, from judges); one circle per nation; computed coordinates",
+  "insight_headline": "Jamaica won every Summer medal against the clock or tape; next door, Cuba won 73% by beating an opponent",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The neighbour contrast is quicker to grasp and share than round 3's, but round 3 explains more, and round 1 is easier to read without learning the form."},
+  "columns_used": ["year", "season", "sport", "event", "noc", "medal"],
+  "marks_used": ["circle", "rule", "point", "rect", "text"],
+  "rows_plotted": 46,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
