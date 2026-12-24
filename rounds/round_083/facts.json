@@ -1,0 +1,177 @@
+{
+  "panels": {
+    "1988": {
+      "golds": 241,
+      "countries_needed": 3,
+      "bloc_golds": 128,
+      "other_golds": 113,
+      "golds_of_one_country_fewer": 92,
+      "bloc": {
+        "Soviet Union": 55,
+        "East Germany": 37,
+        "United States": 36
+      },
+      "top_three_share_pct": 53.1
+    },
+    "2024": {
+      "golds": 329,
+      "countries_needed": 8,
+      "bloc_golds": 176,
+      "other_golds": 153,
+      "golds_of_one_country_fewer": 163,
+      "bloc": {
+        "United States": 40,
+        "China": 40,
+        "Japan": 20,
+        "Australia": 18,
+        "France": 16,
+        "Netherlands": 15,
+        "Great Britain": 14,
+        "South Korea": 13
+      },
+      "top_three_share_pct": 30.4
+    }
+  },
+  "by_games": [
+    {
+      "year": 1960,
+      "golds": 152,
+      "needed": 2,
+      "needed_reunited": 2,
+      "top_three_share_pct": 59.2,
+      "needed_all_medals": 4
+    },
+    {
+      "year": 1964,
+      "golds": 163,
+      "needed": 3,
+      "needed_reunited": 3,
+      "top_three_share_pct": 50.3,
+      "needed_all_medals": 4
+    },
+    {
+      "year": 1968,
+      "golds": 174,
+      "needed": 4,
+      "needed_reunited": 3,
+      "top_three_share_pct": 48.9,
+      "needed_all_medals": 5
+    },
+    {
+      "year": 1972,
+      "golds": 195,
+      "needed": 3,
+      "needed_reunited": 3,
+      "top_three_share_pct": 52.8,
+      "needed_all_medals": 5
+    },
+    {
+      "year": 1976,
+      "golds": 198,
+      "needed": 3,
+      "needed_reunited": 3,
+      "top_three_share_pct": 62.1,
+      "needed_all_medals": 3
+    },
+    {
+      "year": 1980,
+      "golds": 204,
+      "needed": 2,
+      "needed_reunited": 2,
+      "top_three_share_pct": 66.2,
+      "needed_all_medals": 2
+    },
+    {
+      "year": 1984,
+      "golds": 226,
+      "needed": 3,
+      "needed_reunited": 3,
+      "top_three_share_pct": 53.1,
+      "needed_all_medals": 5
+    },
+    {
+      "year": 1988,
+      "golds": 241,
+      "needed": 3,
+      "needed_reunited": 3,
+      "top_three_share_pct": 53.1,
+      "needed_all_medals": 5
+    },
+    {
+      "year": 1992,
+      "golds": 260,
+      "needed": 4,
+      "needed_reunited": 4,
+      "top_three_share_pct": 44.2,
+      "needed_all_medals": 6
+    },
+    {
+      "year": 1996,
+      "golds": 271,
+      "needed": 7,
+      "needed_reunited": 6,
+      "top_three_share_pct": 33.2,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2000,
+      "golds": 300,
+      "needed": 7,
+      "needed_reunited": 6,
+      "top_three_share_pct": 32.3,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2004,
+      "golds": 301,
+      "needed": 7,
+      "needed_reunited": 6,
+      "top_three_share_pct": 31.9,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2008,
+      "golds": 302,
+      "needed": 6,
+      "needed_reunited": 5,
+      "top_three_share_pct": 35.8,
+      "needed_all_medals": 8
+    },
+    {
+      "year": 2012,
+      "golds": 303,
+      "needed": 6,
+      "needed_reunited": 5,
+      "top_three_share_pct": 38.3,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2016,
+      "golds": 306,
+      "needed": 7,
+      "needed_reunited": 6,
+      "top_three_share_pct": 32.4,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2020,
+      "golds": 340,
+      "needed": 7,
+      "needed_reunited": 6,
+      "top_three_share_pct": 30.6,
+      "needed_all_medals": 9
+    },
+    {
+      "year": 2024,
+      "golds": 329,
+      "needed": 8,
+      "needed_reunited": 7,
+      "top_three_share_pct": 30.4,
+      "needed_all_medals": 9
+    }
+  ],
+  "min_needed_1960_1992": 2,
+  "max_needed_1960_1992": 4,
+  "min_needed_1996_2024": 6,
+  "max_needed_1996_2024": 8
+}

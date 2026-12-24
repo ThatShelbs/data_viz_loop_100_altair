@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (66), 001 (8), 002 (1), 047 (1), 026 (1).
+Named best prior insight by later competitors (votes): 003 (67), 001 (8), 002 (1), 047 (1), 026 (1).
 
-Named best prior chart by later competitors (votes): 001 (69), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
+Named best prior chart by later competitors (votes): 001 (70), 002 (2), 044 (2), 006 (1), 017 (1), 061 (1).
 
-Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 9, change over time 12, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
+Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-to-whole 10, change over time 12, geospatial 7, flow and network 4, hierarchy 6, uncertainty and statistics 6, unit and pictorial 9, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -560,3 +560,10 @@ Families so far: comparison 7, ranking 3, distribution 10, relationship 3, part-
 - Form: arc pie slices; 2 rows (all competitors, Europe only) by 5 Summer Games in time order; pie area = number of competitors on one scale, highlighted slice = artists, so slice area compares counts and angle compares shares; distinct-person counts
 - Insight: At the 1932 Olympics, 31% of competitors were artists
 - Builds on: 9
+
+## 083 Parliament chart (paired hemicycles, one seat per gold)
+
+- Family: part-to-whole
+- Form: equal dots seated in concentric half-circle rows, one dot per gold medal; two hemicycles side by side (1988, 2024), nations as angular blocs seated largest first from the left, blocs needed to pass a vertical halfway line highlighted; aligned per-Games table of the bloc count beneath
+- Insight: In 1988, three countries won most of the Olympic golds; in 2024 it took eight
+- Builds on: 10, 11
