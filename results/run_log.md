@@ -12,3 +12,7 @@ Deviations, incidents and judgement calls, newest last. Times are local.
 - **Runtime:** loading pandas, SciPy and Altair takes 10-30 s on this machine, which counts towards a round's 60 s limit.
 - **Agent types:** the definitions in `.claude/agents/` were created in this session, which cannot launch them by name. Agents are launched as general-purpose agents told to read their role file first (§10).
 - **Pipeline test:** a throwaway round 000 went through validation, a real QA review and the accept step. QA correctly returned `revise`; the final `pass` was entered by hand only to test the accept step. The round, its ledger row, gallery copy and events were deleted. A second, deliberately broken round was failed by the validator on every planted fault.
+
+## The game
+
+- **Checkpoint:** the user approved the theme specimen on 2026-12-23 and asked for all 100 rounds, blind judging and agent 101 without stopping. `src/`, `data/` and `tools/` are frozen from this point.
