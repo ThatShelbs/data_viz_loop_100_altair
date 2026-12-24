@@ -2,11 +2,11 @@
 
 Generated from `ledger.csv`. Every chart type and insight here is retired.
 
-Named best prior insight by later competitors (votes): 003 (55), 001 (8), 002 (1).
+Named best prior insight by later competitors (votes): 003 (56), 001 (8), 002 (1).
 
-Named best prior chart by later competitors (votes): 001 (58), 002 (2), 044 (2), 006 (1), 017 (1).
+Named best prior chart by later competitors (votes): 001 (59), 002 (2), 044 (2), 006 (1), 017 (1).
 
-Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 2, hybrid 0.
+Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-to-whole 8, change over time 10, geospatial 5, flow and network 4, hierarchy 4, uncertainty and statistics 5, unit and pictorial 7, table and matrix 3, hybrid 0.
 
 ## 001 Diverging unit grid
 
@@ -469,3 +469,10 @@ Families so far: comparison 6, ranking 3, distribution 9, relationship 3, part-t
 - Form: nested area bands (10th-90th, 25th-75th percentile) around a median line; two side-by-side panels on one zero-based kg axis; x = Summer Games 1972-2016, y = body weight, rule segments mark the class limit where one exists; aligned row of band widths beneath; per-Games quantiles
 - Insight: Olympic wrestling limited its heaviest class to 120 kg; in 2004, 31 of 40 men were listed at exactly that
 - Builds on: 2, 7
+
+## 070 Origin-destination dot matrix (one dot per boxer, staircase)
+
+- Family: table and matrix
+- Form: small equal dots packed in the cells of a 12 by 12 class grid; x = weight class at one Games, y = weight class at the boxer's next Games, one dot per return, diagonal = same class, above = moved up, below = moved down; transition counts
+- Insight: When Olympic boxers come back in a new weight class, 91% of the time it is a heavier one
+- Builds on: 39
