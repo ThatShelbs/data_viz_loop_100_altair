@@ -1,0 +1,16 @@
+{
+  "round": 62,
+  "chart_type": "Circular year calendar (ring arcs on a 12-month clock)",
+  "chart_family": "change over time",
+  "signature": "thick curved line arcs on a circular 12-month dial; one arc per Games, angle = opening to closing ceremony day of the year, distance from centre = year of the Games, July-August wedge shaded; Summer and Winter in two colours; aligned count per era beside it",
+  "insight_headline": "Six of the nine Summer Olympics in 1956-1988 strayed outside July and August; only one of nine has since",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The dial is striking and quick to read, but round 3 explains a mechanism while this describes a pattern the data cannot explain."},
+  "columns_used": ["edition_id", "games", "year", "season", "city_english", "opening_ceremony", "closing_ceremony", "lat"],
+  "marks_used": ["line", "text"],
+  "rows_plotted": 49,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

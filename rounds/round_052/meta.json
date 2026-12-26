@@ -1,0 +1,16 @@
+{
+  "round": 52,
+  "chart_type": "Decision tree on a probability axis",
+  "chart_family": "hierarchy",
+  "signature": "circle nodes sized by number of athletes joined by yes/no branches, one row per question; node x = medal rate on a zero-based percent axis, depth = question asked; binary splits chosen greedily on 2000-2012 and read out on 2016",
+  "insight_headline": "Up to three yes-or-no questions sorted Rio's Olympians from a 6% medal rate to 50%",
+  "builds_on": [3, 39],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It ranks nine facts about athletes and countries against each other, checks the result on Games it was not built on, and lets readers trace any athlete's path."},
+  "columns_used": ["id", "sex", "age", "noc", "year", "season", "sport", "event", "medal", "total"],
+  "marks_used": ["circle", "rule", "point", "text"],
+  "rows_plotted": 11,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

@@ -1,0 +1,16 @@
+{
+  "round": 58,
+  "chart_type": "Choropleth map (diverging country fills)",
+  "chart_family": "geospatial",
+  "signature": "geoshape countries filled in five diverging steps; fill = share of a nation's medals from track and field minus share from combat sports; circles for nations too small to draw; aligned continent table beneath",
+  "insight_headline": "Africa wins 71% of its Summer Olympic medals in track and field; Asia wins 4% there",
+  "builds_on": [16, 41, 45],
+  "best_prior_insight": 3,
+  "best_prior_chart": 44,
+  "claims_to_beat_them": {"value": false, "why": "The map is quicker to read and more shareable than round 44, but round 3 still explains its finding more deeply."},
+  "columns_used": ["id", "noc", "games", "year", "season", "sport", "event", "medal", "total", "continent", "iso_numeric", "lat", "lon"],
+  "marks_used": ["geoshape", "circle", "rect", "rule", "text"],
+  "rows_plotted": 86,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

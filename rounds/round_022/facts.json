@@ -1,0 +1,183 @@
+{
+  "sports": 15,
+  "narrowed": 12,
+  "widened": 2,
+  "unchanged": 1,
+  "narrowed_clear_95": 7,
+  "widened_clear_95": 0,
+  "age_known_share": 0.9928,
+  "all_sports_gap": {
+    "then": 2.63,
+    "now": 1.06
+  },
+  "mean_age": {
+    "now_F": 25.53,
+    "now_M": 26.59,
+    "then_F": 22.6,
+    "then_M": 25.23
+  },
+  "average_of_sport_ages": {
+    "now_F": 26.25,
+    "now_M": 27.45,
+    "then_F": 23.59,
+    "then_M": 25.39
+  },
+  "women_older_by": 2.66,
+  "men_older_by": 2.06,
+  "average_gap_by_period": {
+    "1976-1984": 1.8,
+    "1988-1996": 1.29,
+    "1996-2004": 1.11,
+    "2008-2016": 1.2
+  },
+  "track_and_field_gap_by_period": {
+    "1976-1984": 1.26,
+    "1988-1996": 0.24,
+    "1996-2004": -0.05,
+    "2008-2016": 0.11
+  },
+  "since_1996_2004": {
+    "narrowed": 3,
+    "widened": 8,
+    "unchanged": 4,
+    "still_narrowing": [
+      "Diving",
+      "Gymnastics",
+      "Swimming"
+    ]
+  },
+  "first_period_all_sports_qualify": "1976-1984",
+  "sports_qualifying_1972_1980": 13,
+  "track_and_field_mean_age": {
+    "then_F": 23.76,
+    "then_M": 25.02,
+    "now_F": 26.23,
+    "now_M": 26.34
+  },
+  "average_of_sport_gaps": {
+    "then": 1.8,
+    "now": 1.2
+  },
+  "by_sport": {
+    "Archery": {
+      "then": 0.63,
+      "now": 0.62,
+      "change": -0.01,
+      "clear_95": false,
+      "women_then": 102,
+      "women_now": 192
+    },
+    "Athletics": {
+      "then": 1.26,
+      "now": 0.11,
+      "change": -1.15,
+      "clear_95": true,
+      "women_then": 949,
+      "women_now": 3049
+    },
+    "Basketball": {
+      "then": 1.55,
+      "now": 0.51,
+      "change": -1.03,
+      "clear_95": true,
+      "women_then": 215,
+      "women_now": 426
+    },
+    "Canoeing": {
+      "then": 1.4,
+      "now": 0.12,
+      "change": -1.29,
+      "clear_95": true,
+      "women_then": 108,
+      "women_now": 318
+    },
+    "Cycling": {
+      "then": 0.33,
+      "now": -0.03,
+      "change": -0.36,
+      "clear_95": false,
+      "women_then": 45,
+      "women_now": 519
+    },
+    "Diving": {
+      "then": 2.14,
+      "now": 0.59,
+      "change": -1.55,
+      "clear_95": true,
+      "women_then": 107,
+      "women_now": 209
+    },
+    "Equestrianism": {
+      "then": 0.26,
+      "now": 1.94,
+      "change": 1.68,
+      "clear_95": false,
+      "women_then": 80,
+      "women_now": 225
+    },
+    "Fencing": {
+      "then": 0.88,
+      "now": 0.74,
+      "change": -0.14,
+      "clear_95": false,
+      "women_then": 181,
+      "women_now": 363
+    },
+    "Gymnastics": {
+      "then": 5.41,
+      "now": 4.47,
+      "change": -0.94,
+      "clear_95": true,
+      "women_then": 246,
+      "women_now": 626
+    },
+    "Handball": {
+      "then": 0.81,
+      "now": 1.38,
+      "change": 0.57,
+      "clear_95": false,
+      "women_then": 232,
+      "women_now": 518
+    },
+    "Hockey": {
+      "then": 1.28,
+      "now": 0.82,
+      "change": -0.46,
+      "clear_95": false,
+      "women_then": 187,
+      "women_now": 576
+    },
+    "Rowing": {
+      "then": 1.4,
+      "now": 0.3,
+      "change": -1.1,
+      "clear_95": true,
+      "women_then": 523,
+      "women_now": 602
+    },
+    "Shooting": {
+      "then": 5.18,
+      "now": 3.65,
+      "change": -1.53,
+      "clear_95": false,
+      "women_then": 90,
+      "women_now": 455
+    },
+    "Swimming": {
+      "then": 2.42,
+      "now": 1.55,
+      "change": -0.87,
+      "clear_95": true,
+      "women_then": 533,
+      "women_now": 1341
+    },
+    "Volleyball": {
+      "then": 2.04,
+      "now": 1.3,
+      "change": -0.75,
+      "clear_95": false,
+      "women_then": 276,
+      "women_now": 425
+    }
+  }
+}

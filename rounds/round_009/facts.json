@@ -1,0 +1,202 @@
+{
+  "1956": {
+    "nations": 24,
+    "sent": 1585,
+    "usual": 2988,
+    "change_pct": -47,
+    "vs_next_games_only_pct": -46,
+    "mean_km": 16000,
+    "shown_smaller_than_usual": 14,
+    "shown_change_pct": -48
+  },
+  "2000": {
+    "nations": 48,
+    "sent": 5161,
+    "usual": 5138,
+    "change_pct": 0,
+    "vs_next_games_only_pct": -1,
+    "mean_km": 16000,
+    "shown_smaller_than_usual": 4,
+    "shown_change_pct": 3
+  },
+  "nations_shown": 14,
+  "soviet_1956": 272,
+  "soviet_usual": 280,
+  "europe_absent_1956": [
+    "Liechtenstein",
+    "Monaco",
+    "Netherlands",
+    "Spain",
+    "Switzerland"
+  ],
+  "teams": {
+    "Italy": {
+      "1956": {
+        "sent": 129,
+        "usual": 250.0,
+        "change_pct": -48
+      },
+      "2000": {
+        "sent": 354,
+        "usual": 341.0,
+        "change_pct": 4
+      }
+    },
+    "Great Britain": {
+      "1956": {
+        "sent": 189,
+        "usual": 247.0,
+        "change_pct": -23
+      },
+      "2000": {
+        "sent": 296,
+        "usual": 269.0,
+        "change_pct": 10
+      }
+    },
+    "Germany": {
+      "1956": {
+        "sent": 158,
+        "usual": 241.0,
+        "change_pct": -34
+      },
+      "2000": {
+        "sent": 408,
+        "usual": 439.0,
+        "change_pct": -7
+      }
+    },
+    "France": {
+      "1956": {
+        "sent": 137,
+        "usual": 233.5,
+        "change_pct": -41
+      },
+      "2000": {
+        "sent": 326,
+        "usual": 291.0,
+        "change_pct": 12
+      }
+    },
+    "Finland": {
+      "1956": {
+        "sent": 64,
+        "usual": 185.0,
+        "change_pct": -65
+      },
+      "2000": {
+        "sent": 67,
+        "usual": 64.0,
+        "change_pct": 5
+      }
+    },
+    "Hungary": {
+      "1956": {
+        "sent": 108,
+        "usual": 184.5,
+        "change_pct": -41
+      },
+      "2000": {
+        "sent": 178,
+        "usual": 208.5,
+        "change_pct": -15
+      }
+    },
+    "Sweden": {
+      "1956": {
+        "sent": 88,
+        "usual": 160.5,
+        "change_pct": -45
+      },
+      "2000": {
+        "sent": 141,
+        "usual": 134.0,
+        "change_pct": 5
+      }
+    },
+    "Poland": {
+      "1956": {
+        "sent": 64,
+        "usual": 153.0,
+        "change_pct": -58
+      },
+      "2000": {
+        "sent": 187,
+        "usual": 175.0,
+        "change_pct": 7
+      }
+    },
+    "Belgium": {
+      "1956": {
+        "sent": 54,
+        "usual": 117.0,
+        "change_pct": -54
+      },
+      "2000": {
+        "sent": 62,
+        "usual": 48.0,
+        "change_pct": 29
+      }
+    },
+    "Denmark": {
+      "1956": {
+        "sent": 31,
+        "usual": 110.0,
+        "change_pct": -72
+      },
+      "2000": {
+        "sent": 91,
+        "usual": 101.5,
+        "change_pct": -10
+      }
+    },
+    "Austria": {
+      "1956": {
+        "sent": 29,
+        "usual": 107.0,
+        "change_pct": -73
+      },
+      "2000": {
+        "sent": 89,
+        "usual": 66.0,
+        "change_pct": 35
+      }
+    },
+    "Romania": {
+      "1956": {
+        "sent": 44,
+        "usual": 99.5,
+        "change_pct": -56
+      },
+      "2000": {
+        "sent": 145,
+        "usual": 136.0,
+        "change_pct": 7
+      }
+    },
+    "Bulgaria": {
+      "1956": {
+        "sent": 43,
+        "usual": 76.5,
+        "change_pct": -44
+      },
+      "2000": {
+        "sent": 88,
+        "usual": 102.0,
+        "change_pct": -14
+      }
+    },
+    "Norway": {
+      "1956": {
+        "sent": 18,
+        "usual": 70.0,
+        "change_pct": -74
+      },
+      "2000": {
+        "sent": 93,
+        "usual": 74.5,
+        "change_pct": 25
+      }
+    }
+  }
+}

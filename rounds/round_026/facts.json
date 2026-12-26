@@ -1,0 +1,159 @@
+{
+  "hosts": 15,
+  "sports": 31,
+  "sports_named": 12,
+  "sports_other": 19,
+  "sports_below_normal": 5,
+  "medals_available": 10586,
+  "home_medals": 577,
+  "normal_medals": 448.3,
+  "extra_medals": 128.7,
+  "boxing_home": 41,
+  "boxing_normal": 22.5,
+  "boxing_extra": 18.5,
+  "boxing_share_of_medals_pct": 6.4,
+  "boxing_share_of_extra_pct": 14.4,
+  "boxing_extra_if_proportional": 8.2,
+  "track_swimming_share_of_medals_pct": 28.7,
+  "track_swimming_share_of_extra_pct": 22.6,
+  "boxing_share_of_extra_pct_without_1988": 14.3,
+  "boxing_share_of_extra_pct_against_previous_games_only": 15.4,
+  "boxers_before": 102,
+  "boxers_before_medals": 18,
+  "boxers_before_pct": 17.6,
+  "boxers_before_hosts": 15,
+  "boxers_before_from_1984": 9,
+  "boxers_home": 142,
+  "boxers_home_medals": 41,
+  "boxers_home_pct": 28.9,
+  "boxers_home_hosts": 15,
+  "boxers_after": 97,
+  "boxers_after_medals": 24,
+  "boxers_after_pct": 24.7,
+  "boxers_after_hosts": 13,
+  "boxing_gain_ci95": [
+    6.3,
+    31.2
+  ],
+  "boxing_share_of_gain_above_medal_share_pct_of_draws": 95.4,
+  "boxing_largest_gain_pct_of_draws": 34.1,
+  "rows": [
+    {
+      "sport": "Boxing",
+      "normal": 22.5,
+      "home": 41.0,
+      "gain": 18.5,
+      "share_medals": 6.4,
+      "share_gain": 14.4,
+      "gap": 8.0
+    },
+    {
+      "sport": "Track and field",
+      "normal": 56.5,
+      "home": 74.0,
+      "gain": 17.5,
+      "share_medals": 17.3,
+      "share_gain": 13.6,
+      "gap": -3.7
+    },
+    {
+      "sport": "Canoeing",
+      "normal": 11.8,
+      "home": 25.0,
+      "gain": 13.2,
+      "share_medals": 5.3,
+      "share_gain": 10.2,
+      "gap": 5.0
+    },
+    {
+      "sport": "Swimming",
+      "normal": 72.4,
+      "home": 84.0,
+      "gain": 11.6,
+      "share_medals": 11.4,
+      "share_gain": 9.0,
+      "gap": -2.4
+    },
+    {
+      "sport": "Rowing",
+      "normal": 19.0,
+      "home": 29.0,
+      "gain": 10.0,
+      "share_medals": 4.8,
+      "share_gain": 7.8,
+      "gap": 3.0
+    },
+    {
+      "sport": "Gymnastics",
+      "normal": 38.2,
+      "home": 48.0,
+      "gain": 9.8,
+      "share_medals": 6.8,
+      "share_gain": 7.6,
+      "gap": 0.8
+    },
+    {
+      "sport": "Wrestling",
+      "normal": 24.7,
+      "home": 33.0,
+      "gain": 8.3,
+      "share_medals": 8.1,
+      "share_gain": 6.4,
+      "gap": -1.7
+    },
+    {
+      "sport": "Sailing",
+      "normal": 19.4,
+      "home": 27.0,
+      "gain": 7.6,
+      "share_medals": 3.3,
+      "share_gain": 5.9,
+      "gap": 2.5
+    },
+    {
+      "sport": "Archery",
+      "normal": 7.0,
+      "home": 13.0,
+      "gain": 6.0,
+      "share_medals": 1.0,
+      "share_gain": 4.7,
+      "gap": 3.7
+    },
+    {
+      "sport": "Equestrianism",
+      "normal": 11.0,
+      "home": 17.0,
+      "gain": 6.0,
+      "share_medals": 2.2,
+      "share_gain": 4.7,
+      "gap": 2.5
+    },
+    {
+      "sport": "Field hockey",
+      "normal": 2.5,
+      "home": 7.0,
+      "gain": 4.5,
+      "share_medals": 0.7,
+      "share_gain": 3.5,
+      "gap": 2.8
+    },
+    {
+      "sport": "Judo",
+      "normal": 13.2,
+      "home": 17.0,
+      "gain": 3.8,
+      "share_medals": 4.2,
+      "share_gain": 3.0,
+      "gap": -1.2
+    },
+    {
+      "sport": "19 other sports",
+      "normal": 149.9,
+      "home": 162.0,
+      "gain": 12.1,
+      "share_medals": 28.6,
+      "share_gain": 9.4,
+      "gap": -19.2
+    }
+  ]
+}

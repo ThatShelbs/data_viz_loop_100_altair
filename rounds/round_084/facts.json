@@ -1,0 +1,250 @@
+{
+  "first_games": 1972,
+  "last_games": 2024,
+  "pool": {
+    "races_held": 356,
+    "races_tied": 13,
+    "tied_pct": 3.7,
+    "one_in": 27,
+    "longest_tied_m": 200,
+    "shortest_tied_m": 50,
+    "people_sharing": 27,
+    "left_out_no_gold": [],
+    "ties": [
+      {
+        "year": 1984,
+        "race": "Women's 100 m freestyle",
+        "medal": "Gold",
+        "n": 2,
+        "people": [
+          "Nancy Hogshead USA",
+          "Carrie Steinseifer USA"
+        ],
+        "not_awarded": "silver",
+        "distance_m": 100
+      },
+      {
+        "year": 1988,
+        "race": "Women's 50 m freestyle",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Katrin Meissner GDR",
+          "Jill Sterkel USA"
+        ],
+        "not_awarded": null,
+        "distance_m": 50
+      },
+      {
+        "year": 2000,
+        "race": "Men's 50 m freestyle",
+        "medal": "Gold",
+        "n": 2,
+        "people": [
+          "Anthony Ervin USA",
+          "Gary Hall Jr. USA"
+        ],
+        "not_awarded": "silver",
+        "distance_m": 50
+      },
+      {
+        "year": 2000,
+        "race": "Women's 100 m freestyle",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Jenny Thompson USA",
+          "Dara Torres USA"
+        ],
+        "not_awarded": null,
+        "distance_m": 100
+      },
+      {
+        "year": 2004,
+        "race": "Women's 200 m backstroke",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Antje Buschschulte GER",
+          "Reiko Nakamura JPN"
+        ],
+        "not_awarded": null,
+        "distance_m": 200
+      },
+      {
+        "year": 2008,
+        "race": "Men's 100 m backstroke",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Hayden Stoeckel AUS",
+          "Arkady Vyatchanin RUS"
+        ],
+        "not_awarded": null,
+        "distance_m": 100
+      },
+      {
+        "year": 2008,
+        "race": "Men's 100 m freestyle",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "César Cielo BRA",
+          "Jason Lezak USA"
+        ],
+        "not_awarded": null,
+        "distance_m": 100
+      },
+      {
+        "year": 2012,
+        "race": "Men's 100 m butterfly",
+        "medal": "Silver",
+        "n": 2,
+        "people": [
+          "Yevgeny Korotyshkin RUS",
+          "Chad le Clos RSA"
+        ],
+        "not_awarded": "bronze",
+        "distance_m": 100
+      },
+      {
+        "year": 2012,
+        "race": "Men's 200 m freestyle",
+        "medal": "Silver",
+        "n": 2,
+        "people": [
+          "Park Tae-hwan KOR",
+          "Sun Yang CHN"
+        ],
+        "not_awarded": "bronze",
+        "distance_m": 200
+      },
+      {
+        "year": 2016,
+        "race": "Men's 100 m butterfly",
+        "medal": "Silver",
+        "n": 3,
+        "people": [
+          "László Cseh HUN",
+          "Chad le Clos RSA",
+          "Michael Phelps USA"
+        ],
+        "not_awarded": "bronze",
+        "distance_m": 100
+      },
+      {
+        "year": 2016,
+        "race": "Women's 100 m backstroke",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Fu Yuanhui CHN",
+          "Kylie Masse CAN"
+        ],
+        "not_awarded": null,
+        "distance_m": 100
+      },
+      {
+        "year": 2016,
+        "race": "Women's 100 m freestyle",
+        "medal": "Gold",
+        "n": 2,
+        "people": [
+          "Simone Manuel USA",
+          "Penny Oleksiak CAN"
+        ],
+        "not_awarded": "silver",
+        "distance_m": 100
+      },
+      {
+        "year": 2024,
+        "race": "Men's 100 m breaststroke",
+        "medal": "Silver",
+        "n": 2,
+        "people": [
+          "Nic Fink USA",
+          "Adam Peaty GBR"
+        ],
+        "not_awarded": "bronze",
+        "distance_m": 100
+      }
+    ],
+    "short_races_held": 268,
+    "before_1972": {
+      "first_games": 1896,
+      "last_games": 1968,
+      "races_held": 144,
+      "races_tied": 0,
+      "ties": [],
+      "races_held_with_yards_and_miles": 153,
+      "races_tied_with_yards_and_miles": 0
+    },
+    "all_years_races_held": 500,
+    "all_years_races_tied": 13
+  },
+  "track": {
+    "races_held": 261,
+    "races_tied": 2,
+    "tied_pct": 0.8,
+    "one_in": 130,
+    "longest_tied_m": 100,
+    "shortest_tied_m": 100,
+    "people_sharing": 4,
+    "left_out_no_gold": [
+      "2000 Athletics Women's 100 metres"
+    ],
+    "ties": [
+      {
+        "year": 1984,
+        "race": "Women's 100 m hurdles",
+        "medal": "Bronze",
+        "n": 2,
+        "people": [
+          "Michèle Chardonnet FRA",
+          "Kim Turner USA"
+        ],
+        "not_awarded": null,
+        "distance_m": 100
+      },
+      {
+        "year": 2008,
+        "race": "Women's 100 m",
+        "medal": "Silver",
+        "n": 2,
+        "people": [
+          "Sherone Simpson JAM",
+          "Kerron Stewart JAM"
+        ],
+        "not_awarded": "bronze",
+        "distance_m": 100
+      }
+    ],
+    "short_races_held": 165,
+    "before_1972": {
+      "first_games": 1896,
+      "last_games": 1968,
+      "races_held": 186,
+      "races_tied": 2,
+      "ties": [
+        {
+          "year": 1896,
+          "race": "Men's 100 metres",
+          "medal": "Bronze",
+          "n": 2
+        },
+        {
+          "year": 1956,
+          "race": "Men's 400 metres",
+          "medal": "Bronze",
+          "n": 2
+        }
+      ],
+      "races_held_with_yards_and_miles": 188,
+      "races_tied_with_yards_and_miles": 2
+    },
+    "all_years_races_held": 447,
+    "all_years_races_tied": 4
+  },
+  "pool_ties_2000_2016": 10,
+  "rate_ratio": 4.8
+}

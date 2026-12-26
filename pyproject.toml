@@ -1,0 +1,19 @@
+[project]
+name = "data-viz-game"
+version = "0.1.0"
+description = "100 agents, one dataset, 100 Altair charts"
+requires-python = ">=3.13"
+dependencies = [
+    "altair==6.3.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "pillow==13.0.0",
+    "pyarrow==27.0.0",
+    "scipy==1.18.1",
+    "vl-convert-python==1.9.0.post1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]

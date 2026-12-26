@@ -1,0 +1,16 @@
+{
+  "round": 16,
+  "chart_type": "Paired proportional-symbol maps",
+  "chart_family": "geospatial",
+  "signature": "geoshape world basemap + circles sized by area; two stacked maps (Summer, Winter) on one projection and one size scale, one bubble per nation = medals won, latitude band of the tropics shaded, hollow rings = tropical nations that competed and won nothing",
+  "insight_headline": "The tropics have won 1,122 Summer Olympic medals but only one Winter medal",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The chart is quicker to read and more striking than round 1, though round 3's insight explains its cause more deeply than this one does."},
+  "columns_used": ["id", "noc", "games", "year", "season", "sport", "total", "lat", "lon"],
+  "marks_used": ["geoshape", "rect", "circle", "point", "rule", "text"],
+  "rows_plotted": 302,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

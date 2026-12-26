@@ -1,0 +1,16 @@
+{
+  "round": 3,
+  "chart_type": "Selection staircase (rise-and-carry path)",
+  "chart_family": "change over time",
+  "signature": "vertical arrow rules + sloped connector rules + dots; one path over career stage; each vertical arrow = change from filtering to returners, each connector = same athletes at next stage; cohort-conditional rates",
+  "insight_headline": "Second-time Olympians win medals more often, but 91% of the gain is who comes back",
+  "builds_on": [],
+  "best_prior_insight": 1,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It splits a familiar pattern into selection and improvement and shows the obvious explanation is mostly wrong, in a simpler picture than round 1's 15-row grid."},
+  "columns_used": ["id", "sex", "year", "season", "sport", "medal"],
+  "marks_used": ["rule", "point", "text"],
+  "rows_plotted": 4,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

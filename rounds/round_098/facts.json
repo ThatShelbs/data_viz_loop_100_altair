@@ -1,0 +1,98 @@
+{
+ "nations": 44,
+ "ethiopia_share_of_us_entries_pct": 5.2,
+ "highlighted": {
+  "Ethiopia": {
+   "athletes": 123.0,
+   "entered": 52.0,
+   "events_won": 22.0,
+   "medals": 29.0,
+   "per100": 23.6,
+   "rate": 42.3
+  },
+  "Kenya": {
+   "athletes": 218.0,
+   "entered": 92.0,
+   "events_won": 35.0,
+   "medals": 46.0,
+   "per100": 21.1,
+   "rate": 38.0
+  },
+  "United States": {
+   "athletes": 2206.0,
+   "entered": 1002.0,
+   "events_won": 377.0,
+   "medals": 435.0,
+   "per100": 19.7,
+   "rate": 37.6
+  }
+ },
+ "rank_by_rate": {
+  "Ethiopia": 1,
+  "Kenya": 2,
+  "United States": 3
+ },
+ "rank_by_medals": {
+  "Ethiopia": 30,
+  "Kenya": 20,
+  "United States": 1
+ },
+ "ethiopia_distance_entered": 16,
+ "ethiopia_distance_won": 16,
+ "ethiopia_other_entered": 36,
+ "ethiopia_other_won": 6,
+ "ethiopia_entries_in_athletics": 45,
+ "ethiopia_medal_wins_in_athletics": 22,
+ "usa_swimming_entered": 134,
+ "usa_swimming_won": 106,
+ "usa_swimming_rate": 79.1,
+ "usa_without_swimming_rate": 31.2,
+ "usa_sports_entered": 32,
+ "median_rate": 12.6,
+ "rate_1996_2016": {
+  "Ethiopia": 41.1,
+  "Kenya": 32.9,
+  "United States": 35.7
+ },
+ "top_rate_1996_2016": "ETH",
+ "nations_1996_2016": 45,
+ "late_2020_2024": {
+  "Ethiopia": {
+   "entered": 29,
+   "events_won": 8,
+   "rate": 27.6
+  },
+  "Kenya": {
+   "entered": 50,
+   "events_won": 18,
+   "rate": 36.0
+  },
+  "United States": {
+   "entered": 490,
+   "events_won": 162,
+   "rate": 33.1
+  }
+ },
+ "rate_2004_2024": {
+  "Ethiopia": 37.0,
+  "Kenya": 37.3,
+  "United States": 36.1
+ },
+ "as_coded_rate_2020_2024": {
+  "Ethiopia": 27.6,
+  "Kenya": 36.0,
+  "United States": 38.7
+ },
+ "as_coded_rate_2004_2024": {
+  "Ethiopia": 37.0,
+  "Kenya": 37.3,
+  "United States": 37.9
+ },
+ "as_coded_usa_entered_2020_2024": 419,
+ "as_coded_ethiopia_entered_2020_2024": 29,
+ "ethiopia_distance_entered_2020_2024": 8,
+ "ethiopia_distance_won_2020_2024": 4,
+ "blank_nation_rows_2020_2024_pct": 23.1,
+ "blank_nation_medal_rows_2020_2024": 0,
+ "blank_nation_rows_filled_pct": 47.0
+}

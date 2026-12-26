@@ -1,0 +1,84 @@
+{
+  "host_cities": 23,
+  "nations": 204,
+  "athens_nations": 57,
+  "africa_nations": 54,
+  "africa_nearest_host": {
+    "Athens": 33,
+    "Barcelona": 17,
+    "Rio de Janeiro": 3,
+    "Rome": 1
+  },
+  "africa_nearest_host_in_europe": 51,
+  "africa_athens_close_calls_under_150km": 2,
+  "africa_other_close_calls_with_athens": [
+    "Niger",
+    "Tunisia"
+  ],
+  "by_continent": {
+    "Africa": {
+      "nations": 54,
+      "median_km": 3875,
+      "top_host": "Athens",
+      "top_host_n": 33,
+      "summer_games_hosted": 0
+    },
+    "Oceania": {
+      "nations": 17,
+      "median_km": 3578,
+      "top_host": "Sydney",
+      "top_host_n": 12,
+      "summer_games_hosted": 2
+    },
+    "Asia": {
+      "nations": 44,
+      "median_km": 2810,
+      "top_host": "Beijing",
+      "top_host_n": 16,
+      "summer_games_hosted": 4
+    },
+    "Americas": {
+      "nations": 41,
+      "median_km": 2383,
+      "top_host": "Atlanta",
+      "top_host_n": 19,
+      "summer_games_hosted": 7
+    },
+    "Europe": {
+      "nations": 48,
+      "median_km": 465,
+      "top_host": "Athens",
+      "top_host_n": 11,
+      "summer_games_hosted": 18
+    }
+  },
+  "africa_vs_europe_median_ratio": 8.3,
+  "kenya_would_be_nearest_for": 38,
+  "kenya_would_be_nearest_for_africa": 33,
+  "kenya_to_athens_km": 4444,
+  "nations_nearest_by_host": {
+    "Athens": 57,
+    "Paris": 1,
+    "St. Louis": 2,
+    "London": 3,
+    "Stockholm": 2,
+    "Antwerp": 2,
+    "Amsterdam": 1,
+    "Los Angeles": 0,
+    "Berlin": 4,
+    "Helsinki": 4,
+    "Melbourne": 2,
+    "Rome": 8,
+    "Tokyo": 5,
+    "Mexico City": 10,
+    "Munich": 6,
+    "Montreal": 1,
+    "Moscow": 11,
+    "Seoul": 6,
+    "Barcelona": 20,
+    "Atlanta": 19,
+    "Sydney": 12,
+    "Beijing": 16,
+    "Rio de Janeiro": 12
+  }
+}

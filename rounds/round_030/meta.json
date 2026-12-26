@@ -1,0 +1,16 @@
+{
+  "round": 30,
+  "chart_type": "Wall calendar (dated month pages)",
+  "chart_family": "table and matrix",
+  "signature": "rect day cells with date numbers; three month pages side by side, columns = weekday, rows = week; fill = state of the day (Games really on, extra days needed at the 1932 pace, neither); counterfactual length = events / 1932 events per day",
+  "insight_headline": "At the pace of 1932, the Paris 2024 Olympics would have lasted 45 days, not 17",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The calendar reads faster than round 1's grid, but round 3's split of selection from improvement is a deeper analysis than this pace calculation."},
+  "columns_used": ["editions.opening_ceremony", "editions.closing_ceremony", "editions.medal_events", "editions.year", "editions.season", "editions.games", "editions.city_english", "games", "sport", "event"],
+  "marks_used": ["rect", "text"],
+  "rows_plotted": 92,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

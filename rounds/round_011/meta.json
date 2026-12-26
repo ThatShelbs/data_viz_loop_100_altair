@@ -1,0 +1,16 @@
+{
+  "round": 11,
+  "chart_type": "Paired stacked columns",
+  "chart_family": "comparison",
+  "signature": "stacked rect columns; two side-by-side panels on one shared zero-based y scale; x = Summer Games, y = medals, one tile per country stacked in each column; before and after columns at full strength, other Games faded",
+  "insight_headline": "The Soviet Union broke up and kept its medal haul; Germany united and lost 70% of its",
+  "builds_on": [],
+  "best_prior_insight": 1,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "Two opposite political changes give a surprising contrast that reads in seconds from a familiar form, and entries and medals per 100 entries, given for both groups, show what changed."},
+  "columns_used": ["year", "season", "noc", "total", "event"],
+  "marks_used": ["bar", "text", "square", "tick"],
+  "rows_plotted": 121,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

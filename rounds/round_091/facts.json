@@ -1,0 +1,271 @@
+{
+  "medals_at_400_or_800_by_those_17": 0,
+  "runners_400_or_800": 1289,
+  "runners_400_and_800": 17,
+  "share_of_800_field_pct": 2.7,
+  "sprinters_100_200_400": 2030,
+  "distance_runners_800_up": 2950,
+  "runners_any_distance": 4963,
+  "crossed_between_groups": 17,
+  "sprinters_100_200_who_ran_800": 0,
+  "lowest_other_neighbour_running_pct": 8.8,
+  "lowest_neighbour_swimming_pct": 32.8,
+  "highest_neighbour_swimming_pct": 62.0,
+  "womens_3000_runners_left_out": 59,
+  "womens_3000_runners_at_no_other_distance": 23,
+  "runners_any_distance_with_womens_3000": 4986,
+  "runners_400_or_800_in_1948_1984": 1196,
+  "games_in_1948_1984": 10,
+  "games_in_1988_2016": 8,
+  "both_400_800_in_1948_1984": 64,
+  "share_400_800_in_1948_1984_pct": 10.8,
+  "field_sizes_running": {
+    "100 m": 973,
+    "200 m": 743,
+    "400 m": 684,
+    "800 m": 622,
+    "1,500 m": 530,
+    "5,000 m": 490,
+    "10,000 m": 479,
+    "Marathon": 1242
+  },
+  "field_sizes_swimming": {
+    "50 m": 870,
+    "100 m": 708,
+    "200 m": 586,
+    "400 m": 469,
+    "800/1,500 m": 384
+  },
+  "pairs_running": [
+    {
+      "pair": "100 m and 200 m",
+      "both": 293,
+      "smaller_field": 743,
+      "pct": 39.4
+    },
+    {
+      "pair": "100 m and 400 m",
+      "both": 17,
+      "smaller_field": 684,
+      "pct": 2.5
+    },
+    {
+      "pair": "100 m and 800 m",
+      "both": 0,
+      "smaller_field": 622,
+      "pct": 0.0
+    },
+    {
+      "pair": "100 m and 1,500 m",
+      "both": 0,
+      "smaller_field": 530,
+      "pct": 0.0
+    },
+    {
+      "pair": "100 m and 5,000 m",
+      "both": 0,
+      "smaller_field": 490,
+      "pct": 0.0
+    },
+    {
+      "pair": "100 m and 10,000 m",
+      "both": 0,
+      "smaller_field": 479,
+      "pct": 0.0
+    },
+    {
+      "pair": "100 m and Marathon",
+      "both": 0,
+      "smaller_field": 973,
+      "pct": 0.0
+    },
+    {
+      "pair": "200 m and 400 m",
+      "both": 71,
+      "smaller_field": 684,
+      "pct": 10.4
+    },
+    {
+      "pair": "200 m and 800 m",
+      "both": 0,
+      "smaller_field": 622,
+      "pct": 0.0
+    },
+    {
+      "pair": "200 m and 1,500 m",
+      "both": 0,
+      "smaller_field": 530,
+      "pct": 0.0
+    },
+    {
+      "pair": "200 m and 5,000 m",
+      "both": 0,
+      "smaller_field": 490,
+      "pct": 0.0
+    },
+    {
+      "pair": "200 m and 10,000 m",
+      "both": 0,
+      "smaller_field": 479,
+      "pct": 0.0
+    },
+    {
+      "pair": "200 m and Marathon",
+      "both": 0,
+      "smaller_field": 743,
+      "pct": 0.0
+    },
+    {
+      "pair": "400 m and 800 m",
+      "both": 17,
+      "smaller_field": 622,
+      "pct": 2.7
+    },
+    {
+      "pair": "400 m and 1,500 m",
+      "both": 0,
+      "smaller_field": 530,
+      "pct": 0.0
+    },
+    {
+      "pair": "400 m and 5,000 m",
+      "both": 0,
+      "smaller_field": 490,
+      "pct": 0.0
+    },
+    {
+      "pair": "400 m and 10,000 m",
+      "both": 0,
+      "smaller_field": 479,
+      "pct": 0.0
+    },
+    {
+      "pair": "400 m and Marathon",
+      "both": 1,
+      "smaller_field": 684,
+      "pct": 0.1
+    },
+    {
+      "pair": "800 m and 1,500 m",
+      "both": 84,
+      "smaller_field": 530,
+      "pct": 15.8
+    },
+    {
+      "pair": "800 m and 5,000 m",
+      "both": 2,
+      "smaller_field": 490,
+      "pct": 0.4
+    },
+    {
+      "pair": "800 m and 10,000 m",
+      "both": 2,
+      "smaller_field": 479,
+      "pct": 0.4
+    },
+    {
+      "pair": "800 m and Marathon",
+      "both": 5,
+      "smaller_field": 622,
+      "pct": 0.8
+    },
+    {
+      "pair": "1,500 m and 5,000 m",
+      "both": 43,
+      "smaller_field": 490,
+      "pct": 8.8
+    },
+    {
+      "pair": "1,500 m and 10,000 m",
+      "both": 9,
+      "smaller_field": 479,
+      "pct": 1.9
+    },
+    {
+      "pair": "1,500 m and Marathon",
+      "both": 13,
+      "smaller_field": 530,
+      "pct": 2.5
+    },
+    {
+      "pair": "5,000 m and 10,000 m",
+      "both": 135,
+      "smaller_field": 479,
+      "pct": 28.2
+    },
+    {
+      "pair": "5,000 m and Marathon",
+      "both": 56,
+      "smaller_field": 490,
+      "pct": 11.4
+    },
+    {
+      "pair": "10,000 m and Marathon",
+      "both": 111,
+      "smaller_field": 479,
+      "pct": 23.2
+    }
+  ],
+  "pairs_swimming": [
+    {
+      "pair": "50 m and 100 m",
+      "both": 369,
+      "smaller_field": 708,
+      "pct": 52.1
+    },
+    {
+      "pair": "50 m and 200 m",
+      "both": 93,
+      "smaller_field": 586,
+      "pct": 15.9
+    },
+    {
+      "pair": "50 m and 400 m",
+      "both": 16,
+      "smaller_field": 469,
+      "pct": 3.4
+    },
+    {
+      "pair": "50 m and 800/1,500 m",
+      "both": 0,
+      "smaller_field": 384,
+      "pct": 0.0
+    },
+    {
+      "pair": "100 m and 200 m",
+      "both": 192,
+      "smaller_field": 586,
+      "pct": 32.8
+    },
+    {
+      "pair": "100 m and 400 m",
+      "both": 48,
+      "smaller_field": 469,
+      "pct": 10.2
+    },
+    {
+      "pair": "100 m and 800/1,500 m",
+      "both": 9,
+      "smaller_field": 384,
+      "pct": 2.3
+    },
+    {
+      "pair": "200 m and 400 m",
+      "both": 198,
+      "smaller_field": 469,
+      "pct": 42.2
+    },
+    {
+      "pair": "200 m and 800/1,500 m",
+      "both": 75,
+      "smaller_field": 384,
+      "pct": 19.5
+    },
+    {
+      "pair": "400 m and 800/1,500 m",
+      "both": 238,
+      "smaller_field": 384,
+      "pct": 62.0
+    }
+  ]
+}

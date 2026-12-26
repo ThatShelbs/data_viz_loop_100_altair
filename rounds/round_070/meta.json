@@ -1,0 +1,16 @@
+{
+  "round": 70,
+  "chart_type": "Origin-destination dot matrix (one dot per boxer, staircase)",
+  "chart_family": "table and matrix",
+  "signature": "small equal dots packed in the cells of a 12 by 12 class grid; x = weight class at one Games, y = weight class at the boxer's next Games, one dot per return, diagonal = same class, above = moved up, below = moved down; transition counts",
+  "insight_headline": "When Olympic boxers come back in a new weight class, 91% of the time it is a heavier one",
+  "builds_on": [39],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The lopsided staircase shows the finding at a glance with every case visible, though round 3's insight overturns a more widely held belief."},
+  "columns_used": ["id", "sex", "age", "weight", "year", "sport", "event", "medal"],
+  "marks_used": ["circle", "rect", "text"],
+  "rows_plotted": 700,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

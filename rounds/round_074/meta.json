@@ -1,0 +1,16 @@
+{
+  "round": 74,
+  "chart_type": "Comet chart (tapered trails from men to women)",
+  "chart_family": "comparison",
+  "signature": "tapered trail marks with a round head in one plane; one comet per sport, tail = men, head = women; x = entries (square-root scale from 0), y = medals per 100 entries from 0; men-only sports as plain dots; aligned side strip with two aggregate comets, one rising, one falling (Simpson reversal)",
+  "insight_headline": "Women had better medal odds than men in all 12 Olympic sports with individual events for both, but worse overall",
+  "builds_on": [5, 12],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The total points the opposite way from every sport with individual events for both sexes, and the chart shows both the reversal and the four men-only sports behind it, though the overall gap is small and depends on counting entries."},
+  "columns_used": ["id", "sex", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["trail", "circle", "text"],
+  "rows_plotted": 32,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

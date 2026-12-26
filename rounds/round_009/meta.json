@@ -1,0 +1,16 @@
+{
+  "round": 9,
+  "chart_type": "Nested proportional circles (ring and disc matrix)",
+  "chart_family": "comparison",
+  "signature": "concentric circles sized by area; columns = nations, two rows = two Games; pale outlined ring = usual team size (mean of Games before and after), solid disc = team actually sent",
+  "insight_headline": "Europe sent 47% smaller teams than usual to Melbourne in 1956, but full-size teams to Sydney in 2000",
+  "builds_on": [1],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "A matched pair of equally distant Games makes a surprising change readable at a glance, though it cannot isolate the cause."},
+  "columns_used": ["id", "noc", "year", "season", "sport"],
+  "marks_used": ["point", "rule", "text"],
+  "rows_plotted": 28,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

@@ -1,0 +1,280 @@
+{
+  "nations_shown": 35,
+  "serbia_rank_among_all_nations": {
+    "events": 31,
+    "handed": 11,
+    "medal_winning_nations": 86
+  },
+  "medals_by_event": 972,
+  "medals_handed": 2023,
+  "squad_medals": 42,
+  "squad_medals_handed": 590,
+  "serbia_squads": 4,
+  "serbia_squad_medals_handed": 49,
+  "serbia_squads_by_event": {
+    "Basketball Men's Basketball": 12,
+    "Basketball Women's Basketball": 12,
+    "Volleyball Women's Volleyball": 12,
+    "Water Polo Men's Water Polo": 13
+  },
+  "nations": {
+    "Australia": {
+      "events": 29,
+      "handed": 82,
+      "events_rank": 8,
+      "handed_rank": 7,
+      "move": 1
+    },
+    "Azerbaijan": {
+      "events": 18,
+      "handed": 18,
+      "events_rank": 14,
+      "handed_rank": 23,
+      "move": -9
+    },
+    "Belarus": {
+      "events": 9,
+      "handed": 12,
+      "events_rank": 30,
+      "handed_rank": 30,
+      "move": 0
+    },
+    "Brazil": {
+      "events": 19,
+      "handed": 50,
+      "events_rank": 12,
+      "handed_rank": 12,
+      "move": 0
+    },
+    "Canada": {
+      "events": 22,
+      "handed": 69,
+      "events_rank": 10,
+      "handed_rank": 9,
+      "move": 1
+    },
+    "China": {
+      "events": 70,
+      "handed": 113,
+      "events_rank": 2,
+      "handed_rank": 5,
+      "move": -3
+    },
+    "Colombia": {
+      "events": 8,
+      "handed": 8,
+      "events_rank": 31,
+      "handed_rank": 32,
+      "move": -1
+    },
+    "Croatia": {
+      "events": 10,
+      "handed": 24,
+      "events_rank": 27,
+      "handed_rank": 20,
+      "move": 7
+    },
+    "Cuba": {
+      "events": 11,
+      "handed": 11,
+      "events_rank": 22,
+      "handed_rank": 31,
+      "move": -9
+    },
+    "Czechia": {
+      "events": 10,
+      "handed": 15,
+      "events_rank": 27,
+      "handed_rank": 26,
+      "move": 1
+    },
+    "Denmark": {
+      "events": 15,
+      "handed": 41,
+      "events_rank": 18,
+      "handed_rank": 15,
+      "move": 3
+    },
+    "Spain": {
+      "events": 17,
+      "handed": 45,
+      "events_rank": 16,
+      "handed_rank": 14,
+      "move": 2
+    },
+    "Ethiopia": {
+      "events": 8,
+      "handed": 8,
+      "events_rank": 31,
+      "handed_rank": 32,
+      "move": -1
+    },
+    "France": {
+      "events": 42,
+      "handed": 96,
+      "events_rank": 5,
+      "handed_rank": 6,
+      "move": -1
+    },
+    "Great Britain": {
+      "events": 67,
+      "handed": 145,
+      "events_rank": 3,
+      "handed_rank": 3,
+      "move": 0
+    },
+    "Germany": {
+      "events": 42,
+      "handed": 159,
+      "events_rank": 5,
+      "handed_rank": 2,
+      "move": 3
+    },
+    "Hungary": {
+      "events": 15,
+      "handed": 22,
+      "events_rank": 18,
+      "handed_rank": 22,
+      "move": -4
+    },
+    "Iran": {
+      "events": 8,
+      "handed": 8,
+      "events_rank": 31,
+      "handed_rank": 32,
+      "move": -1
+    },
+    "Italy": {
+      "events": 28,
+      "handed": 72,
+      "events_rank": 9,
+      "handed_rank": 8,
+      "move": 1
+    },
+    "Jamaica": {
+      "events": 11,
+      "handed": 30,
+      "events_rank": 22,
+      "handed_rank": 17,
+      "move": 5
+    },
+    "Japan": {
+      "events": 41,
+      "handed": 64,
+      "events_rank": 7,
+      "handed_rank": 10,
+      "move": -3
+    },
+    "Kazakhstan": {
+      "events": 17,
+      "handed": 18,
+      "events_rank": 16,
+      "handed_rank": 23,
+      "move": -7
+    },
+    "Kenya": {
+      "events": 13,
+      "handed": 13,
+      "events_rank": 20,
+      "handed_rank": 28,
+      "move": -8
+    },
+    "South Korea": {
+      "events": 21,
+      "handed": 26,
+      "events_rank": 11,
+      "handed_rank": 19,
+      "move": -8
+    },
+    "Netherlands": {
+      "events": 19,
+      "handed": 47,
+      "events_rank": 12,
+      "handed_rank": 13,
+      "move": -1
+    },
+    "New Zealand": {
+      "events": 18,
+      "handed": 36,
+      "events_rank": 14,
+      "handed_rank": 16,
+      "move": -2
+    },
+    "Poland": {
+      "events": 11,
+      "handed": 16,
+      "events_rank": 22,
+      "handed_rank": 25,
+      "move": -3
+    },
+    "South Africa": {
+      "events": 10,
+      "handed": 23,
+      "events_rank": 27,
+      "handed_rank": 21,
+      "move": 6
+    },
+    "Russia": {
+      "events": 56,
+      "handed": 115,
+      "events_rank": 4,
+      "handed_rank": 4,
+      "move": 0
+    },
+    "Serbia": {
+      "events": 8,
+      "handed": 54,
+      "events_rank": 31,
+      "handed_rank": 11,
+      "move": 20
+    },
+    "Sweden": {
+      "events": 11,
+      "handed": 28,
+      "events_rank": 22,
+      "handed_rank": 18,
+      "move": 4
+    },
+    "Turkey": {
+      "events": 8,
+      "handed": 8,
+      "events_rank": 31,
+      "handed_rank": 32,
+      "move": -1
+    },
+    "Ukraine": {
+      "events": 11,
+      "handed": 15,
+      "events_rank": 22,
+      "handed_rank": 26,
+      "move": -4
+    },
+    "United States": {
+      "events": 121,
+      "handed": 264,
+      "events_rank": 1,
+      "handed_rank": 1,
+      "move": 0
+    },
+    "Uzbekistan": {
+      "events": 13,
+      "handed": 13,
+      "events_rank": 20,
+      "handed_rank": 28,
+      "move": -8
+    }
+  },
+  "squad_share_by_event_pct": 4,
+  "squad_share_handed_pct": 29,
+  "one_athlete_only": [
+    "Azerbaijan",
+    "Colombia",
+    "Cuba",
+    "Ethiopia",
+    "Iran",
+    "Kenya",
+    "Turkey",
+    "Uzbekistan"
+  ],
+  "rank_correlation": 0.84
+}

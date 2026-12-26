@@ -1,0 +1,594 @@
+{
+  "ways": 48,
+  "ways_yes": 29,
+  "ways_not": 19,
+  "ways_exactly_zero": 1,
+  "home_boost_positive": 48,
+  "home_boost_median": 2.7,
+  "after_lowest": -2.9,
+  "after_highest": 2.3,
+  "after_median": 0.2,
+  "yes_by_choice": {
+    "season_Summer": [
+      13,
+      16
+    ],
+    "season_Winter": [
+      6,
+      16
+    ],
+    "season_Both": [
+      10,
+      16
+    ],
+    "medal_total": [
+      17,
+      24
+    ],
+    "medal_gold": [
+      12,
+      24
+    ],
+    "gap_1": [
+      15,
+      24
+    ],
+    "gap_2": [
+      14,
+      24
+    ],
+    "average_mean": [
+      13,
+      24
+    ],
+    "average_median": [
+      16,
+      24
+    ],
+    "since_1948": [
+      8,
+      24
+    ],
+    "since_1988": [
+      21,
+      24
+    ]
+  },
+  "ways_within_0_1_of_zero": 6,
+  "since_1988_rise_before_home_games": {
+    "Summer": 0.5,
+    "Winter": 0.9
+  },
+  "hosts_min": 6,
+  "hosts_max": 33,
+  "curve": [
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 17,
+      "after": -2.9,
+      "home": 2.78,
+      "x": 1
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 17,
+      "after": -2.88,
+      "home": 2.66,
+      "x": 2
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 17,
+      "after": -2.17,
+      "home": 2.7,
+      "x": 3
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 17,
+      "after": -2.0,
+      "home": 1.94,
+      "x": 4
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 29,
+      "after": -1.72,
+      "home": 2.78,
+      "x": 5
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 18,
+      "after": -1.49,
+      "home": 4.08,
+      "x": 6
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 18,
+      "after": -1.46,
+      "home": 2.93,
+      "x": 7
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 9,
+      "after": -1.3,
+      "home": 3.09,
+      "x": 8
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 29,
+      "after": -1.2,
+      "home": 1.91,
+      "x": 9
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 18,
+      "after": -0.98,
+      "home": 2.96,
+      "x": 10
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 29,
+      "after": -0.56,
+      "home": 2.66,
+      "x": 11
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 18,
+      "after": -0.52,
+      "home": 2.33,
+      "x": 12
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 9,
+      "after": -0.52,
+      "home": 2.89,
+      "x": 13
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 33,
+      "after": -0.5,
+      "home": 3.47,
+      "x": 14
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 6,
+      "after": -0.46,
+      "home": 1.97,
+      "x": 15
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 33,
+      "after": -0.41,
+      "home": 2.33,
+      "x": 16
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 12,
+      "after": -0.08,
+      "home": 2.96,
+      "x": 17
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 12,
+      "after": -0.07,
+      "home": 1.88,
+      "x": 18
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 33,
+      "after": 0.0,
+      "home": 3.09,
+      "x": 19
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 6,
+      "after": 0.01,
+      "home": 3.15,
+      "x": 20
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 33,
+      "after": 0.03,
+      "home": 1.76,
+      "x": 21
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 9,
+      "after": 0.1,
+      "home": 2.3,
+      "x": 22
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 29,
+      "after": 0.14,
+      "home": 1.88,
+      "x": 23
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 15,
+      "after": 0.17,
+      "home": 1.51,
+      "x": 24
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 17,
+      "after": 0.19,
+      "home": 1.75,
+      "x": 25
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 12,
+      "after": 0.21,
+      "home": 2.18,
+      "x": 26
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 17,
+      "after": 0.23,
+      "home": 2.89,
+      "x": 27
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 15,
+      "after": 0.27,
+      "home": 1.57,
+      "x": 28
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 14,
+      "after": 0.27,
+      "home": 2.86,
+      "x": 29
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1948,
+      "hosts": 12,
+      "after": 0.27,
+      "home": 1.6,
+      "x": 30
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 8,
+      "after": 0.29,
+      "home": 1.13,
+      "x": 31
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 8,
+      "after": 0.35,
+      "home": 1.27,
+      "x": 32
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 6,
+      "after": 0.45,
+      "home": 1.81,
+      "x": 33
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 9,
+      "after": 0.5,
+      "home": 2.15,
+      "x": 34
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 17,
+      "after": 0.5,
+      "home": 1.45,
+      "x": 35
+    },
+    {
+      "season": "Summer",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 6,
+      "after": 0.54,
+      "home": 1.86,
+      "x": 36
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1948,
+      "hosts": 15,
+      "after": 0.69,
+      "home": 2.73,
+      "x": 37
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 1,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 8,
+      "after": 1.07,
+      "home": 2.89,
+      "x": 38
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 17,
+      "after": 1.07,
+      "home": 3.09,
+      "x": 39
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 14,
+      "after": 1.14,
+      "home": 2.29,
+      "x": 40
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1948,
+      "hosts": 15,
+      "after": 1.24,
+      "home": 3.28,
+      "x": 41
+    },
+    {
+      "season": "Both",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 14,
+      "after": 1.25,
+      "home": 2.62,
+      "x": 42
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 8,
+      "after": 1.28,
+      "home": 4.16,
+      "x": 43
+    },
+    {
+      "season": "Both",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 14,
+      "after": 1.34,
+      "home": 4.08,
+      "x": 44
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 2,
+      "average": "median",
+      "since": 1988,
+      "hosts": 8,
+      "after": 1.76,
+      "home": 2.29,
+      "x": 45
+    },
+    {
+      "season": "Summer",
+      "medal": "gold",
+      "gap": 1,
+      "average": "median",
+      "since": 1988,
+      "hosts": 8,
+      "after": 1.79,
+      "home": 2.65,
+      "x": 46
+    },
+    {
+      "season": "Winter",
+      "medal": "total",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 8,
+      "after": 1.84,
+      "home": 3.22,
+      "x": 47
+    },
+    {
+      "season": "Winter",
+      "medal": "gold",
+      "gap": 2,
+      "average": "mean",
+      "since": 1988,
+      "hosts": 8,
+      "after": 2.35,
+      "home": 4.78,
+      "x": 48
+    }
+  ]
+}

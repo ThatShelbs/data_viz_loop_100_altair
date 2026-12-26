@@ -1,0 +1,302 @@
+{
+  "by_sport": {
+    "Synchronized diving": {
+      "pairs": 160,
+      "all_same_sex_pairs": 160,
+      "first": 2000,
+      "last": 2016,
+      "heavier_kg": 62.6,
+      "lighter_kg": 57.5,
+      "partner_gap_kg": 5.2,
+      "rival_gap_kg": 7.7,
+      "gap_index": 67.0,
+      "gap_index_ci95": [
+        62.3,
+        71.4
+      ],
+      "difference_pct": -33
+    },
+    "Artistic swimming duet": {
+      "pairs": 158,
+      "all_same_sex_pairs": 171,
+      "first": 1984,
+      "last": 2016,
+      "heavier_kg": 57.3,
+      "lighter_kg": 53.8,
+      "partner_gap_kg": 3.5,
+      "rival_gap_kg": 5.0,
+      "gap_index": 69.8,
+      "gap_index_ci95": [
+        64.5,
+        75.6
+      ],
+      "difference_pct": -30
+    },
+    "Rowing pairs and doubles": {
+      "pairs": 639,
+      "all_same_sex_pairs": 825,
+      "first": 1908,
+      "last": 2016,
+      "heavier_kg": 85.0,
+      "lighter_kg": 80.1,
+      "partner_gap_kg": 4.9,
+      "rival_gap_kg": 6.5,
+      "gap_index": 74.9,
+      "gap_index_ci95": [
+        70.4,
+        79.2
+      ],
+      "difference_pct": -25
+    },
+    "Canoe and kayak doubles": {
+      "pairs": 1121,
+      "all_same_sex_pairs": 1345,
+      "first": 1956,
+      "last": 2016,
+      "heavier_kg": 79.9,
+      "lighter_kg": 73.9,
+      "partner_gap_kg": 6.0,
+      "rival_gap_kg": 7.0,
+      "gap_index": 85.3,
+      "gap_index_ci95": [
+        80.2,
+        90.0
+      ],
+      "difference_pct": -15
+    },
+    "Tennis doubles": {
+      "pairs": 461,
+      "all_same_sex_pairs": 612,
+      "first": 1988,
+      "last": 2016,
+      "heavier_kg": 74.3,
+      "lighter_kg": 68.1,
+      "partner_gap_kg": 6.2,
+      "rival_gap_kg": 7.1,
+      "gap_index": 87.3,
+      "gap_index_ci95": [
+        82.9,
+        90.8
+      ],
+      "difference_pct": -13
+    },
+    "Badminton doubles": {
+      "pairs": 275,
+      "all_same_sex_pairs": 300,
+      "first": 1992,
+      "last": 2016,
+      "heavier_kg": 72.3,
+      "lighter_kg": 65.4,
+      "partner_gap_kg": 6.9,
+      "rival_gap_kg": 7.8,
+      "gap_index": 88.3,
+      "gap_index_ci95": [
+        84.7,
+        91.9
+      ],
+      "difference_pct": -12
+    },
+    "Table tennis doubles": {
+      "pairs": 252,
+      "all_same_sex_pairs": 304,
+      "first": 1988,
+      "last": 2004,
+      "heavier_kg": 68.4,
+      "lighter_kg": 61.0,
+      "partner_gap_kg": 7.5,
+      "rival_gap_kg": 8.4,
+      "gap_index": 88.4,
+      "gap_index_ci95": [
+        84.2,
+        92.8
+      ],
+      "difference_pct": -12
+    },
+    "Beach volleyball": {
+      "pairs": 265,
+      "all_same_sex_pairs": 282,
+      "first": 1996,
+      "last": 2016,
+      "heavier_kg": 82.2,
+      "lighter_kg": 76.0,
+      "partner_gap_kg": 6.1,
+      "rival_gap_kg": 6.7,
+      "gap_index": 90.8,
+      "gap_index_ci95": [
+        86.6,
+        93.9
+      ],
+      "difference_pct": -9
+    },
+    "Two-person bobsleigh": {
+      "pairs": 425,
+      "all_same_sex_pairs": 588,
+      "first": 1956,
+      "last": 2014,
+      "heavier_kg": 92.3,
+      "lighter_kg": 83.7,
+      "partner_gap_kg": 8.6,
+      "rival_gap_kg": 8.6,
+      "gap_index": 100.1,
+      "gap_index_ci95": [
+        93.2,
+        106.7
+      ],
+      "difference_pct": 0
+    },
+    "Two-person keelboat": {
+      "pairs": 228,
+      "all_same_sex_pairs": 335,
+      "first": 1948,
+      "last": 2012,
+      "heavier_kg": 97.5,
+      "lighter_kg": 81.9,
+      "partner_gap_kg": 15.6,
+      "rival_gap_kg": 13.2,
+      "gap_index": 118.2,
+      "gap_index_ci95": [
+        107.1,
+        127.8
+      ],
+      "difference_pct": 18
+    },
+    "Luge doubles": {
+      "pairs": 236,
+      "all_same_sex_pairs": 263,
+      "first": 1964,
+      "last": 2014,
+      "heavier_kg": 85.3,
+      "lighter_kg": 73.5,
+      "partner_gap_kg": 11.8,
+      "rival_gap_kg": 9.7,
+      "gap_index": 122.1,
+      "gap_index_ci95": [
+        116.5,
+        127.0
+      ],
+      "difference_pct": 22
+    },
+    "Two-person dinghy": {
+      "pairs": 615,
+      "all_same_sex_pairs": 681,
+      "first": 1960,
+      "last": 2016,
+      "heavier_kg": 74.3,
+      "lighter_kg": 65.2,
+      "partner_gap_kg": 9.2,
+      "rival_gap_kg": 7.5,
+      "gap_index": 122.5,
+      "gap_index_ci95": [
+        112.7,
+        130.7
+      ],
+      "difference_pct": 23
+    }
+  },
+  "dinghy_by_event": {
+    "Sailing Mixed Two Person Heavyweight Dinghy": {
+      "pairs": 187,
+      "all_same_sex_pairs": 215,
+      "first": 1960,
+      "last": 1992,
+      "heavier_kg": 83.4,
+      "lighter_kg": 72.8,
+      "partner_gap_kg": 10.6,
+      "rival_gap_kg": 9.0,
+      "gap_index": 118.3,
+      "gap_index_ci95": [
+        101.9,
+        133.7
+      ],
+      "difference_pct": 18
+    },
+    "Sailing Mixed Two Person Dinghy": {
+      "pairs": 67,
+      "all_same_sex_pairs": 68,
+      "first": 1976,
+      "last": 1984,
+      "heavier_kg": 71.5,
+      "lighter_kg": 65.2,
+      "partner_gap_kg": 6.3,
+      "rival_gap_kg": 6.9,
+      "gap_index": 90.8,
+      "gap_index_ci95": [
+        73.4,
+        97.6
+      ],
+      "difference_pct": -9
+    },
+    "Sailing Men's Two Person Dinghy": {
+      "pairs": 215,
+      "all_same_sex_pairs": 240,
+      "first": 1988,
+      "last": 2016,
+      "heavier_kg": 72.3,
+      "lighter_kg": 64.1,
+      "partner_gap_kg": 8.2,
+      "rival_gap_kg": 6.4,
+      "gap_index": 128.0,
+      "gap_index_ci95": [
+        119.1,
+        136.6
+      ],
+      "difference_pct": 28
+    },
+    "Sailing Women's Two Person Dinghy": {
+      "pairs": 146,
+      "all_same_sex_pairs": 158,
+      "first": 1988,
+      "last": 2016,
+      "heavier_kg": 67.0,
+      "lighter_kg": 56.9,
+      "partner_gap_kg": 10.0,
+      "rival_gap_kg": 7.4,
+      "gap_index": 135.6,
+      "gap_index_ci95": [
+        128.0,
+        142.5
+      ],
+      "difference_pct": 36
+    }
+  },
+  "sailing_classes_not_drawn": {
+    "Skiff": {
+      "pairs": 113,
+      "all_same_sex_pairs": 115,
+      "first": 2000,
+      "last": 2016,
+      "heavier_kg": 78.1,
+      "lighter_kg": 70.8,
+      "partner_gap_kg": 7.3,
+      "rival_gap_kg": 5.8,
+      "gap_index": 126.5,
+      "gap_index_ci95": [
+        119.7,
+        130.9
+      ],
+      "difference_pct": 26
+    },
+    "Multihull": {
+      "pairs": 132,
+      "all_same_sex_pairs": 148,
+      "first": 1976,
+      "last": 2008,
+      "heavier_kg": 76.7,
+      "lighter_kg": 70.0,
+      "partner_gap_kg": 6.7,
+      "rival_gap_kg": 6.1,
+      "gap_index": 110.0,
+      "gap_index_ci95": [
+        103.5,
+        116.6
+      ],
+      "difference_pct": 10
+    }
+  },
+  "pairs_total": 4835,
+  "coverage_pct": 82,
+  "first_year": 1908,
+  "last_year": 2016,
+  "rowing_compatriots_other_boat_gap_kg": 5.9,
+  "rowing_compatriots_comparisons": 780
+}

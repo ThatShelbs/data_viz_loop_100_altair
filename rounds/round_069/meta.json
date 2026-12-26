@@ -1,0 +1,16 @@
+{
+  "round": 69,
+  "chart_type": "Icicle chart (left-to-right partition)",
+  "chart_family": "hierarchy",
+  "signature": "rect blocks in three adjoining vertical columns, each block split into its children to the right; sports > different contests > one equal slice per gold medal event coloured by sex category; block height = number of events; events merged by sex category and weight class; aligned 1964 vs 2016 table",
+  "insight_headline": "Rio 2016 had 306 gold medal events but only 143 different contests",
+  "builds_on": [5, 30],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It gives a fresh view of what the Olympic programme is made of in a form that shows all 306 events, but round 3's decomposition is the deeper finding."},
+  "columns_used": ["year", "season", "sport", "event"],
+  "marks_used": ["rect", "line", "rule", "square", "text"],
+  "rows_plotted": 480,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

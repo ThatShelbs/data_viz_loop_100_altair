@@ -1,0 +1,135 @@
+{
+  "nations_with_4_or_more_medals": 114,
+  "nations_half_or_more": 8,
+  "other_nations_half_or_more": 7,
+  "smaller_nations_half_or_more": 36,
+  "smaller_nations_half_or_more_with_2_or_3": 17,
+  "nations_more_than_half": 5,
+  "no_medal_since_star": [
+    "Zimbabwe",
+    "Costa Rica"
+  ],
+  "by_nation": [
+    {
+      "noc": "ZIM",
+      "nation": "Zimbabwe",
+      "who": [
+        "Kirsty Coventry"
+      ],
+      "sport": "Swimming",
+      "won": 7,
+      "together": 7,
+      "total": 8,
+      "first": 2004,
+      "last": 2008,
+      "nation_last_medal": 2008
+    },
+    {
+      "noc": "NAM",
+      "nation": "Namibia",
+      "who": [
+        "Frankie Fredericks"
+      ],
+      "sport": "Track and field",
+      "won": 4,
+      "together": 4,
+      "total": 5,
+      "first": 1992,
+      "last": 1996,
+      "nation_last_medal": 2020
+    },
+    {
+      "noc": "CRC",
+      "nation": "Costa Rica",
+      "who": [
+        "Claudia Poll"
+      ],
+      "sport": "Swimming",
+      "won": 3,
+      "together": 3,
+      "total": 4,
+      "first": 1996,
+      "last": 2000,
+      "nation_last_medal": 2000
+    },
+    {
+      "noc": "FIJ",
+      "nation": "Fiji",
+      "who": [
+        "Jerry Tuwai"
+      ],
+      "sport": "Rugby sevens",
+      "won": 3,
+      "together": 3,
+      "total": 4,
+      "first": 2016,
+      "last": 2024,
+      "nation_last_medal": 2024
+    },
+    {
+      "noc": "GRN",
+      "nation": "Grenada",
+      "who": [
+        "Kirani James"
+      ],
+      "sport": "Track and field",
+      "won": 3,
+      "together": 3,
+      "total": 5,
+      "first": 2012,
+      "last": 2020,
+      "nation_last_medal": 2024
+    },
+    {
+      "noc": "SGP",
+      "nation": "Singapore",
+      "who": [
+        "Feng Tianwei"
+      ],
+      "sport": "Table tennis",
+      "won": 3,
+      "together": 3,
+      "total": 6,
+      "first": 2008,
+      "last": 2012,
+      "nation_last_medal": 2024
+    },
+    {
+      "noc": "BOT",
+      "nation": "Botswana",
+      "who": [
+        "Bayapo Ndori",
+        "Letsile Tebogo"
+      ],
+      "sport": "Track and field",
+      "won": 2,
+      "together": 3,
+      "total": 4,
+      "first": 2020,
+      "last": 2024,
+      "nation_last_medal": 2024
+    },
+    {
+      "noc": "PAN",
+      "nation": "Panama",
+      "who": [
+        "Lloyd LaBeach"
+      ],
+      "sport": "Track and field",
+      "won": 2,
+      "together": 2,
+      "total": 4,
+      "first": 1948,
+      "last": 1948,
+      "nation_last_medal": 2024
+    }
+  ],
+  "luxembourg_girardelli_medals": 2,
+  "luxembourg_medals_official_table_without_art": 4,
+  "luxembourg_medals_used": 5,
+  "botswana_relay_medals_recovered": 2,
+  "us_top_name": "Michael Fred Phelps, II",
+  "us_top_medals": 28,
+  "us_medals": 3160,
+  "us_top_share_pct": 0.9
+}

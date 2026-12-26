@@ -1,0 +1,33 @@
+{
+  "round": 47,
+  "chart_type": "Pictogram queue (one-in-N isotype rows)",
+  "chart_family": "unit and pictorial",
+  "signature": "custom two-person glyph points on a computed layout; one queue per sport, queue length = pairs you meet before one shares a surname (1 in N), last glyph highlighted; a wrapped 421-glyph block shows the chance benchmark at the same scale",
+  "insight_headline": "1 in 17 Olympic pairs share a surname, 25 times more often than chance",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It draws a new, surprising fact out of the name column, measures it against chance and shows the size of the gap by eye."
+  },
+  "columns_used": [
+    "id",
+    "name",
+    "year",
+    "games",
+    "noc",
+    "team",
+    "sport",
+    "event",
+    "medal"
+  ],
+  "marks_used": [
+    "point",
+    "text",
+    "rule"
+  ],
+  "rows_plotted": 673,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

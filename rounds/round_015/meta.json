@@ -1,0 +1,16 @@
+{
+  "round": 15,
+  "chart_type": "Chord diagram",
+  "chart_family": "flow and network",
+  "signature": "filled ribbons inside a circle of rim arcs; nodes = national teams grouped by state family, ribbon width = athletes changing from one team to another, two colours split state changes from personal switches; computed circular layout",
+  "insight_headline": "About 3 in 4 Olympic flag changes happened because the country changed, not the athlete",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It overturns a common reading of nationality switching with a full count, and one image shows both the size and the source of the effect."},
+  "columns_used": ["id", "year", "season", "noc", "sport"],
+  "marks_used": ["line", "text"],
+  "rows_plotted": 1672,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

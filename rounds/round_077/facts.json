@@ -1,0 +1,244 @@
+{
+  "medals_by_games": {
+    "1952": {
+      "BUL": 1,
+      "ROU": 4,
+      "GBR": 11,
+      "FRA": 18,
+      "ITA": 21,
+      "two": 5,
+      "three": 50
+    },
+    "1956": {
+      "BUL": 5,
+      "ROU": 13,
+      "GBR": 24,
+      "FRA": 14,
+      "ITA": 25,
+      "two": 18,
+      "three": 63
+    },
+    "1960": {
+      "BUL": 7,
+      "ROU": 10,
+      "GBR": 20,
+      "FRA": 5,
+      "ITA": 36,
+      "two": 17,
+      "three": 61
+    },
+    "1964": {
+      "BUL": 10,
+      "ROU": 12,
+      "GBR": 18,
+      "FRA": 15,
+      "ITA": 27,
+      "two": 22,
+      "three": 60
+    },
+    "1968": {
+      "BUL": 9,
+      "ROU": 15,
+      "GBR": 13,
+      "FRA": 15,
+      "ITA": 16,
+      "two": 24,
+      "three": 44
+    },
+    "1972": {
+      "BUL": 21,
+      "ROU": 16,
+      "GBR": 18,
+      "FRA": 13,
+      "ITA": 18,
+      "two": 37,
+      "three": 49
+    },
+    "1976": {
+      "BUL": 22,
+      "ROU": 27,
+      "GBR": 13,
+      "FRA": 9,
+      "ITA": 13,
+      "two": 49,
+      "three": 35
+    },
+    "1980": {
+      "BUL": 41,
+      "ROU": 25,
+      "GBR": 21,
+      "FRA": 14,
+      "ITA": 15,
+      "two": 66,
+      "three": 50
+    },
+    "1984": {
+      "BUL": 0,
+      "ROU": 53,
+      "GBR": 37,
+      "FRA": 28,
+      "ITA": 32,
+      "two": 53,
+      "three": 97
+    },
+    "1988": {
+      "BUL": 35,
+      "ROU": 24,
+      "GBR": 24,
+      "FRA": 16,
+      "ITA": 14,
+      "two": 59,
+      "three": 54
+    },
+    "1992": {
+      "BUL": 16,
+      "ROU": 18,
+      "GBR": 20,
+      "FRA": 29,
+      "ITA": 19,
+      "two": 34,
+      "three": 68
+    },
+    "1996": {
+      "BUL": 15,
+      "ROU": 20,
+      "GBR": 15,
+      "FRA": 37,
+      "ITA": 35,
+      "two": 35,
+      "three": 87
+    },
+    "2000": {
+      "BUL": 13,
+      "ROU": 26,
+      "GBR": 28,
+      "FRA": 38,
+      "ITA": 34,
+      "two": 39,
+      "three": 100
+    },
+    "2004": {
+      "BUL": 12,
+      "ROU": 19,
+      "GBR": 30,
+      "FRA": 33,
+      "ITA": 32,
+      "two": 31,
+      "three": 95
+    },
+    "2008": {
+      "BUL": 5,
+      "ROU": 9,
+      "GBR": 51,
+      "FRA": 43,
+      "ITA": 27,
+      "two": 14,
+      "three": 121
+    },
+    "2012": {
+      "BUL": 3,
+      "ROU": 7,
+      "GBR": 65,
+      "FRA": 35,
+      "ITA": 28,
+      "two": 10,
+      "three": 128
+    },
+    "2016": {
+      "BUL": 3,
+      "ROU": 4,
+      "GBR": 67,
+      "FRA": 42,
+      "ITA": 28,
+      "two": 7,
+      "three": 137
+    },
+    "2020": {
+      "BUL": 6,
+      "ROU": 4,
+      "GBR": 64,
+      "FRA": 33,
+      "ITA": 40,
+      "two": 10,
+      "three": 137
+    },
+    "2024": {
+      "BUL": 7,
+      "ROU": 9,
+      "GBR": 65,
+      "FRA": 64,
+      "ITA": 40,
+      "two": 16,
+      "three": 169
+    }
+  },
+  "games_where_the_two_led": [
+    1976,
+    1980,
+    1988
+  ],
+  "other_former_communist_1988_2024": {
+    "Hungary": [
+      23,
+      19
+    ],
+    "Poland": [
+      16,
+      10
+    ],
+    "Czechoslovakia*": [
+      8,
+      6
+    ],
+    "Yugoslavia*": [
+      12,
+      17
+    ]
+  },
+  "two_nations_by_sport_1988_2016": {
+    "Gymnastics": [
+      12,
+      1
+    ],
+    "Rowing": [
+      10,
+      1
+    ],
+    "Wrestling": [
+      9,
+      2
+    ]
+  },
+  "gymnastics_and_wrestling_medals_recorded_2024": [
+    2,
+    2
+  ],
+  "rowing_crew_medals_recorded_after_2016": 0,
+  "three_sports_total_1988_2016": [
+    31,
+    4
+  ],
+  "two_nations_athletes_1988_2016": [
+    240,
+    146
+  ],
+  "athletes_change_pct": -39,
+  "medals_change_pct_1988_2016": -88,
+  "medals_change_pct_1988_2024": -73,
+  "lowest_total_since_1988": [
+    2016,
+    7
+  ],
+  "all_medals_1988_2024": [
+    739,
+    1044
+  ],
+  "share_two_pct_1988_2024": [
+    8.0,
+    1.5
+  ],
+  "share_three_pct_1988_2024": [
+    7.3,
+    16.2
+  ]
+}

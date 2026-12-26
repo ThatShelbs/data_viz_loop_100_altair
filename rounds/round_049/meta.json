@@ -1,0 +1,16 @@
+{
+  "round": 49,
+  "chart_type": "Box plot (box-and-whisker by Games, every couple dotted)",
+  "chart_family": "distribution",
+  "signature": "box + whisker rule + median tick + spread dots; two side-by-side panels (pairs, ice dance) on one zero-based y; x = Winter Games in time order, y = height difference in cm between the two partners, one dot per couple; quartile summary",
+  "insight_headline": "The height gap between Olympic pairs skaters grew from 14 cm in the 1960s to 25 cm in the 2010s",
+  "builds_on": [7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It shows a concrete, surprising change a general reader can picture at once, with singles and ice dance as built-in comparisons, though round 3's insight remains analytically deeper."},
+  "columns_used": ["sex", "height", "team", "name", "year", "sport", "event"],
+  "marks_used": ["rect", "rule", "point", "text"],
+  "rows_plotted": 411,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

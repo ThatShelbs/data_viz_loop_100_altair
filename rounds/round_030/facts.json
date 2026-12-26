@@ -1,0 +1,207 @@
+{
+  "games": [
+    {
+      "year": 1932,
+      "place": "Los Angeles 1932",
+      "days": 16,
+      "events": 117,
+      "per_day": 7.3,
+      "needed": 16.0
+    },
+    {
+      "year": 1936,
+      "place": "Berlin 1936",
+      "days": 16,
+      "events": 128,
+      "per_day": 8.0,
+      "needed": 17.5
+    },
+    {
+      "year": 1948,
+      "place": "London 1948",
+      "days": 17,
+      "events": 135,
+      "per_day": 7.9,
+      "needed": 18.5
+    },
+    {
+      "year": 1952,
+      "place": "Helsinki 1952",
+      "days": 16,
+      "events": 149,
+      "per_day": 9.3,
+      "needed": 20.4
+    },
+    {
+      "year": 1956,
+      "place": "Melbourne 1956",
+      "days": 17,
+      "events": 145,
+      "per_day": 8.5,
+      "needed": 19.8
+    },
+    {
+      "year": 1960,
+      "place": "Rome 1960",
+      "days": 18,
+      "events": 150,
+      "per_day": 8.3,
+      "needed": 20.5
+    },
+    {
+      "year": 1964,
+      "place": "Tokyo 1964",
+      "days": 15,
+      "events": 163,
+      "per_day": 10.9,
+      "needed": 22.3
+    },
+    {
+      "year": 1968,
+      "place": "Mexico City 1968",
+      "days": 16,
+      "events": 172,
+      "per_day": 10.8,
+      "needed": 23.5
+    },
+    {
+      "year": 1972,
+      "place": "Munich 1972",
+      "days": 17,
+      "events": 195,
+      "per_day": 11.5,
+      "needed": 26.7
+    },
+    {
+      "year": 1976,
+      "place": "Montreal 1976",
+      "days": 16,
+      "events": 198,
+      "per_day": 12.4,
+      "needed": 27.1
+    },
+    {
+      "year": 1980,
+      "place": "Moscow 1980",
+      "days": 16,
+      "events": 203,
+      "per_day": 12.7,
+      "needed": 27.8
+    },
+    {
+      "year": 1984,
+      "place": "Los Angeles 1984",
+      "days": 16,
+      "events": 221,
+      "per_day": 13.8,
+      "needed": 30.2
+    },
+    {
+      "year": 1988,
+      "place": "Seoul 1988",
+      "days": 16,
+      "events": 237,
+      "per_day": 14.8,
+      "needed": 32.4
+    },
+    {
+      "year": 1992,
+      "place": "Barcelona 1992",
+      "days": 16,
+      "events": 257,
+      "per_day": 16.1,
+      "needed": 35.1
+    },
+    {
+      "year": 1996,
+      "place": "Atlanta 1996",
+      "days": 17,
+      "events": 271,
+      "per_day": 15.9,
+      "needed": 37.1
+    },
+    {
+      "year": 2000,
+      "place": "Sydney 2000",
+      "days": 17,
+      "events": 300,
+      "per_day": 17.6,
+      "needed": 41.0
+    },
+    {
+      "year": 2004,
+      "place": "Athens 2004",
+      "days": 17,
+      "events": 301,
+      "per_day": 17.7,
+      "needed": 41.2
+    },
+    {
+      "year": 2008,
+      "place": "Beijing 2008",
+      "days": 17,
+      "events": 302,
+      "per_day": 17.8,
+      "needed": 41.3
+    },
+    {
+      "year": 2012,
+      "place": "London 2012",
+      "days": 17,
+      "events": 303,
+      "per_day": 17.8,
+      "needed": 41.4
+    },
+    {
+      "year": 2016,
+      "place": "Rio de Janeiro 2016",
+      "days": 17,
+      "events": 306,
+      "per_day": 18.0,
+      "needed": 41.8
+    },
+    {
+      "year": 2020,
+      "place": "Tokyo 2020",
+      "days": 17,
+      "events": 339,
+      "per_day": 19.9,
+      "needed": 46.4
+    },
+    {
+      "year": 2024,
+      "place": "Paris 2024",
+      "days": 17,
+      "events": 329,
+      "per_day": 19.4,
+      "needed": 45.0
+    }
+  ],
+  "n_games": 22,
+  "days_1932": 16,
+  "days_2024": 17,
+  "events_1932": 117,
+  "events_2024": 329,
+  "events_ratio": 2.8,
+  "per_day_1932": 7.3,
+  "per_day_2024": 19.4,
+  "needed_2024": 45,
+  "extra_days_2024": 28,
+  "days_min": 15,
+  "days_max": 18,
+  "needed_2024_at_1936_pace": 41,
+  "needed_listed": {
+    "Mexico City 1968": 24,
+    "Seoul 1988": 32,
+    "Sydney 2000": 41,
+    "Tokyo 2020": 46
+  },
+  "days_listed_min": 16,
+  "days_listed_max": 17,
+  "peak_place": "Tokyo 2020",
+  "needed_peak": 46,
+  "extra_days_peak": 29,
+  "opening_2024": "2024-07-26",
+  "closing_2024": "2024-08-11",
+  "closing_at_1932_pace": "2024-09-08"
+}

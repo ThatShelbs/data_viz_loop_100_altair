@@ -1,0 +1,193 @@
+{
+  "pairs_median_gap_1964_68": 14.0,
+  "pairs_median_gap_2010_14": 25.0,
+  "pairs_median_rise_ci95": [
+    6.0,
+    16.0
+  ],
+  "pairs_mean_gap_1964_68": 14.3,
+  "pairs_mean_gap_2010_14": 24.9,
+  "pairs_n_1964_68": 27,
+  "pairs_n_2010_14": 40,
+  "pairs_entered_1964_68": 35,
+  "pairs_men_mean_height": [
+    175.3,
+    181.1
+  ],
+  "pairs_women_mean_height": [
+    161.0,
+    156.2
+  ],
+  "dance_median_gap_1976_80": 12.0,
+  "dance_median_gap_2010_14": 17.0,
+  "dance_mean_gap": [
+    13.9,
+    16.8
+  ],
+  "dance_n": [
+    16,
+    47
+  ],
+  "singles_mean_gap_1964_68": 12.8,
+  "singles_mean_gap_2010_14": 10.0,
+  "pairs_share_under_10cm": [
+    30,
+    0
+  ],
+  "pairs_min_gap_2010_14": 14.0,
+  "widest": [
+    "Simon Shnapir",
+    "Marissa Castelli",
+    2014,
+    41.0
+  ],
+  "widest_heights": [
+    193.0,
+    152.0
+  ],
+  "level": [
+    "Ronald Bert \"Ron\" Joseph",
+    "Vivian Laureen Joseph",
+    1964,
+    0.0
+  ],
+  "couples_with_heights": {
+    "pairs": 212,
+    "dance": 199
+  },
+  "couples_entered": {
+    "pairs": 242,
+    "dance": 228
+  },
+  "by_games": {
+    "pairs": {
+      "1964": {
+        "n": 10,
+        "entered": 17,
+        "median": 10.5
+      },
+      "1968": {
+        "n": 17,
+        "entered": 18,
+        "median": 17.0
+      },
+      "1972": {
+        "n": 16,
+        "entered": 16,
+        "median": 16.5
+      },
+      "1976": {
+        "n": 9,
+        "entered": 14,
+        "median": 18.0
+      },
+      "1980": {
+        "n": 5,
+        "entered": 11,
+        "median": 23.0
+      },
+      "1984": {
+        "n": 12,
+        "entered": 15,
+        "median": 17.5
+      },
+      "1988": {
+        "n": 11,
+        "entered": 15,
+        "median": 20.0
+      },
+      "1992": {
+        "n": 16,
+        "entered": 18,
+        "median": 24.0
+      },
+      "1994": {
+        "n": 16,
+        "entered": 18,
+        "median": 24.0
+      },
+      "1998": {
+        "n": 20,
+        "entered": 20,
+        "median": 23.0
+      },
+      "2002": {
+        "n": 20,
+        "entered": 20,
+        "median": 23.5
+      },
+      "2006": {
+        "n": 20,
+        "entered": 20,
+        "median": 24.5
+      },
+      "2010": {
+        "n": 20,
+        "entered": 20,
+        "median": 23.0
+      },
+      "2014": {
+        "n": 20,
+        "entered": 20,
+        "median": 28.0
+      }
+    },
+    "dance": {
+      "1976": {
+        "n": 6,
+        "entered": 18,
+        "median": 9.5
+      },
+      "1980": {
+        "n": 10,
+        "entered": 12,
+        "median": 14.0
+      },
+      "1984": {
+        "n": 17,
+        "entered": 19,
+        "median": 14.0
+      },
+      "1988": {
+        "n": 12,
+        "entered": 20,
+        "median": 14.0
+      },
+      "1992": {
+        "n": 16,
+        "entered": 19,
+        "median": 15.0
+      },
+      "1994": {
+        "n": 20,
+        "entered": 21,
+        "median": 13.5
+      },
+      "1998": {
+        "n": 23,
+        "entered": 24,
+        "median": 12.0
+      },
+      "2002": {
+        "n": 24,
+        "entered": 24,
+        "median": 12.5
+      },
+      "2006": {
+        "n": 24,
+        "entered": 24,
+        "median": 13.0
+      },
+      "2010": {
+        "n": 23,
+        "entered": 23,
+        "median": 17.0
+      },
+      "2014": {
+        "n": 24,
+        "entered": 24,
+        "median": 17.0
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "round": 68,
+  "chart_type": "Sunburst (paired two-ring sunbursts)",
+  "chart_family": "hierarchy",
+  "signature": "arc segments in two concentric rings; two sunbursts side by side (smallest teams, largest teams); inner ring = sport, outer ring = event within sport, angle = share of the group's athletes, four events highlighted where they meet at 12 o'clock; hierarchical part-to-whole",
+  "insight_headline": "A third of athletes from the tiniest Olympic teams enter one of four sprints; from the biggest, it is 1.5%",
+  "builds_on": [10],
+  "best_prior_insight": 47,
+  "best_prior_chart": 61,
+  "claims_to_beat_them": {"value": true, "why": "The contrast of 33% against 1.5% is as surprising as shared surnames, says more about how the Games work, and reads from the coloured wedges alone."},
+  "columns_used": ["id", "noc", "games", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["arc", "text", "rule"],
+  "rows_plotted": 37997,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

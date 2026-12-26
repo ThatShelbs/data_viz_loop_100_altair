@@ -1,0 +1,286 @@
+{
+  "events": 22,
+  "events_taller": 19,
+  "events_heavier": 13,
+  "events_taller_but_lighter": [
+    "5,000 m",
+    "50 km walk",
+    "800 m",
+    "High jump",
+    "Marathon",
+    "Steeplechase"
+  ],
+  "entries": {
+    "then": 2558,
+    "now": 3146
+  },
+  "min_coverage": 0.9167,
+  "reference_height_cm": 179.82,
+  "reference_weight_kg": 75.37,
+  "high_jump_weight_change_if_same_build": 5.31,
+  "shot_put_weight_change_if_same_build": 2.38,
+  "by_event": {
+    "1,500 m": {
+      "height_then": 177.81,
+      "height_now": 177.7,
+      "weight_then": 66.25,
+      "weight_now": 63.96,
+      "dh": -0.11,
+      "dw": -2.29,
+      "dw_margin": 1.42,
+      "n_then": 136,
+      "n_now": 124
+    },
+    "10,000 m": {
+      "height_then": 173.62,
+      "height_now": 171.96,
+      "weight_then": 61.93,
+      "weight_now": 58.41,
+      "dh": -1.66,
+      "dw": -3.51,
+      "dw_margin": 1.7,
+      "n_then": 107,
+      "n_now": 95
+    },
+    "100 m": {
+      "height_then": 175.67,
+      "height_now": 177.63,
+      "weight_then": 70.37,
+      "weight_now": 75.16,
+      "dh": 1.96,
+      "dw": 4.8,
+      "dw_margin": 1.42,
+      "n_then": 197,
+      "n_now": 222
+    },
+    "110 m hurdles": {
+      "height_then": 183.59,
+      "height_now": 186.64,
+      "weight_then": 75.59,
+      "weight_now": 80.37,
+      "dh": 3.05,
+      "dw": 4.78,
+      "dw_margin": 1.66,
+      "n_then": 105,
+      "n_now": 132
+    },
+    "20 km walk": {
+      "height_then": 177.05,
+      "height_now": 176.04,
+      "weight_then": 67.04,
+      "weight_now": 63.7,
+      "dh": -1.01,
+      "dw": -3.34,
+      "dw_margin": 1.57,
+      "n_then": 100,
+      "n_now": 179
+    },
+    "200 m": {
+      "height_then": 177.13,
+      "height_now": 181.01,
+      "weight_then": 70.07,
+      "weight_now": 75.6,
+      "dh": 3.88,
+      "dw": 5.53,
+      "dw_margin": 1.52,
+      "n_then": 167,
+      "n_now": 181
+    },
+    "Steeplechase": {
+      "height_then": 174.44,
+      "height_now": 177.22,
+      "weight_then": 63.6,
+      "weight_now": 63.1,
+      "dh": 2.79,
+      "dw": -0.51,
+      "dw_margin": 1.62,
+      "n_then": 101,
+      "n_now": 122
+    },
+    "400 m": {
+      "height_then": 178.6,
+      "height_now": 181.57,
+      "weight_then": 70.88,
+      "weight_now": 73.27,
+      "dh": 2.96,
+      "dw": 2.39,
+      "dw_margin": 1.52,
+      "n_then": 159,
+      "n_now": 152
+    },
+    "400 m hurdles": {
+      "height_then": 180.5,
+      "height_now": 183.85,
+      "weight_then": 72.14,
+      "weight_now": 75.32,
+      "dh": 3.34,
+      "dw": 3.18,
+      "dw_margin": 1.75,
+      "n_then": 103,
+      "n_now": 119
+    },
+    "5,000 m": {
+      "height_then": 174.32,
+      "height_now": 175.02,
+      "weight_then": 62.87,
+      "weight_now": 60.82,
+      "dh": 0.71,
+      "dw": -2.05,
+      "dw_margin": 1.45,
+      "n_then": 133,
+      "n_now": 121
+    },
+    "50 km walk": {
+      "height_then": 176.49,
+      "height_now": 177.46,
+      "weight_then": 66.93,
+      "weight_now": 65.04,
+      "dh": 0.98,
+      "dw": -1.89,
+      "dw_margin": 1.46,
+      "n_then": 109,
+      "n_now": 201
+    },
+    "800 m": {
+      "height_then": 178.39,
+      "height_now": 180.28,
+      "weight_then": 67.9,
+      "weight_now": 67.76,
+      "dh": 1.89,
+      "dw": -0.13,
+      "dw_margin": 1.3,
+      "n_then": 140,
+      "n_now": 164
+    },
+    "Decathlon": {
+      "height_then": 184.39,
+      "height_now": 189.34,
+      "weight_then": 83.27,
+      "weight_now": 86.17,
+      "dh": 4.95,
+      "dw": 2.9,
+      "dw_margin": 2.02,
+      "n_then": 85,
+      "n_now": 101
+    },
+    "Discus": {
+      "height_then": 189.37,
+      "height_now": 195.1,
+      "weight_then": 105.5,
+      "weight_now": 118.44,
+      "dh": 5.72,
+      "dw": 12.94,
+      "dw_margin": 3.6,
+      "n_then": 91,
+      "n_now": 112
+    },
+    "Hammer": {
+      "height_then": 183.73,
+      "height_now": 187.66,
+      "weight_then": 98.82,
+      "weight_now": 110.37,
+      "dh": 3.93,
+      "dw": 11.55,
+      "dw_margin": 2.87,
+      "n_then": 74,
+      "n_now": 105
+    },
+    "High jump": {
+      "height_then": 185.97,
+      "height_now": 192.19,
+      "weight_then": 77.98,
+      "weight_now": 76.25,
+      "dh": 6.23,
+      "dw": -1.73,
+      "dw_margin": 1.66,
+      "n_then": 97,
+      "n_now": 118
+    },
+    "Javelin": {
+      "height_then": 182.8,
+      "height_now": 188.15,
+      "weight_then": 85.96,
+      "weight_now": 95.13,
+      "dh": 5.35,
+      "dw": 9.16,
+      "dw_margin": 2.16,
+      "n_then": 79,
+      "n_now": 119
+    },
+    "Long jump": {
+      "height_then": 180.7,
+      "height_now": 184.44,
+      "weight_then": 72.38,
+      "weight_now": 76.65,
+      "dh": 3.74,
+      "dw": 4.27,
+      "dw_margin": 1.79,
+      "n_then": 115,
+      "n_now": 111
+    },
+    "Marathon": {
+      "height_then": 170.91,
+      "height_now": 172.89,
+      "weight_then": 60.02,
+      "weight_now": 59.88,
+      "dh": 1.98,
+      "dw": -0.15,
+      "dw_margin": 0.96,
+      "n_then": 207,
+      "n_now": 338
+    },
+    "Pole vault": {
+      "height_then": 180.79,
+      "height_now": 186.28,
+      "weight_then": 73.78,
+      "weight_now": 79.49,
+      "dh": 5.48,
+      "dw": 5.7,
+      "dw_margin": 1.76,
+      "n_then": 82,
+      "n_now": 101
+    },
+    "Shot put": {
+      "height_then": 189.46,
+      "height_now": 191.46,
+      "weight_then": 112.12,
+      "weight_now": 126.57,
+      "dh": 2.0,
+      "dw": 14.45,
+      "dw_margin": 4.11,
+      "n_then": 65,
+      "n_now": 117
+    },
+    "Triple jump": {
+      "height_then": 180.31,
+      "height_now": 185.58,
+      "weight_then": 72.83,
+      "weight_now": 77.56,
+      "dh": 5.27,
+      "dw": 4.73,
+      "dw_margin": 1.84,
+      "n_then": 106,
+      "n_now": 112
+    }
+  },
+  "women": {
+    "High Jump": {
+      "height_then": 174.01,
+      "height_now": 180.45,
+      "weight_then": 63.07,
+      "weight_now": 61.37,
+      "dh": 6.44,
+      "dw": -1.7,
+      "dw_margin": 1.83
+    },
+    "Shot Put": {
+      "height_then": 173.52,
+      "height_now": 178.44,
+      "weight_then": 82.0,
+      "weight_now": 98.19,
+      "dh": 4.92,
+      "dw": 16.19,
+      "dw_margin": 4.49
+    }
+  }
+}

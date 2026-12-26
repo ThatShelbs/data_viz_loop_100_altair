@@ -1,0 +1,54 @@
+{
+  "run_medals": 21,
+  "run_won_by_women": 21,
+  "run_riders": 374,
+  "run_men": 139,
+  "run_men_pct": 37,
+  "run_expected": 13.2,
+  "run_different_women": 11,
+  "run_medals_by_noc": {
+    "GER": 11,
+    "GBR": 5,
+    "NED": 4,
+    "ESP": 1
+  },
+  "run_one_in_by_lot": 23000.0,
+  "last_man_year": 1996,
+  "early_medals": 27,
+  "early_won": 8,
+  "early_expected": 11.4,
+  "low_1984": -3.4,
+  "by_discipline": {
+    "Dressage": {
+      "riders": 769,
+      "women": 449,
+      "medals": 57,
+      "won": 36,
+      "expected": 31.0
+    },
+    "Eventing": {
+      "riders": 910,
+      "women": 229,
+      "medals": 48,
+      "won": 13,
+      "expected": 11.6
+    },
+    "Jumping": {
+      "riders": 1150,
+      "women": 143,
+      "medals": 54,
+      "won": 5,
+      "expected": 6.0
+    }
+  },
+  "end_balance": {
+    "Dressage": 5.0,
+    "Eventing": 1.4,
+    "Jumping": -1.0
+  },
+  "women_pct_of_riders": {
+    "Dressage": 58.0,
+    "Eventing": 25.0,
+    "Jumping": 12.0
+  }
+}

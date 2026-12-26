@@ -1,0 +1,16 @@
+{
+  "round": 25,
+  "chart_type": "Podium glyph matrix",
+  "chart_family": "unit and pictorial",
+  "signature": "three-step podium pictograms (rect steps of three heights) in an event-by-Games grid; steps filled when won by the same nation, full colour = one nation swept the podium; blank where the event was not held; shaded columns = Games with a two-entry limit",
+  "insight_headline": "Olympic pool sweeps ended by rule: 34 when nations could enter three, none when limited to two",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "A rule that switched off in 1964 and on again in 1984 gives a natural before-and-after test, and drawing every podium lets the reader see it at a glance."},
+  "columns_used": ["id", "noc", "year", "season", "sex", "sport", "event", "medal"],
+  "marks_used": ["rect", "text"],
+  "rows_plotted": 1562,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

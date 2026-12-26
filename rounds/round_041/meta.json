@@ -1,0 +1,16 @@
+{
+  "round": 41,
+  "chart_type": "Beeswarm (packed dots on one shared axis)",
+  "chart_family": "distribution",
+  "signature": "points sized by area, packed without overlap along one zero-based percent axis; one dot per nation, x = share of its medals from sports added since 1964, two swarm bands (Asia, rest of world) with pooled-share lines; computed collision layout",
+  "insight_headline": "Asia won 34% of its Summer medals in sports added since 1964; the rest of the world, 10%",
+  "builds_on": [6],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It links the choice of sports to who wins and reads quickly, but round 3's split of selection from improvement is a deeper piece of analysis."},
+  "columns_used": ["id", "team", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["point", "rule", "rect", "text"],
+  "rows_plotted": 75,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

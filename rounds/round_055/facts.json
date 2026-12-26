@@ -1,0 +1,427 @@
+{
+  "sports": 17,
+  "teams": 49,
+  "medals": 9550,
+  "riding_over": [
+    "Australia",
+    "Austria",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "France",
+    "West Germany",
+    "Great Britain",
+    "Germany",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "New Zealand",
+    "Switzerland",
+    "Sweden",
+    "United States"
+  ],
+  "riding_over_n": 16,
+  "riding_over_and_lifting_over": 0,
+  "lifting_over": [
+    "Belarus",
+    "Bulgaria",
+    "China",
+    "Unified Team",
+    "Georgia",
+    "Greece",
+    "Hungary",
+    "Iran",
+    "Kazakhstan",
+    "South Korea",
+    "Poland",
+    "North Korea",
+    "Romania",
+    "Russia",
+    "Turkey",
+    "Ukraine",
+    "Soviet Union"
+  ],
+  "lifting_over_n": 17,
+  "chance_of_no_overlap": 0.00017952832218375028,
+  "pairs_with_no_shared_overperformer": [
+    [
+      "Cycling",
+      "Weightlifting"
+    ],
+    [
+      "Diving",
+      "Judo"
+    ],
+    [
+      "Equestrianism",
+      "Gymnastics"
+    ],
+    [
+      "Equestrianism",
+      "Weightlifting"
+    ]
+  ],
+  "riding_teams_medals": {
+    "Equestrianism": 240,
+    "Weightlifting": 47
+  },
+  "lifting_teams_medals": {
+    "Equestrianism": 19,
+    "Weightlifting": 344
+  },
+  "all_teams_medals": {
+    "Equestrianism": 263,
+    "Weightlifting": 431
+  },
+  "corr_riding_lifting": -0.62,
+  "corr_riding_sailing": 0.74,
+  "corr_riding_cycling": 0.7,
+  "corr_lifting_wrestling": 0.72,
+  "family_join": -0.15,
+  "riding_family": [
+    "Equestrianism",
+    "Sailing",
+    "Cycling",
+    "Swimming",
+    "Rowing",
+    "Canoeing",
+    "Diving",
+    "Archery",
+    "Athletics"
+  ],
+  "lifting_family": [
+    "Judo",
+    "Volleyball",
+    "Fencing",
+    "Shooting",
+    "Boxing",
+    "Gymnastics",
+    "Wrestling",
+    "Weightlifting"
+  ],
+  "same_families_complete_linkage": true,
+  "corr_riding_lifting_1960_1988": -0.58,
+  "corr_riding_lifting_1992_2016": -0.42,
+  "corr_riding_lifting_without_bloc": -0.26,
+  "corr_lifting_wrestling_without_bloc": 0.79,
+  "teams_without_bloc": 29,
+  "overlap_without_bloc": [
+    "West Germany",
+    "Germany",
+    "Mexico"
+  ],
+  "largest_gap_to_medal_table_in_any_games": 3,
+  "riding_won_and_expected": {
+    "Brazil": [
+      3,
+      2.9
+    ],
+    "United States": [
+      39,
+      37.5
+    ]
+  },
+  "join_correlations": [
+    0.74,
+    0.72,
+    0.64,
+    0.57,
+    0.48,
+    0.44,
+    0.38,
+    0.36,
+    0.31,
+    0.31,
+    0.25,
+    0.22,
+    0.14,
+    0.06,
+    -0.0,
+    -0.15
+  ],
+  "strongest_teams": {
+    "Equestrianism": [
+      "Switzerland",
+      "Germany",
+      "West Germany"
+    ],
+    "Sailing": [
+      "Denmark",
+      "New Zealand",
+      "Spain"
+    ],
+    "Cycling": [
+      "Netherlands",
+      "Switzerland",
+      "Denmark"
+    ],
+    "Swimming": [
+      "United States",
+      "Australia",
+      "East Germany"
+    ],
+    "Rowing": [
+      "New Zealand",
+      "Romania",
+      "East Germany"
+    ],
+    "Canoeing": [
+      "Hungary",
+      "Germany",
+      "Czechia"
+    ],
+    "Diving": [
+      "China",
+      "Mexico",
+      "United States"
+    ],
+    "Archery": [
+      "South Korea",
+      "Finland",
+      "Ukraine"
+    ],
+    "Athletics": [
+      "Kenya",
+      "Jamaica",
+      "Ethiopia"
+    ],
+    "Judo": [
+      "Japan",
+      "South Korea",
+      "Cuba"
+    ],
+    "Volleyball": [
+      "Brazil",
+      "Japan",
+      "Cuba"
+    ],
+    "Fencing": [
+      "Italy",
+      "France",
+      "Hungary"
+    ],
+    "Shooting": [
+      "China",
+      "Italy",
+      "Austria"
+    ],
+    "Boxing": [
+      "Cuba",
+      "Kazakhstan",
+      "Uzbekistan"
+    ],
+    "Gymnastics": [
+      "Japan",
+      "Romania",
+      "Soviet Union"
+    ],
+    "Wrestling": [
+      "Turkey",
+      "Iran",
+      "Bulgaria"
+    ],
+    "Weightlifting": [
+      "North Korea",
+      "Bulgaria",
+      "China"
+    ]
+  },
+  "ratio_to_share": {
+    "Australia": {
+      "Equestrianism": 1.17,
+      "Weightlifting": 0.18
+    },
+    "Austria": {
+      "Equestrianism": 2.02,
+      "Weightlifting": 0.0
+    },
+    "Azerbaijan": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.54
+    },
+    "Belgium": {
+      "Equestrianism": 1.48,
+      "Weightlifting": 0.45
+    },
+    "Belarus": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 3.28
+    },
+    "Brazil": {
+      "Equestrianism": 1.04,
+      "Weightlifting": 0.0
+    },
+    "Bulgaria": {
+      "Equestrianism": 0.18,
+      "Weightlifting": 3.85
+    },
+    "Canada": {
+      "Equestrianism": 1.15,
+      "Weightlifting": 0.23
+    },
+    "China": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 2.98
+    },
+    "Cuba": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.57
+    },
+    "Czechia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    },
+    "Denmark": {
+      "Equestrianism": 0.89,
+      "Weightlifting": 0.0
+    },
+    "Spain": {
+      "Equestrianism": 0.74,
+      "Weightlifting": 0.23
+    },
+    "Ethiopia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    },
+    "Unified Team": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 1.92
+    },
+    "Finland": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.9
+    },
+    "France": {
+      "Equestrianism": 1.58,
+      "Weightlifting": 0.13
+    },
+    "West Germany": {
+      "Equestrianism": 4.66,
+      "Weightlifting": 0.8
+    },
+    "Great Britain": {
+      "Equestrianism": 2.6,
+      "Weightlifting": 0.16
+    },
+    "East Germany": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.6
+    },
+    "Georgia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 2.77
+    },
+    "Germany": {
+      "Equestrianism": 3.49,
+      "Weightlifting": 0.46
+    },
+    "Greece": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 4.75
+    },
+    "Hungary": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 1.58
+    },
+    "Iran": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 6.33
+    },
+    "Italy": {
+      "Equestrianism": 1.13,
+      "Weightlifting": 0.19
+    },
+    "Jamaica": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    },
+    "Japan": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.93
+    },
+    "Kazakhstan": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 5.21
+    },
+    "Kenya": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    },
+    "South Korea": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 1.07
+    },
+    "Mexico": {
+      "Equestrianism": 2.48,
+      "Weightlifting": 0.5
+    },
+    "Netherlands": {
+      "Equestrianism": 3.55,
+      "Weightlifting": 0.0
+    },
+    "Norway": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.41
+    },
+    "New Zealand": {
+      "Equestrianism": 3.6,
+      "Weightlifting": 0.0
+    },
+    "Poland": {
+      "Equestrianism": 0.3,
+      "Weightlifting": 2.86
+    },
+    "North Korea": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 7.53
+    },
+    "Romania": {
+      "Equestrianism": 0.13,
+      "Weightlifting": 1.03
+    },
+    "South Africa": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    },
+    "Russia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 1.39
+    },
+    "Switzerland": {
+      "Equestrianism": 9.21,
+      "Weightlifting": 0.0
+    },
+    "Sweden": {
+      "Equestrianism": 1.99,
+      "Weightlifting": 0.17
+    },
+    "Czechoslovakia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.94
+    },
+    "Turkey": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 4.15
+    },
+    "Ukraine": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 1.44
+    },
+    "Soviet Union": {
+      "Equestrianism": 0.69,
+      "Weightlifting": 1.34
+    },
+    "United States": {
+      "Equestrianism": 1.04,
+      "Weightlifting": 0.24
+    },
+    "Uzbekistan": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.67
+    },
+    "Yugoslavia": {
+      "Equestrianism": 0.0,
+      "Weightlifting": 0.0
+    }
+  }
+}

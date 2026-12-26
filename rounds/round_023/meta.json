@@ -1,0 +1,16 @@
+{
+  "round": 23,
+  "chart_type": "Waterfall chart",
+  "chart_family": "change over time",
+  "signature": "floating rect columns + connector rules; x = sports in two ordered groups, each column starts where the last ended, bridging a start total to an end total on one zero-based gold-medal scale; era-to-era change",
+  "insight_headline": "Britain's Summer Olympic golds jumped from 21 to 95, and 72% of the rise came in sports done sitting down",
+  "builds_on": [11],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The finding is easier to retell than round 3's selection split, and the waterfall reads faster than round 1's 15-row grid, though its analysis is simpler than round 3's."},
+  "columns_used": ["year", "season", "sport", "event", "noc", "medal"],
+  "marks_used": ["rect", "rule", "text"],
+  "rows_plotted": 14,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

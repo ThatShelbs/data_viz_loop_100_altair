@@ -1,0 +1,94 @@
+{
+  "swimming": {
+    "us": {
+      "champions": 171,
+      "relay_only": 122,
+      "both": 38,
+      "individual_only": 11,
+      "relay_only_pct": 71
+    },
+    "others": {
+      "champions": 156,
+      "relay_only": 52,
+      "both": 15,
+      "individual_only": 89,
+      "relay_only_pct": 33
+    },
+    "relays": {
+      "held": 51,
+      "us_won": 37,
+      "us_won_pct": 73,
+      "champions_per_event": 6.7
+    },
+    "individual_events": {
+      "held": 238,
+      "us_won": 84,
+      "us_won_pct": 35,
+      "champions_per_event": 1.0
+    }
+  },
+  "track_and_field": {
+    "us": {
+      "champions": 139,
+      "relay_only": 80,
+      "both": 19,
+      "individual_only": 40,
+      "relay_only_pct": 58
+    },
+    "others": {
+      "champions": 303,
+      "relay_only": 53,
+      "both": 5,
+      "individual_only": 245,
+      "relay_only_pct": 17
+    },
+    "relays": {
+      "held": 36,
+      "us_won": 23,
+      "us_won_pct": 64,
+      "champions_per_event": 5.2
+    },
+    "individual_events": {
+      "held": 366,
+      "us_won": 76,
+      "us_won_pct": 21,
+      "champions_per_event": 1.0
+    }
+  },
+  "australia_swimming": {
+    "champions": 42,
+    "relay_only": 29,
+    "relay_only_pct": 69
+  },
+  "window": [
+    1984,
+    2016
+  ],
+  "longer_windows": {
+    "track_and_field_1964_2016": {
+      "us_relay_only_pct": 54,
+      "others_relay_only_pct": 19,
+      "champions_per_relay": 4.9
+    },
+    "swimming_1964_2016": {
+      "us_relay_only_pct": 71,
+      "others_relay_only_pct": 31,
+      "champions_per_relay": 6.7
+    },
+    "track_and_field_1896_2016": {
+      "us_relay_only_pct": 41,
+      "others_relay_only_pct": 17,
+      "champions_per_relay": 4.6
+    },
+    "swimming_1896_2016": {
+      "us_relay_only_pct": 68,
+      "others_relay_only_pct": 33,
+      "champions_per_relay": 6.4
+    }
+  },
+  "relay_only_with_earlier_individual_gold": 0,
+  "us_swimming_by_sex_pct": {
+    "F": 67,
+    "M": 75
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "round": 2,
+  "chart_type": "Crossing share lines with confidence bands",
+  "chart_family": "uncertainty and statistics",
+  "signature": "line + point + area band; one shared panel; x = height third within weight class, y = share of the sport's medals, two highlighted series over three context series with an even-share rule; competition-level bootstrap intervals",
+  "insight_headline": "In the same weight class, the tallest third won 50% of taekwondo medals but 29% of weightlifting medals",
+  "builds_on": [],
+  "best_prior_insight": null,
+  "best_prior_chart": null,
+  "claims_to_beat_them": {"value": false, "why": "No round had been accepted when this one started, so there was nothing to beat."},
+  "columns_used": ["height", "games", "year", "season", "sport", "event", "medal", "id"],
+  "marks_used": ["line", "point", "area", "rule", "text"],
+  "rows_plotted": 15,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

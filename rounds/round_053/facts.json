@@ -1,0 +1,259 @@
+{
+  "johns_1908": 86,
+  "women_1908": 44,
+  "men_1908": 1980,
+  "ratio_johns_to_women": 1.95,
+  "john_pct_of_men": 4.3,
+  "women_pct_of_athletes": 2.2,
+  "top_names_1908": {
+    "John": 86,
+    "William": 74,
+    "Charles": 69,
+    "George": 53,
+    "James": 38,
+    "Arthur": 37,
+    "Thomas": 37,
+    "Frederick": 32,
+    "Joseph": 31,
+    "Edward": 30
+  },
+  "women_by_sport_1908": {
+    "Archery": 25,
+    "Tennis": 10,
+    "Figure Skating": 7,
+    "Motorboating": 1,
+    "Sailing": 1
+  },
+  "johns_by_noc": {
+    "GBR": 54,
+    "USA": 16,
+    "CAN": 5,
+    "NOR": 3,
+    "SWE": 2,
+    "ANZ": 2,
+    "FIN": 2,
+    "NED": 1,
+    "RSA": 1
+  },
+  "johns_british": 54,
+  "women_british": 39,
+  "women_listed_only_as_mrs": [
+    "Mrs. C. Priestley Foster",
+    "Mrs. Norman Robertson"
+  ],
+  "men_listed_by_initial_1908": 60,
+  "karl_plus_carl_1912": 118,
+  "last_summer_games_with_a_name_above_women": 1912,
+  "by_games": {
+    "1896": {
+      "women": 0,
+      "men": 176,
+      "top_name": "Georgios",
+      "top_count": 12,
+      "names_above_women": 113
+    },
+    "1900": {
+      "women": 23,
+      "men": 1201,
+      "top_name": "Louis",
+      "top_count": 32,
+      "names_above_women": 4
+    },
+    "1904": {
+      "women": 6,
+      "men": 644,
+      "top_name": "John",
+      "top_count": 46,
+      "names_above_women": 20
+    },
+    "1908": {
+      "women": 44,
+      "men": 1980,
+      "top_name": "John",
+      "top_count": 86,
+      "names_above_women": 4
+    },
+    "1912": {
+      "women": 53,
+      "men": 2324,
+      "top_name": "Karl",
+      "top_count": 61,
+      "names_above_women": 2
+    },
+    "1920": {
+      "women": 77,
+      "men": 2588,
+      "top_name": "Charles",
+      "top_count": 49,
+      "names_above_women": 0
+    },
+    "1924": {
+      "women": 135,
+      "men": 2932,
+      "top_name": "John",
+      "top_count": 62,
+      "names_above_women": 0
+    },
+    "1928": {
+      "women": 274,
+      "men": 2603,
+      "top_name": "John",
+      "top_count": 43,
+      "names_above_women": 0
+    },
+    "1932": {
+      "women": 126,
+      "men": 1209,
+      "top_name": "John",
+      "top_count": 27,
+      "names_above_women": 0
+    },
+    "1936": {
+      "women": 330,
+      "men": 3629,
+      "top_name": "John",
+      "top_count": 65,
+      "names_above_women": 0
+    },
+    "1948": {
+      "women": 393,
+      "men": 3681,
+      "top_name": "John",
+      "top_count": 69,
+      "names_above_women": 0
+    },
+    "1952": {
+      "women": 521,
+      "men": 4411,
+      "top_name": "John",
+      "top_count": 78,
+      "names_above_women": 0
+    },
+    "1956": {
+      "women": 384,
+      "men": 2963,
+      "top_name": "John",
+      "top_count": 74,
+      "names_above_women": 0
+    },
+    "1960": {
+      "women": 613,
+      "men": 4739,
+      "top_name": "John",
+      "top_count": 83,
+      "names_above_women": 0
+    },
+    "1964": {
+      "women": 680,
+      "men": 4457,
+      "top_name": "John",
+      "top_count": 88,
+      "names_above_women": 0
+    },
+    "1968": {
+      "women": 783,
+      "men": 4775,
+      "top_name": "John",
+      "top_count": 94,
+      "names_above_women": 0
+    },
+    "1972": {
+      "women": 1060,
+      "men": 6054,
+      "top_name": "John",
+      "top_count": 103,
+      "names_above_women": 0
+    },
+    "1976": {
+      "women": 1260,
+      "men": 4813,
+      "top_name": "John",
+      "top_count": 72,
+      "names_above_women": 0
+    },
+    "1980": {
+      "women": 1123,
+      "men": 4136,
+      "top_name": "Jos",
+      "top_count": 47,
+      "names_above_women": 0
+    },
+    "1984": {
+      "women": 1569,
+      "men": 5229,
+      "top_name": "Peter",
+      "top_count": 72,
+      "names_above_women": 0
+    },
+    "1988": {
+      "women": 2203,
+      "men": 6251,
+      "top_name": "John",
+      "top_count": 74,
+      "names_above_women": 0
+    },
+    "1992": {
+      "women": 2723,
+      "men": 6663,
+      "top_name": "Jos",
+      "top_count": 93,
+      "names_above_women": 0
+    },
+    "1996": {
+      "women": 3517,
+      "men": 6822,
+      "top_name": "Michael",
+      "top_count": 75,
+      "names_above_women": 0
+    },
+    "2000": {
+      "women": 4068,
+      "men": 6579,
+      "top_name": "Michael",
+      "top_count": 73,
+      "names_above_women": 0
+    },
+    "2004": {
+      "women": 4300,
+      "men": 6257,
+      "top_name": "Michael",
+      "top_count": 55,
+      "names_above_women": 0
+    },
+    "2008": {
+      "women": 4609,
+      "men": 6290,
+      "top_name": "David",
+      "top_count": 60,
+      "names_above_women": 0
+    },
+    "2012": {
+      "women": 4654,
+      "men": 5863,
+      "top_name": "David",
+      "top_count": 56,
+      "names_above_women": 0
+    },
+    "2016": {
+      "women": 5034,
+      "men": 6145,
+      "top_name": "David",
+      "top_count": 55,
+      "names_above_women": 0
+    },
+    "2020": {
+      "women": 5421,
+      "men": 6111,
+      "top_name": "David",
+      "top_count": 45,
+      "names_above_women": 0
+    },
+    "2024": {
+      "women": 5211,
+      "men": 5625,
+      "top_name": "Mohamed",
+      "top_count": 40,
+      "names_above_women": 0
+    }
+  }
+}

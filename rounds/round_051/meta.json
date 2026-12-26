@@ -1,0 +1,16 @@
+{
+  "round": 51,
+  "chart_type": "Split violin plot (men left, women right)",
+  "chart_family": "distribution",
+  "signature": "mirrored half-density areas around a vertical spine, one pair per race distance, mean dots joined by a line; three side-by-side panels (foot, ice, water) on one zero-based kg axis; kernel density of body weight",
+  "insight_headline": "Male Olympic runners are 16 kg lighter at 10,000 m than at 100 m; speed skaters differ by 1 kg",
+  "builds_on": [2, 7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It overturns the common idea that endurance athletes are light, with a three-way comparison a reader sees at once, though round 3 remains the deeper decomposition."},
+  "columns_used": ["id", "sex", "height", "weight", "games", "year", "event"],
+  "marks_used": ["area", "line", "point", "text"],
+  "rows_plotted": 8721,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

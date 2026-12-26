@@ -1,0 +1,35 @@
+{
+  "round": 27,
+  "chart_type": "Circle packing (nation > athlete > medal)",
+  "chart_family": "hierarchy",
+  "signature": "nested enclosing circles on a computed packing; outer circle = nation, inner circle = its leading athlete, equal-size discs inside = medals, one enclosure per nation in ranked order",
+  "insight_headline": "One swimmer won 7 of Zimbabwe's 8 Olympic medals; seven other nations with 4+ owe one athlete half or more",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": true,
+    "why": "It is a surprising, instantly retellable fact about named people and nations, and the nested circles let a reader check it by counting; it explains less than round 3 does."
+  },
+  "columns_used": [
+    "id",
+    "name",
+    "sex",
+    "age",
+    "noc",
+    "games",
+    "year",
+    "sport",
+    "event",
+    "medal",
+    "team",
+    "total"
+  ],
+  "marks_used": [
+    "circle",
+    "text"
+  ],
+  "rows_plotted": 40,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

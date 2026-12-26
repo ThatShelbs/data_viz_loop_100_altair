@@ -1,0 +1,66 @@
+{
+  "raw": {
+    "events": 186,
+    "taller": 60,
+    "shorter": 11,
+    "unclear": 115,
+    "mean_gap_cm": 1.05
+  },
+  "adjusted": {
+    "events": 186,
+    "taller": 40,
+    "shorter": 17,
+    "unclear": 129,
+    "mean_gap_cm": 0.47
+  },
+  "lost_clear_taller": 21,
+  "gained_clear_taller": 1,
+  "gained_clear_taller_events": [
+    "Badminton Women's Singles"
+  ],
+  "shorter_events_by_sport_raw": {
+    "Gymnastics": 5,
+    "Weightlifting": 3,
+    "Wrestling": 3
+  },
+  "gained_clear_shorter": 7,
+  "lost_clear_shorter": 1,
+  "average_gap_removed_pct": 55,
+  "labelled_gap_raw_cm": {
+    "Men's 50 m freestyle": 9.3,
+    "Men's 100 m freestyle": 6.9,
+    "Men's 1,500 m freestyle": 5.5,
+    "Balance beam": -2.9,
+    "Flyweight lifting": -2.5
+  },
+  "labelled_gap_adjusted_cm": {
+    "Men's 50 m freestyle": 6.9,
+    "Men's 100 m freestyle": 5.0,
+    "Men's 1,500 m freestyle": 4.2,
+    "Balance beam": -3.3,
+    "Flyweight lifting": -3.9
+  },
+  "entries": 88370,
+  "medallist_entries": 7294,
+  "height_coverage_pct": 95.5,
+  "expected_by_chance_each_side": 4.7,
+  "national_height_vs_field_men_cm": {
+    "NED": 3.5,
+    "JPN": -4.4
+  },
+  "one_row_per_athlete_raw": {
+    "events": 167,
+    "taller": 58,
+    "shorter": 8,
+    "unclear": 101,
+    "mean_gap_cm": 1.17
+  },
+  "one_row_per_athlete_adjusted": {
+    "events": 167,
+    "taller": 30,
+    "shorter": 12,
+    "unclear": 125,
+    "mean_gap_cm": 0.49
+  },
+  "cutoff": 1.96
+}

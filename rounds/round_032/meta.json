@@ -1,0 +1,16 @@
+{
+  "round": 32,
+  "chart_type": "Bubble chart (labelled scatter with parity diagonal)",
+  "chart_family": "relationship",
+  "signature": "unconnected circles sized by area, one per sport; equal-scale plane, x = rate at which returning champions keep the title, y = rate at which a compatriot wins when the champion leaves; diagonal parity rule splits the plane; overall value as crosshair",
+  "insight_headline": "When an Olympic champion leaves, a compatriot wins the next title about as often (24%) as returning champions do (23%)",
+  "builds_on": [4],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It gives a surprising near-tie between a champion and the country behind them, then shows which sports break it, in one plane a reader can explore."},
+  "columns_used": ["id", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["circle", "line", "point", "text"],
+  "rows_plotted": 17,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

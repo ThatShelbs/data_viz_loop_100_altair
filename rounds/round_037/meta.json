@@ -1,0 +1,16 @@
+{
+  "round": 37,
+  "chart_type": "Forest plot (rates with confidence intervals)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "point + horizontal interval rule; one row per group on one shared zero-based percent axis with a dashed reference line, aligned count and value columns; rows = titles won in a row before defeat, then a subgroup block (USA, all others); x = share winning the title back next time, 95% Wilson interval",
+  "insight_headline": "After six or more straight Olympic titles, 48% of beaten nations won straight back, against 13% after a single title",
+  "builds_on": [4],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The finding is new, graded and checked against the obvious American explanation, but the long-streak groups are small and round 1 has more visual impact."},
+  "columns_used": ["noc", "year", "sport", "event", "medal"],
+  "marks_used": ["rule", "point", "text"],
+  "rows_plotted": 10,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

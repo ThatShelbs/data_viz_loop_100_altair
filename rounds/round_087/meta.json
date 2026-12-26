@@ -1,0 +1,16 @@
+{
+  "round": 87,
+  "chart_type": "Horizon chart (folded two-year bands, one strip per sport)",
+  "chart_family": "change over time",
+  "signature": "filled area bands folded onto one thin strip per sport; x = Summer Games 1960-2016, value = mean age minus the sport's own 1976-80 mean, cut into 2-year slices overlaid on a shared zero baseline, darker = further from zero, blue older, grey younger; strips sorted by change; aligned then/now columns",
+  "insight_headline": "By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older",
+  "builds_on": [3, 14],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It shows a shift across 23 sports at once and explains it with the kind of split round 3 used, though the folded strips take longer to learn than round 1's squares."},
+  "columns_used": ["id", "sex", "age", "year", "season", "sport"],
+  "marks_used": ["area", "rect", "rule", "text"],
+  "rows_plotted": 335,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

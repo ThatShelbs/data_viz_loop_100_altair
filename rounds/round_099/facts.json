@@ -1,0 +1,72 @@
+{
+  "athletes": 545,
+  "medal_rate_pct_by_games": [
+    25.3,
+    32.8,
+    37.8,
+    31.9,
+    22.0
+  ],
+  "real_bins": [
+    203,
+    105,
+    100,
+    68,
+    37,
+    32
+  ],
+  "chance_bins": [
+    90,
+    197,
+    170,
+    72,
+    15,
+    1
+  ],
+  "chance_bins_unrounded": [
+    90.25,
+    197.39,
+    169.7,
+    71.62,
+    14.83,
+    1.2
+  ],
+  "never_pct_real": 37.2,
+  "never_pct_chance": 16.6,
+  "luck_by_sport_never": 129.5,
+  "luck_by_sport_all_five": 6.9,
+  "never_by_sport": {
+    "Shooting": {
+      "never": 40,
+      "of": 71
+    },
+    "Athletics": {
+      "never": 22,
+      "of": 59
+    },
+    "Sailing": {
+      "never": 14,
+      "of": 38
+    },
+    "Equestrianism": {
+      "never": 8,
+      "of": 35
+    },
+    "Fencing": {
+      "never": 2,
+      "of": 33
+    },
+    "Canoeing": {
+      "never": 8,
+      "of": 27
+    },
+    "Rowing": {
+      "never": 1,
+      "of": 27
+    },
+    "Cross Country Skiing": {
+      "never": 10,
+      "of": 26
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "round": 66,
+  "chart_type": "Seat plan (overhead boat diagram with weight-scaled crew)",
+  "chart_family": "unit and pictorial",
+  "signature": "drawn hull outlines seen from above with oars, one boat per Games; nine circles in seat order along each hull, circle area = mean body weight in kg from 0 printed inside, cox highlighted at the stern; aligned totals beside each boat; within-crew rank means",
+  "insight_headline": "Olympic men's rowing eights weighed 120 kg more in 2016 than in 1960; the cox added just 1 kg",
+  "builds_on": [
+    7
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "The boat is quick to read and easy to share, but round 3's reversal is a deeper argument and round 1 carries more evidence per square inch."
+  },
+  "columns_used": [
+    "id",
+    "sex",
+    "height",
+    "weight",
+    "noc",
+    "year",
+    "season",
+    "sport",
+    "event"
+  ],
+  "marks_used": [
+    "rule",
+    "area",
+    "point",
+    "text"
+  ],
+  "rows_plotted": 27,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

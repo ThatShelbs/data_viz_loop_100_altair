@@ -1,0 +1,113 @@
+{
+  "small": {
+    "teams": 312,
+    "athletes": 1087,
+    "sprinters": 363,
+    "sprint_pct": 33.4,
+    "each_sprint_pct": {
+      "Men's 100 m": 10.9,
+      "Women's 100 m": 9.1,
+      "Men's 50 m freestyle": 7.2,
+      "Women's 50 m freestyle": 6.2
+    },
+    "events_entered": 162,
+    "medallists": 7,
+    "medallist_pct": 0.6,
+    "sprint_medallists": 0,
+    "teams_with_a_sprinter": 204,
+    "teams_only_sprinters": 13,
+    "sport_pct": {
+      "Athletics": 53.1,
+      "Swimming": 22.4,
+      "Judo": 5.8,
+      "Shooting": 4.0,
+      "Weightlifting": 4.0,
+      "Boxing": 1.7,
+      "Archery": 1.6,
+      "Taekwondo": 1.6,
+      "Wrestling": 1.3,
+      "Table Tennis": 0.9,
+      "Tennis": 0.6,
+      "Sailing": 0.6
+    }
+  },
+  "large": {
+    "teams": 153,
+    "athletes": 36910,
+    "sprinters": 542,
+    "sprint_pct": 1.5,
+    "each_sprint_pct": {
+      "Men's 100 m": 0.3,
+      "Women's 100 m": 0.3,
+      "Men's 50 m freestyle": 0.4,
+      "Women's 50 m freestyle": 0.4
+    },
+    "events_entered": 337,
+    "medallists": 7784,
+    "medallist_pct": 21.1,
+    "sprint_medallists": 31,
+    "teams_with_a_sprinter": 143,
+    "teams_only_sprinters": 0,
+    "sport_pct": {
+      "Athletics": 16.0,
+      "Swimming": 8.1,
+      "Rowing": 6.2,
+      "Cycling": 4.9,
+      "Hockey": 4.6,
+      "Volleyball": 4.2,
+      "Football": 4.1,
+      "Sailing": 3.6,
+      "Canoeing": 3.6,
+      "Gymnastics": 3.5,
+      "Shooting": 3.5,
+      "Handball": 3.3
+    }
+  },
+  "small_teams_by_games_pct": {
+    "1988": [
+      17.6,
+      51
+    ],
+    "1992": [
+      11.1,
+      90
+    ],
+    "1996": [
+      13.0,
+      184
+    ],
+    "2000": [
+      30.0,
+      240
+    ],
+    "2004": [
+      31.4,
+      245
+    ],
+    "2008": [
+      38.7,
+      235
+    ],
+    "2012": [
+      33.3,
+      198
+    ],
+    "2016": [
+      33.7,
+      169
+    ]
+  },
+  "cutoffs_pct": {
+    "up_to_3": 29.7,
+    "up_to_5": 33.4,
+    "up_to_8": 25.5,
+    "up_to_10": 23.0
+  },
+  "events_on_programme": {
+    "2000": 300,
+    "2004": 301,
+    "2008": 302,
+    "2012": 302,
+    "2016": 306
+  }
+}

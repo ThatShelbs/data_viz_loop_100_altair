@@ -1,0 +1,16 @@
+{
+  "round": 72,
+  "chart_type": "Covariance ellipse plot (one tilted body-size ellipse per sport)",
+  "chart_family": "distribution",
+  "signature": "tilted closed ellipses, one per sport, each drawn from the mean and covariance of its athletes to hold about the middle half, with a centre dot; two side-by-side panels (1960s, 2008-2016) on one plane, x = weight and y = height versus the average sport, both crossing at 0; average gap between sport centres",
+  "insight_headline": "The height gap between Olympic men's sports has grown 57% since the 1960s",
+  "builds_on": [7, 33],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The split between sports is clear at a glance and robust, but round 3's decomposition explains a cause, while this one only measures the divergence."},
+  "columns_used": ["id", "sex", "height", "weight", "games", "year", "season", "sport", "event"],
+  "marks_used": ["line", "point", "rule", "text"],
+  "rows_plotted": 2944,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

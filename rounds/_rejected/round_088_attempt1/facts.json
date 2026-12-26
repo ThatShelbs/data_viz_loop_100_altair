@@ -1,0 +1,129 @@
+{
+  "hit_rate_pct": {
+    "flag": 70.73,
+    "record": 61.92,
+    "height": 53.46,
+    "age": 51.3
+  },
+  "hit_rate_ci95": {
+    "flag": [
+      69.8,
+      71.6
+    ],
+    "record": [
+      61.0,
+      62.8
+    ],
+    "height": [
+      52.5,
+      54.5
+    ],
+    "age": [
+      50.4,
+      52.2
+    ]
+  },
+  "found_after_passing_20pct": {
+    "flag": 49.4,
+    "record": 38.9,
+    "height": 24.8,
+    "age": 19.9
+  },
+  "flag_hit_rate_first_timers_pct": 74.0,
+  "first_timer_medallists": 1971,
+  "level_pairs_pct": {
+    "flag": 12.8,
+    "record": 37.3,
+    "height": 6.0,
+    "age": 7.3
+  },
+  "hit_rate_by_games": {
+    "flag": {
+      "1996": 70.5,
+      "2000": 68.6,
+      "2004": 71.3,
+      "2008": 71.5,
+      "2012": 71.7,
+      "2016": 70.6
+    },
+    "record": {
+      "1996": 62.7,
+      "2000": 61.9,
+      "2004": 60.2,
+      "2008": 62.5,
+      "2012": 61.0,
+      "2016": 63.2
+    },
+    "height": {
+      "1996": 52.5,
+      "2000": 53.1,
+      "2004": 52.4,
+      "2008": 55.1,
+      "2012": 53.8,
+      "2016": 53.6
+    },
+    "age": {
+      "1996": 52.9,
+      "2000": 54.0,
+      "2004": 50.6,
+      "2008": 50.8,
+      "2012": 49.2,
+      "2016": 50.7
+    }
+  },
+  "sports_with_30_medals": 22,
+  "sports_flag_beats_record": 18,
+  "sport_hit_rate_flag": {
+    "Archery": 75.4,
+    "Athletics": 67.8,
+    "Badminton": 83.3,
+    "Boxing": 72.1,
+    "Canoeing": 66.0,
+    "Cycling": 66.7,
+    "Diving": 87.2,
+    "Equestrianism": 78.2,
+    "Fencing": 69.9,
+    "Gymnastics": 70.5,
+    "Judo": 74.4,
+    "Modern Pentathlon": 59.2,
+    "Rowing": 75.9,
+    "Sailing": 64.1,
+    "Shooting": 66.8,
+    "Swimming": 76.6,
+    "Table Tennis": 89.9,
+    "Taekwondo": 67.6,
+    "Tennis": 67.1,
+    "Triathlon": 57.1,
+    "Weightlifting": 73.1,
+    "Wrestling": 68.6
+  },
+  "sport_hit_rate_record": {
+    "Archery": 55.1,
+    "Athletics": 64.0,
+    "Badminton": 60.4,
+    "Boxing": 55.7,
+    "Canoeing": 68.0,
+    "Cycling": 64.0,
+    "Diving": 68.4,
+    "Equestrianism": 67.2,
+    "Fencing": 61.3,
+    "Gymnastics": 61.0,
+    "Judo": 59.0,
+    "Modern Pentathlon": 62.5,
+    "Rowing": 83.0,
+    "Sailing": 64.0,
+    "Shooting": 59.1,
+    "Swimming": 68.4,
+    "Table Tennis": 73.5,
+    "Taekwondo": 54.7,
+    "Tennis": 59.8,
+    "Triathlon": 60.9,
+    "Weightlifting": 58.6,
+    "Wrestling": 56.4
+  },
+  "events": 1309,
+  "entries": 49101,
+  "medals": 4170,
+  "height_known_pct": 96.8,
+  "age_known_pct": 100.0
+}

@@ -1,0 +1,16 @@
+{
+  "round": 91,
+  "chart_type": "Mileage-chart triangle (pyramid of area-filled diamonds)",
+  "chart_family": "table and matrix",
+  "signature": "two pyramids of tilted diamond cells standing on a line of race distances, one cell per pair of distances where their diagonals meet; inner diamond area = share of the smaller field that also raced the other distance (full cell = 100%); height = steps apart; block of sprint-to-distance pairs outlined; set overlaps",
+  "insight_headline": "Of 1,289 Olympic 400 m and 800 m runners in 1988-2016, only 17 raced both",
+  "builds_on": [17, 29],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "One number exposes a sharp divide that looks like a small step, and the empty block makes it visible at once; round 3 remains the deeper decomposition."},
+  "columns_used": ["id", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["point", "line", "text"],
+  "rows_plotted": 38,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

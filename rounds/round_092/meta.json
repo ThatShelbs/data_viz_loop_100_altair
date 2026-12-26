@@ -1,0 +1,16 @@
+{
+  "round": 92,
+  "chart_type": "Rarefaction curves (nations found as medals are drawn at random)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "rising saturating lines from zero ending at different lengths, one per Summer Games; x = medals handed out in random order, y = expected number of different nations holding one; vertical equal-medals cut line where curves are compared, gap split by bracket; hypergeometric expectation",
+  "insight_headline": "305 extra medals explain only 6 of the 40 nations added to the Summer Olympic medal table since 1988",
+  "builds_on": [10, 83],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It overturns the obvious explanation for a well-known trend and splits the whole rise into three parts on one plain chart, though round 1 is more striking at a glance."},
+  "columns_used": ["year", "season", "noc", "total"],
+  "marks_used": ["line", "rule", "point", "text"],
+  "rows_plotted": 1313,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

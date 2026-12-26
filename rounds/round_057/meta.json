@@ -1,0 +1,16 @@
+{
+  "round": 57,
+  "chart_type": "Back-to-back stem-and-leaf plot",
+  "chart_family": "distribution",
+  "signature": "text digits; shared central stem column of ages in two-year rows, one printed leaf digit per medal reading outward, riders to the left and all other sports to the right; aligned medal-rate table by age band beneath; raw values shown, no bars",
+  "insight_headline": "Riders won 45 of the 74 Olympic medals taken by athletes aged 50 and over, 1948-2016",
+  "builds_on": [13],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It is quicker to grasp and shows every raw value, but round 3 explains a mechanism more deeply and round 1 carries more data."},
+  "columns_used": ["id", "name", "age", "year", "sport", "event", "medal"],
+  "marks_used": ["text", "rect", "rule"],
+  "rows_plotted": 74,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

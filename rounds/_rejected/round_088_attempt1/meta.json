@@ -1,0 +1,16 @@
+{
+  "round": 88,
+  "chart_type": "ROC curve (how fast each clue finds the medallists)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "curved lines from corner to corner of a unit square; x = share of non-medallists passed, y = share of medallists found, both 0-100%, one curve per clue used to rank the entrants of an event, 45-degree coin-toss diagonal; aligned list of one-on-one hit rates beside it; within-event rank comparison",
+  "insight_headline": "The flag beats an athlete's own record at picking Olympic medallists: right 71% of the time, against 62%",
+  "builds_on": [3, 39, 52],
+  "best_prior_insight": 74,
+  "best_prior_chart": 12,
+  "claims_to_beat_them": {"value": true, "why": "It ranks what predicts an Olympic medal on one plain scale, with a coin toss as the zero-skill benchmark, and the winner is not the athlete's own past."},
+  "columns_used": ["id", "age", "height", "noc", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["line", "area", "rule", "point", "text"],
+  "rows_plotted": 408,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

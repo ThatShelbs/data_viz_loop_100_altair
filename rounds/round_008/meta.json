@@ -1,0 +1,16 @@
+{
+  "round": 8,
+  "chart_type": "Funnel plot (chance limits narrowing with sample size)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "points inside a narrowing two-sided area funnel; one dot per nation, x = medals won (square-root scale from 0), y = share of them that were gold, funnel = 95% binomial chance limits around the pooled gold share",
+  "insight_headline": "Only 5 of 88 nations turn Olympic medals into gold more often than chance predicts",
+  "builds_on": [],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It tests a number every medal table invites readers to compare and shows that luck accounts for it in 64 of 88 nations, in a form whose shape is the argument."},
+  "columns_used": ["medal_table.year", "medal_table.noc", "medal_table.gold", "medal_table.total", "noc.name", "olympics.games", "olympics.year", "olympics.noc", "olympics.sport", "olympics.event", "olympics.medal"],
+  "marks_used": ["area", "line", "point", "rule", "text"],
+  "rows_plotted": 88,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

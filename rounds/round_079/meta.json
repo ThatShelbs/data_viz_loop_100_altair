@@ -1,0 +1,16 @@
+{
+  "round": 79,
+  "chart_type": "Proportional pie chart trellis (pies sized by total)",
+  "chart_family": "part-to-whole",
+  "signature": "arc pie slices; 2 rows (all competitors, Europe only) by 5 Summer Games in time order; pie area = number of competitors on one scale, highlighted slice = artists, so slice area compares counts and angle compares shares; distinct-person counts",
+  "insight_headline": "At the 1932 Olympics, 31% of competitors were artists",
+  "builds_on": [9],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "The finding is more surprising than either and reads in seconds, and the second row shows what drove it, though round 3's analysis goes deeper."},
+  "columns_used": ["id", "noc", "year", "season", "sport", "continent"],
+  "marks_used": ["arc", "rect", "text"],
+  "rows_plotted": 10,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

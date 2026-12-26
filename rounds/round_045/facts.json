@@ -1,0 +1,323 @@
+{
+  "years": [
+    1948,
+    2016
+  ],
+  "min_medals": 50,
+  "medals": 12485,
+  "official_table_medals_incl_1948_art": 12534,
+  "world_pct": {
+    "measured": 59.3,
+    "opponent": 30.5,
+    "judged": 10.2
+  },
+  "world_pct_whole": {
+    "measured": 59,
+    "opponent": 31,
+    "judged": 10
+  },
+  "nations_shown": 46,
+  "nations_differing_p01": 37,
+  "jamaica": {
+    "n": 76,
+    "measured": 76,
+    "opponent": 0,
+    "judged": 0
+  },
+  "cuba": {
+    "n": 208,
+    "measured": 56,
+    "opponent": 152,
+    "judged": 0
+  },
+  "cuba_opponent_pct": 73.1,
+  "cuba_gold_opponent_pct": 81.9,
+  "cuba_boxing": 73,
+  "jamaica_athletics": 75,
+  "top_judged_pct": {
+    "Japan": 27.6,
+    "Switzerland": 27.3,
+    "China": 27.1,
+    "Romania": 23.6,
+    "Mexico": 23.0,
+    "Unified Team": 20.5
+  },
+  "nations": {
+    "United States": {
+      "n": 1692,
+      "measured_pct": 72.9,
+      "opponent_pct": 17.3,
+      "judged_pct": 9.8
+    },
+    "Soviet Union": {
+      "n": 1005,
+      "measured_pct": 51.6,
+      "opponent_pct": 28.0,
+      "judged_pct": 20.4
+    },
+    "China": {
+      "n": 542,
+      "measured_pct": 40.2,
+      "opponent_pct": 32.7,
+      "judged_pct": 27.1
+    },
+    "Germany": {
+      "n": 521,
+      "measured_pct": 68.1,
+      "opponent_pct": 21.3,
+      "judged_pct": 10.6
+    },
+    "Great Britain": {
+      "n": 495,
+      "measured_pct": 79.4,
+      "opponent_pct": 15.8,
+      "judged_pct": 4.8
+    },
+    "Australia": {
+      "n": 471,
+      "measured_pct": 88.1,
+      "opponent_pct": 9.1,
+      "judged_pct": 2.8
+    },
+    "Russia": {
+      "n": 452,
+      "measured_pct": 44.5,
+      "opponent_pct": 35.2,
+      "judged_pct": 20.4
+    },
+    "Italy": {
+      "n": 447,
+      "measured_pct": 54.6,
+      "opponent_pct": 40.3,
+      "judged_pct": 5.1
+    },
+    "France": {
+      "n": 431,
+      "measured_pct": 57.3,
+      "opponent_pct": 39.4,
+      "judged_pct": 3.2
+    },
+    "Hungary": {
+      "n": 409,
+      "measured_pct": 54.8,
+      "opponent_pct": 37.2,
+      "judged_pct": 8.1
+    },
+    "East Germany": {
+      "n": 409,
+      "measured_pct": 80.2,
+      "opponent_pct": 9.3,
+      "judged_pct": 10.5
+    },
+    "Japan": {
+      "n": 391,
+      "measured_pct": 25.1,
+      "opponent_pct": 47.3,
+      "judged_pct": 27.6
+    },
+    "Romania": {
+      "n": 301,
+      "measured_pct": 47.8,
+      "opponent_pct": 28.6,
+      "judged_pct": 23.6
+    },
+    "South Korea": {
+      "n": 263,
+      "measured_pct": 28.1,
+      "opponent_pct": 68.4,
+      "judged_pct": 3.4
+    },
+    "Poland": {
+      "n": 262,
+      "measured_pct": 58.8,
+      "opponent_pct": 39.7,
+      "judged_pct": 1.5
+    },
+    "Sweden": {
+      "n": 242,
+      "measured_pct": 64.5,
+      "opponent_pct": 29.3,
+      "judged_pct": 6.2
+    },
+    "Bulgaria": {
+      "n": 217,
+      "measured_pct": 48.4,
+      "opponent_pct": 44.7,
+      "judged_pct": 6.9
+    },
+    "Canada": {
+      "n": 217,
+      "measured_pct": 71.0,
+      "opponent_pct": 14.7,
+      "judged_pct": 14.3
+    },
+    "Netherlands": {
+      "n": 212,
+      "measured_pct": 69.8,
+      "opponent_pct": 24.1,
+      "judged_pct": 6.1
+    },
+    "Cuba": {
+      "n": 208,
+      "measured_pct": 26.9,
+      "opponent_pct": 73.1,
+      "judged_pct": 0.0
+    },
+    "West Germany": {
+      "n": 204,
+      "measured_pct": 69.1,
+      "opponent_pct": 23.5,
+      "judged_pct": 7.4
+    },
+    "Spain": {
+      "n": 143,
+      "measured_pct": 55.2,
+      "opponent_pct": 35.7,
+      "judged_pct": 9.1
+    },
+    "Finland": {
+      "n": 130,
+      "measured_pct": 63.1,
+      "opponent_pct": 26.9,
+      "judged_pct": 10.0
+    },
+    "Ukraine": {
+      "n": 126,
+      "measured_pct": 52.4,
+      "opponent_pct": 31.0,
+      "judged_pct": 16.7
+    },
+    "Denmark": {
+      "n": 126,
+      "measured_pct": 78.6,
+      "opponent_pct": 17.5,
+      "judged_pct": 4.0
+    },
+    "Brazil": {
+      "n": 125,
+      "measured_pct": 44.8,
+      "opponent_pct": 52.0,
+      "judged_pct": 3.2
+    },
+    "New Zealand": {
+      "n": 112,
+      "measured_pct": 96.4,
+      "opponent_pct": 3.6,
+      "judged_pct": 0.0
+    },
+    "Unified Team": {
+      "n": 112,
+      "measured_pct": 49.1,
+      "opponent_pct": 30.4,
+      "judged_pct": 20.5
+    },
+    "Czechoslovakia": {
+      "n": 110,
+      "measured_pct": 57.3,
+      "opponent_pct": 23.6,
+      "judged_pct": 19.1
+    },
+    "Switzerland": {
+      "n": 110,
+      "measured_pct": 53.6,
+      "opponent_pct": 19.1,
+      "judged_pct": 27.3
+    },
+    "Kenya": {
+      "n": 100,
+      "measured_pct": 93.0,
+      "opponent_pct": 7.0,
+      "judged_pct": 0.0
+    },
+    "Turkey": {
+      "n": 93,
+      "measured_pct": 19.4,
+      "opponent_pct": 80.6,
+      "judged_pct": 0.0
+    },
+    "Belarus": {
+      "n": 84,
+      "measured_pct": 66.7,
+      "opponent_pct": 20.2,
+      "judged_pct": 13.1
+    },
+    "Norway": {
+      "n": 79,
+      "measured_pct": 81.0,
+      "opponent_pct": 19.0,
+      "judged_pct": 0.0
+    },
+    "Jamaica": {
+      "n": 76,
+      "measured_pct": 100.0,
+      "opponent_pct": 0.0,
+      "judged_pct": 0.0
+    },
+    "Yugoslavia": {
+      "n": 75,
+      "measured_pct": 22.7,
+      "opponent_pct": 73.3,
+      "judged_pct": 4.0
+    },
+    "Kazakhstan": {
+      "n": 70,
+      "measured_pct": 38.6,
+      "opponent_pct": 61.4,
+      "judged_pct": 0.0
+    },
+    "Iran": {
+      "n": 68,
+      "measured_pct": 27.9,
+      "opponent_pct": 72.1,
+      "judged_pct": 0.0
+    },
+    "Belgium": {
+      "n": 65,
+      "measured_pct": 72.3,
+      "opponent_pct": 27.7,
+      "judged_pct": 0.0
+    },
+    "Greece": {
+      "n": 62,
+      "measured_pct": 64.5,
+      "opponent_pct": 25.8,
+      "judged_pct": 9.7
+    },
+    "Mexico": {
+      "n": 61,
+      "measured_pct": 42.6,
+      "opponent_pct": 34.4,
+      "judged_pct": 23.0
+    },
+    "South Africa": {
+      "n": 56,
+      "measured_pct": 75.0,
+      "opponent_pct": 25.0,
+      "judged_pct": 0.0
+    },
+    "Czechia": {
+      "n": 54,
+      "measured_pct": 85.2,
+      "opponent_pct": 14.8,
+      "judged_pct": 0.0
+    },
+    "North Korea": {
+      "n": 54,
+      "measured_pct": 37.0,
+      "opponent_pct": 57.4,
+      "judged_pct": 5.6
+    },
+    "Ethiopia": {
+      "n": 53,
+      "measured_pct": 100.0,
+      "opponent_pct": 0.0,
+      "judged_pct": 0.0
+    },
+    "Argentina": {
+      "n": 50,
+      "measured_pct": 44.0,
+      "opponent_pct": 56.0,
+      "judged_pct": 0.0
+    }
+  }
+}

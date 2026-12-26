@@ -1,0 +1,279 @@
+{
+  "games_total": 55,
+  "games_changed": 10,
+  "games_unchanged": 45,
+  "changed_summer": 4,
+  "changed_winter": 6,
+  "unchanged_with_a_tie_at_a_corner": [
+    "1924 Winter",
+    "1948 Winter",
+    "1952 Winter",
+    "2018 Winter",
+    "2024 Summer"
+  ],
+  "changed_where_3_2_1_overtakes_gold_leader": 7,
+  "beijing_silver_pct_below_which_china_leads": 50,
+  "beijing_silver_pct_above_which_usa_leads": 71,
+  "by_games": {
+    "Athens 1896": {
+      "season": "Summer",
+      "most_golds": [
+        "United States",
+        11,
+        7,
+        2
+      ],
+      "overtakes": [
+        "Greece",
+        10,
+        18,
+        19
+      ],
+      "overtaker_share_of_schemes_pct": 99.7,
+      "tie_line": {
+        "gold_gap": 1,
+        "silver_gap": 11,
+        "bronze_gap": 17
+      },
+      "leader_by_points": {
+        "3-2-1": "Greece",
+        "5-3-1": "Greece",
+        "4-2-1": "Greece"
+      }
+    },
+    "Stockholm 1912": {
+      "season": "Summer",
+      "most_golds": [
+        "United States",
+        25,
+        19,
+        19
+      ],
+      "overtakes": [
+        "Sweden",
+        23,
+        25,
+        17
+      ],
+      "overtaker_share_of_schemes_pct": 83.3,
+      "tie_line": {
+        "gold_gap": 2,
+        "silver_gap": 6,
+        "bronze_gap": -2
+      },
+      "leader_by_points": {
+        "3-2-1": "Sweden",
+        "5-3-1": "Sweden",
+        "4-2-1": "Sweden"
+      }
+    },
+    "Tokyo 1964": {
+      "season": "Summer",
+      "most_golds": [
+        "United States",
+        36,
+        26,
+        28
+      ],
+      "overtakes": [
+        "Soviet Union",
+        30,
+        31,
+        35
+      ],
+      "overtaker_share_of_schemes_pct": 42.9,
+      "tie_line": {
+        "gold_gap": 6,
+        "silver_gap": 5,
+        "bronze_gap": 7
+      },
+      "leader_by_points": {
+        "3-2-1": "United States",
+        "5-3-1": "United States",
+        "4-2-1": "United States"
+      }
+    },
+    "Lake Placid 1980": {
+      "season": "Winter",
+      "most_golds": [
+        "Soviet Union",
+        10,
+        6,
+        6
+      ],
+      "overtakes": [
+        "East Germany",
+        9,
+        7,
+        7
+      ],
+      "overtaker_share_of_schemes_pct": 50.0,
+      "tie_line": {
+        "gold_gap": 1,
+        "silver_gap": 1,
+        "bronze_gap": 1
+      },
+      "leader_by_points": {
+        "3-2-1": "East Germany and Soviet Union",
+        "5-3-1": "Soviet Union",
+        "4-2-1": "Soviet Union"
+      }
+    },
+    "Sarajevo 1984": {
+      "season": "Winter",
+      "most_golds": [
+        "East Germany",
+        9,
+        9,
+        6
+      ],
+      "overtakes": [
+        "Soviet Union",
+        6,
+        10,
+        9
+      ],
+      "overtaker_share_of_schemes_pct": 8.3,
+      "tie_line": {
+        "gold_gap": 3,
+        "silver_gap": 1,
+        "bronze_gap": 3
+      },
+      "leader_by_points": {
+        "3-2-1": "East Germany",
+        "5-3-1": "East Germany",
+        "4-2-1": "East Germany"
+      }
+    },
+    "Lillehammer 1994": {
+      "season": "Winter",
+      "most_golds": [
+        "Russia",
+        11,
+        8,
+        4
+      ],
+      "overtakes": [
+        "Norway",
+        10,
+        11,
+        5
+      ],
+      "overtaker_share_of_schemes_pct": 91.7,
+      "tie_line": {
+        "gold_gap": 1,
+        "silver_gap": 3,
+        "bronze_gap": 1
+      },
+      "leader_by_points": {
+        "3-2-1": "Norway",
+        "5-3-1": "Norway",
+        "4-2-1": "Norway"
+      }
+    },
+    "Salt Lake City 2002": {
+      "season": "Winter",
+      "most_golds": [
+        "Norway",
+        13,
+        5,
+        7
+      ],
+      "overtakes": [
+        "Germany",
+        12,
+        16,
+        8
+      ],
+      "overtaker_share_of_schemes_pct": 99.2,
+      "tie_line": {
+        "gold_gap": 1,
+        "silver_gap": 11,
+        "bronze_gap": 1
+      },
+      "leader_by_points": {
+        "3-2-1": "Germany",
+        "5-3-1": "Germany",
+        "4-2-1": "Germany"
+      }
+    },
+    "Beijing 2008": {
+      "season": "Summer",
+      "most_golds": [
+        "China",
+        48,
+        22,
+        30
+      ],
+      "overtakes": [
+        "United States",
+        36,
+        39,
+        37
+      ],
+      "overtaker_share_of_schemes_pct": 64.7,
+      "tie_line": {
+        "gold_gap": 12,
+        "silver_gap": 17,
+        "bronze_gap": 7
+      },
+      "leader_by_points": {
+        "3-2-1": "United States",
+        "5-3-1": "China",
+        "4-2-1": "China"
+      }
+    },
+    "Vancouver 2010": {
+      "season": "Winter",
+      "most_golds": [
+        "Canada",
+        14,
+        7,
+        5
+      ],
+      "overtakes": [
+        "United States",
+        9,
+        15,
+        13
+      ],
+      "overtaker_share_of_schemes_pct": 80.5,
+      "tie_line": {
+        "gold_gap": 5,
+        "silver_gap": 8,
+        "bronze_gap": 8
+      },
+      "leader_by_points": {
+        "3-2-1": "United States",
+        "5-3-1": "United States",
+        "4-2-1": "United States"
+      }
+    },
+    "Sochi 2014": {
+      "season": "Winter",
+      "most_golds": [
+        "Norway",
+        11,
+        6,
+        10
+      ],
+      "overtakes": [
+        "Russia",
+        10,
+        10,
+        9
+      ],
+      "overtaker_share_of_schemes_pct": 91.7,
+      "tie_line": {
+        "gold_gap": 1,
+        "silver_gap": 4,
+        "bronze_gap": -1
+      },
+      "leader_by_points": {
+        "3-2-1": "Russia",
+        "5-3-1": "Russia",
+        "4-2-1": "Russia"
+      }
+    }
+  }
+}

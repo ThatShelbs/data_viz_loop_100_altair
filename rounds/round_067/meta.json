@@ -1,0 +1,19 @@
+{
+  "round": 67,
+  "chart_type": "Percentile fan chart (nested quantile bands over time)",
+  "chart_family": "change over time",
+  "signature": "nested area bands (10th-90th, 25th-75th percentile) around a median line; two side-by-side panels on one zero-based kg axis; x = Summer Games 1972-2016, y = body weight, rule segments mark the class limit where one exists; aligned row of band widths beneath; per-Games quantiles",
+  "insight_headline": "Olympic wrestling limited its heaviest class to 120 kg; in 2004, 31 of 40 men were listed at exactly that",
+  "builds_on": [2, 7],
+  "best_prior_insight": 3,
+  "best_prior_chart": 44,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "The squeeze is quick to see and has an unlimited sport as a comparison, but round 3's decomposition is more rigorous and round 44 is more striking."
+  },
+  "columns_used": ["id", "year", "season", "event", "weight"],
+  "marks_used": ["area", "line", "rule", "text"],
+  "rows_plotted": 24,
+  "custom_layout": false,
+  "non_zero_axes": [{"field": "year", "reason": "time"}]
+}

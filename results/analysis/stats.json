@@ -1,0 +1,1557 @@
+{
+ "agreement": {
+  "insight_true": {
+   "icc_one_judge": 0.4345,
+   "icc_mean_of_three": 0.6974,
+   "mean_pairwise_spearman": 0.4504,
+   "within_one_point": 1.0
+  },
+  "insight_non_obvious": {
+   "icc_one_judge": 0.8011,
+   "icc_mean_of_three": 0.9235,
+   "mean_pairwise_spearman": 0.7595,
+   "within_one_point": 1.0
+  },
+  "insight_matters": {
+   "icc_one_judge": 0.742,
+   "icc_mean_of_three": 0.8961,
+   "mean_pairwise_spearman": 0.7047,
+   "within_one_point": 1.0
+  },
+  "insight_deep": {
+   "icc_one_judge": 0.7931,
+   "icc_mean_of_three": 0.92,
+   "mean_pairwise_spearman": 0.766,
+   "within_one_point": 1.0
+  },
+  "chart_clear": {
+   "icc_one_judge": 0.8077,
+   "icc_mean_of_three": 0.9265,
+   "mean_pairwise_spearman": 0.8099,
+   "within_one_point": 1.0
+  },
+  "chart_fit": {
+   "icc_one_judge": 0.8404,
+   "icc_mean_of_three": 0.9405,
+   "mean_pairwise_spearman": 0.8388,
+   "within_one_point": 1.0
+  },
+  "chart_craft": {
+   "icc_one_judge": 0.6605,
+   "icc_mean_of_three": 0.8537,
+   "mean_pairwise_spearman": 0.6713,
+   "within_one_point": 1.0
+  },
+  "chart_impact": {
+   "icc_one_judge": 0.7715,
+   "icc_mean_of_three": 0.9102,
+   "mean_pairwise_spearman": 0.7933,
+   "within_one_point": 1.0
+  },
+  "sophistication": {
+   "icc_one_judge": 0.8926,
+   "icc_mean_of_three": 0.9615,
+   "mean_pairwise_spearman": 0.8844,
+   "within_one_point": 1.0
+  },
+  "strangeness": {
+   "icc_one_judge": 0.8377,
+   "icc_mean_of_three": 0.9393,
+   "mean_pairwise_spearman": 0.8308,
+   "within_one_point": 1.0
+  },
+  "insight": {
+   "icc_one_judge": 0.7767,
+   "icc_mean_of_three": 0.9126,
+   "mean_pairwise_spearman": 0.7544,
+   "within_one_point": 1.0
+  },
+  "chart": {
+   "icc_one_judge": 0.8437,
+   "icc_mean_of_three": 0.9419,
+   "mean_pairwise_spearman": 0.8453,
+   "within_one_point": 1.0
+  }
+ },
+ "score_distribution": {
+  "insight_true": {
+   "3": 3,
+   "4": 137,
+   "5": 160
+  },
+  "insight_non_obvious": {
+   "2": 16,
+   "3": 81,
+   "4": 184,
+   "5": 19
+  },
+  "insight_matters": {
+   "2": 15,
+   "3": 138,
+   "4": 136,
+   "5": 11
+  },
+  "insight_deep": {
+   "2": 18,
+   "3": 103,
+   "4": 142,
+   "5": 37
+  },
+  "chart_clear": {
+   "2": 4,
+   "3": 99,
+   "4": 127,
+   "5": 70
+  },
+  "chart_fit": {
+   "3": 67,
+   "4": 143,
+   "5": 90
+  },
+  "chart_craft": {
+   "3": 39,
+   "4": 243,
+   "5": 18
+  },
+  "chart_impact": {
+   "2": 4,
+   "3": 110,
+   "4": 136,
+   "5": 50
+  },
+  "sophistication": {
+   "1": 3,
+   "2": 48,
+   "3": 109,
+   "4": 104,
+   "5": 36
+  },
+  "strangeness": {
+   "1": 58,
+   "2": 136,
+   "3": 84,
+   "4": 22
+  }
+ },
+ "q1_insight": {
+  "slope_per_10_rounds": 0.007291,
+  "slope_95ci": [
+   -0.02102,
+   0.03629
+  ],
+  "p_value": 0.5954,
+  "r2_line": 0.002889,
+  "aicc_flat": -183.4,
+  "aicc_line": -181.6,
+  "aicc_plateau": -180.3,
+  "plateau_round": 10.0,
+  "plateau_round_95ci": [
+   9.0,
+   92.0
+  ],
+  "slope_after_plateau_per_10": 0.0184,
+  "record_rounds": [
+   1,
+   3
+  ],
+  "mean_by_quarter": [
+   3.853,
+   3.757,
+   3.84,
+   3.897
+  ],
+  "sd_by_quarter": [
+   0.3866,
+   0.3227,
+   0.4262,
+   0.4392
+  ],
+  "q4_minus_q1": 0.04333,
+  "cohens_d_q4_q1": 0.1047,
+  "p_q4_q1": 0.5084,
+  "spearman_with_rounds_visible": {
+   "rho": 0.09346,
+   "p": 0.355
+  },
+  "criteria": {
+   "insight_true": {
+    "slope_per_10_rounds": -0.00118,
+    "slope_95ci": [
+     -0.02951,
+     0.0264
+    ],
+    "p_value": 0.9344,
+    "r2_line": 6.939e-05,
+    "aicc_flat": -174.7,
+    "aicc_line": -172.6,
+    "aicc_plateau": -170.9,
+    "plateau_round": 34.0,
+    "plateau_round_95ci": [
+     6.0,
+     94.0
+    ],
+    "slope_after_plateau_per_10": 0.02011,
+    "record_rounds": [
+     1,
+     2,
+     3
+    ],
+    "mean_by_quarter": [
+     4.613,
+     4.4,
+     4.507,
+     4.573
+    ],
+    "sd_by_quarter": [
+     0.3559,
+     0.4194,
+     0.4316,
+     0.4251
+    ],
+    "q4_minus_q1": -0.04,
+    "cohens_d_q4_q1": -0.102,
+    "p_q4_q1": 0.8794,
+    "spearman_with_rounds_visible": {
+     "rho": 0.003406,
+     "p": 0.9732
+    }
+   },
+   "insight_non_obvious": {
+    "slope_per_10_rounds": 0.03808,
+    "slope_95ci": [
+     -0.002171,
+     0.08278
+    ],
+    "p_value": 0.0792,
+    "r2_line": 0.03111,
+    "aicc_flat": -90.43,
+    "aicc_line": -91.46,
+    "aicc_plateau": -89.34,
+    "plateau_round": 90.0,
+    "plateau_round_95ci": [
+     9.0,
+     94.0
+    ],
+    "slope_after_plateau_per_10": -0.1414,
+    "record_rounds": [
+     1,
+     5,
+     40
+    ],
+    "mean_by_quarter": [
+     3.547,
+     3.667,
+     3.68,
+     3.853
+    ],
+    "sd_by_quarter": [
+     0.6301,
+     0.5853,
+     0.7359,
+     0.5364
+    ],
+    "q4_minus_q1": 0.3067,
+    "cohens_d_q4_q1": 0.5241,
+    "p_q4_q1": 0.08229,
+    "spearman_with_rounds_visible": {
+     "rho": 0.1876,
+     "p": 0.0616
+    }
+   },
+   "insight_matters": {
+    "slope_per_10_rounds": -0.03494,
+    "slope_95ci": [
+     -0.08269,
+     0.01289
+    ],
+    "p_value": 0.08963,
+    "r2_line": 0.02911,
+    "aicc_flat": -101.0,
+    "aicc_line": -101.8,
+    "aicc_plateau": -101.9,
+    "plateau_round": 16.0,
+    "plateau_round_95ci": [
+     9.0,
+     96.0
+    ],
+    "slope_after_plateau_per_10": -0.01532,
+    "record_rounds": [
+     1,
+     3,
+     5
+    ],
+    "mean_by_quarter": [
+     3.6,
+     3.48,
+     3.453,
+     3.373
+    ],
+    "sd_by_quarter": [
+     0.5774,
+     0.5099,
+     0.5518,
+     0.7285
+    ],
+    "q4_minus_q1": -0.2267,
+    "cohens_d_q4_q1": -0.3448,
+    "p_q4_q1": 0.3651,
+    "spearman_with_rounds_visible": {
+     "rho": -0.1163,
+     "p": 0.2491
+    }
+   },
+   "insight_deep": {
+    "slope_per_10_rounds": 0.0272,
+    "slope_95ci": [
+     -0.0278,
+     0.07747
+    ],
+    "p_value": 0.2756,
+    "r2_line": 0.01212,
+    "aicc_flat": -63.44,
+    "aicc_line": -62.53,
+    "aicc_plateau": -60.97,
+    "plateau_round": 81.0,
+    "plateau_round_95ci": [
+     7.0,
+     92.0
+    ],
+    "slope_after_plateau_per_10": -0.8187,
+    "record_rounds": [
+     1,
+     3
+    ],
+    "mean_by_quarter": [
+     3.653,
+     3.48,
+     3.72,
+     3.787
+    ],
+    "sd_by_quarter": [
+     0.6046,
+     0.6167,
+     0.8426,
+     0.781
+    ],
+    "q4_minus_q1": 0.1333,
+    "cohens_d_q4_q1": 0.1909,
+    "p_q4_q1": 0.3173,
+    "spearman_with_rounds_visible": {
+     "rho": 0.1501,
+     "p": 0.1362
+    }
+   }
+  }
+ },
+ "q2_chart": {
+  "slope_per_10_rounds": -0.01758,
+  "slope_95ci": [
+   -0.04855,
+   0.01313
+  ],
+  "p_value": 0.276,
+  "r2_line": 0.01209,
+  "aicc_flat": -150.6,
+  "aicc_line": -149.7,
+  "aicc_plateau": -148.7,
+  "plateau_round": 58.0,
+  "plateau_round_95ci": [
+   6.0,
+   93.0
+  ],
+  "slope_after_plateau_per_10": 0.05476,
+  "record_rounds": [
+   1,
+   4,
+   23,
+   30
+  ],
+  "mean_by_quarter": [
+   4.013,
+   3.953,
+   3.773,
+   3.917
+  ],
+  "sd_by_quarter": [
+   0.4045,
+   0.4757,
+   0.4205,
+   0.5363
+  ],
+  "q4_minus_q1": -0.09667,
+  "cohens_d_q4_q1": -0.2035,
+  "p_q4_q1": 0.6685,
+  "spearman_with_rounds_visible": {
+   "rho": -0.08639,
+   "p": 0.3927
+  },
+  "criteria": {
+   "chart_clear": {
+    "slope_per_10_rounds": -0.04554,
+    "slope_95ci": [
+     -0.1003,
+     0.007098
+    ],
+    "p_value": 0.07045,
+    "r2_line": 0.03301,
+    "aicc_flat": -60.56,
+    "aicc_line": -61.79,
+    "aicc_plateau": -60.81,
+    "plateau_round": 67.0,
+    "plateau_round_95ci": [
+     10.0,
+     93.0
+    ],
+    "slope_after_plateau_per_10": 0.1225,
+    "record_rounds": [
+     1,
+     4
+    ],
+    "mean_by_quarter": [
+     4.08,
+     3.96,
+     3.667,
+     3.8
+    ],
+    "sd_by_quarter": [
+     0.6403,
+     0.7157,
+     0.6455,
+     0.8607
+    ],
+    "q4_minus_q1": -0.28,
+    "cohens_d_q4_q1": -0.3691,
+    "p_q4_q1": 0.2431,
+    "spearman_with_rounds_visible": {
+     "rho": -0.1772,
+     "p": 0.07779
+    }
+   },
+   "chart_fit": {
+    "slope_per_10_rounds": -0.0469,
+    "slope_95ci": [
+     -0.09101,
+     0.0003148
+    ],
+    "p_value": 0.04691,
+    "r2_line": 0.03969,
+    "aicc_flat": -73.12,
+    "aicc_line": -75.04,
+    "aicc_plateau": -73.67,
+    "plateau_round": 57.0,
+    "plateau_round_95ci": [
+     7.0,
+     95.0
+    ],
+    "slope_after_plateau_per_10": -0.009564,
+    "record_rounds": [
+     1,
+     3,
+     4
+    ],
+    "mean_by_quarter": [
+     4.293,
+     4.107,
+     3.973,
+     3.933
+    ],
+    "sd_by_quarter": [
+     0.6034,
+     0.756,
+     0.6377,
+     0.7071
+    ],
+    "q4_minus_q1": -0.36,
+    "cohens_d_q4_q1": -0.5477,
+    "p_q4_q1": 0.04293,
+    "spearman_with_rounds_visible": {
+     "rho": -0.2179,
+     "p": 0.02943
+    }
+   },
+   "chart_craft": {
+    "slope_per_10_rounds": -0.0008601,
+    "slope_95ci": [
+     -0.02683,
+     0.02375
+    ],
+    "p_value": 0.9483,
+    "r2_line": 4.314e-05,
+    "aicc_flat": -190.5,
+    "aicc_line": -188.3,
+    "aicc_plateau": -186.5,
+    "plateau_round": 23.0,
+    "plateau_round_95ci": [
+     7.0,
+     94.0
+    ],
+    "slope_after_plateau_per_10": -0.005871,
+    "record_rounds": [
+     1,
+     6,
+     23
+    ],
+    "mean_by_quarter": [
+     3.933,
+     3.973,
+     3.827,
+     3.987
+    ],
+    "sd_by_quarter": [
+     0.3967,
+     0.3322,
+     0.4316,
+     0.3533
+    ],
+    "q4_minus_q1": 0.05333,
+    "cohens_d_q4_q1": 0.142,
+    "p_q4_q1": 0.4502,
+    "spearman_with_rounds_visible": {
+     "rho": 0.02466,
+     "p": 0.8076
+    }
+   },
+   "chart_impact": {
+    "slope_per_10_rounds": 0.023,
+    "slope_95ci": [
+     -0.02238,
+     0.0686
+    ],
+    "p_value": 0.3288,
+    "r2_line": 0.009731,
+    "aicc_flat": -75.05,
+    "aicc_line": -73.9,
+    "aicc_plateau": -71.69,
+    "plateau_round": 96.0,
+    "plateau_round_95ci": [
+     6.0,
+     96.0
+    ],
+    "slope_after_plateau_per_10": null,
+    "record_rounds": [
+     1,
+     14,
+     17,
+     30
+    ],
+    "mean_by_quarter": [
+     3.747,
+     3.773,
+     3.627,
+     3.947
+    ],
+    "sd_by_quarter": [
+     0.5551,
+     0.6577,
+     0.626,
+     0.8371
+    ],
+    "q4_minus_q1": 0.2,
+    "cohens_d_q4_q1": 0.2816,
+    "p_q4_q1": 0.2347,
+    "spearman_with_rounds_visible": {
+     "rho": 0.1026,
+     "p": 0.3097
+    }
+   }
+  }
+ },
+ "q3": {
+  "definition": "incredible: mean impact and clarity both >= 4. bizarre: mean strangeness >= 3.5 and clarity <= 3",
+  "incredible_by_quarter": [
+   14,
+   11,
+   6,
+   13
+  ],
+  "bizarre_by_quarter": [
+   0,
+   1,
+   3,
+   3
+  ],
+  "incredible_rounds": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   11,
+   14,
+   16,
+   17,
+   19,
+   20,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35,
+   40,
+   42,
+   43,
+   44,
+   47,
+   53,
+   61,
+   63,
+   68,
+   70,
+   75,
+   77,
+   78,
+   79,
+   83,
+   84,
+   88,
+   89,
+   90,
+   95,
+   96,
+   97,
+   99,
+   100
+  ],
+  "bizarre_rounds": [
+   45,
+   66,
+   71,
+   74,
+   85,
+   86,
+   87
+  ],
+  "strangeness": {
+   "slope_per_10_rounds": 0.07137,
+   "slope_95ci": [
+    0.01788,
+    0.1278
+   ],
+   "p_value": 0.009371,
+   "r2_line": 0.06689,
+   "aicc_flat": -41.38,
+   "aicc_line": -46.17,
+   "aicc_plateau": -44.37,
+   "plateau_round": 87.0,
+   "plateau_round_95ci": [
+    11.0,
+    94.0
+   ],
+   "slope_after_plateau_per_10": -0.1465,
+   "record_rounds": [
+    1,
+    3,
+    45,
+    66
+   ],
+   "mean_by_quarter": [
+    2.027,
+    2.013,
+    2.44,
+    2.453
+   ],
+   "sd_by_quarter": [
+    0.7693,
+    0.6122,
+    0.8092,
+    0.9123
+   ],
+   "q4_minus_q1": 0.4267,
+   "cohens_d_q4_q1": 0.5056,
+   "p_q4_q1": 0.1031,
+   "spearman_with_rounds_visible": {
+    "rho": 0.2402,
+    "p": 0.01607
+   }
+  },
+  "sophistication": {
+   "slope_per_10_rounds": 0.119,
+   "slope_95ci": [
+    0.06624,
+    0.1729
+   ],
+   "p_value": 7.943e-05,
+   "r2_line": 0.1476,
+   "aicc_flat": -18.31,
+   "aicc_line": -32.15,
+   "aicc_plateau": -29.98,
+   "plateau_round": 94.0,
+   "plateau_round_95ci": [
+    85.0,
+    95.0
+   ],
+   "slope_after_plateau_per_10": 0.7619,
+   "record_rounds": [
+    1,
+    3,
+    25,
+    48
+   ],
+   "mean_by_quarter": [
+    3.12,
+    3.12,
+    3.453,
+    3.933
+   ],
+   "sd_by_quarter": [
+    0.781,
+    0.7128,
+    0.976,
+    0.8924
+   ],
+   "q4_minus_q1": 0.8133,
+   "cohens_d_q4_q1": 0.9699,
+   "p_q4_q1": 0.001928,
+   "spearman_with_rounds_visible": {
+    "rho": 0.3891,
+    "p": 6.303e-05
+   }
+  },
+  "strangeness_vs_clear": {
+   "rho": -0.7219,
+   "p": 2.371e-17
+  },
+  "strangeness_vs_impact": {
+   "rho": -0.2091,
+   "p": 0.03682
+  },
+  "form_votes_by_quarter": {
+   "form_help": [
+    63,
+    57,
+    56,
+    55
+   ],
+   "form_neutral": [
+    12,
+    18,
+    19,
+    19
+   ],
+   "form_in_the_way": [
+    0,
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "q4": {
+  "by_quarter_median": {
+   "lines_code": [
+    210.0,
+    236.0,
+    234.0,
+    249.0
+   ],
+   "chars_code": [
+    7953.0,
+    8784.0,
+    9036.0,
+    8818.0
+   ],
+   "lines_total": [
+    236.0,
+    257.0,
+    264.0,
+    269.0
+   ],
+   "chars_total": [
+    9798.0,
+    10760.0,
+    10860.0,
+    10860.0
+   ],
+   "n_views": [
+    20.0,
+    27.0,
+    28.0,
+    25.0
+   ],
+   "prompt_words": [
+    839.0,
+    886.0,
+    907.0,
+    938.0
+   ]
+  },
+  "with_round": {
+   "lines_code": {
+    "rho": 0.2791,
+    "p": 0.004922
+   },
+   "chars_code": {
+    "rho": 0.25,
+    "p": 0.01212
+   },
+   "lines_total": {
+    "rho": 0.2902,
+    "p": 0.003405
+   },
+   "chars_total": {
+    "rho": 0.2058,
+    "p": 0.03994
+   },
+   "n_views": {
+    "rho": 0.1925,
+    "p": 0.05502
+   },
+   "prompt_words": {
+    "rho": 0.3379,
+    "p": 0.0005858
+   }
+  },
+  "custom_layout_by_quarter": [
+   0.64,
+   0.72,
+   0.8,
+   0.76
+  ],
+  "with_scores": {
+   "lines_code": {
+    "insight": {
+     "rho": 0.01961,
+     "p": 0.8464
+    },
+    "chart": {
+     "rho": -0.318,
+     "p": 0.001265
+    }
+   },
+   "chars_code": {
+    "insight": {
+     "rho": -0.04376,
+     "p": 0.6656
+    },
+    "chart": {
+     "rho": -0.3474,
+     "p": 0.0003988
+    }
+   }
+  },
+  "largest": [
+   {
+    "round": 73,
+    "lines_code": 343,
+    "chart_type": "Tally chart (five-bar gates)"
+   },
+   {
+    "round": 95,
+    "lines_code": 340,
+    "chart_type": "Voronoi treemap (paired circles of area-true polygon cells)"
+   },
+   {
+    "round": 86,
+    "lines_code": 338,
+    "chart_type": "Filled contour map (topographic medal-odds surface)"
+   }
+  ],
+  "smallest": [
+   {
+    "round": 10,
+    "lines_code": 153,
+    "chart_type": "Concentration curves (Lorenz plot)"
+   },
+   {
+    "round": 92,
+    "lines_code": 162,
+    "chart_type": "Rarefaction curves (nations found as medals are drawn at random)"
+   },
+   {
+    "round": 14,
+    "lines_code": 168,
+    "chart_type": "Ridgeline plot"
+   }
+  ]
+ },
+ "q5": {
+  "insight_vs_sophistication": {
+   "rho": 0.2312,
+   "p": 0.02065
+  },
+  "same_with_round_held_constant": {
+   "rho": 0.2136,
+   "p": 0.03374
+  },
+  "chart_vs_sophistication": {
+   "rho": -0.03638,
+   "p": 0.7193
+  },
+  "round_vs_sophistication": {
+   "rho": 0.3866,
+   "p": 7.082e-05
+  },
+  "by_level": {
+   "basic": {
+    "insight_mean": 3.708,
+    "insight_std": 0.412,
+    "insight_count": 20.0,
+    "chart_mean": 3.958,
+    "chart_std": 0.466,
+    "chart_count": 20.0
+   },
+   "middle": {
+    "insight_mean": 3.813,
+    "insight_std": 0.317,
+    "insight_count": 41.0,
+    "chart_mean": 3.896,
+    "chart_std": 0.503,
+    "chart_count": 41.0
+   },
+   "advanced": {
+    "insight_mean": 3.927,
+    "insight_std": 0.442,
+    "insight_count": 39.0,
+    "chart_mean": 3.91,
+    "chart_std": 0.429,
+    "chart_count": 39.0
+   }
+  },
+  "by_family": {
+   "change over time": {
+    "insight": 3.92,
+    "chart": 3.8,
+    "sophistication": 3.31,
+    "n": 14
+   },
+   "comparison": {
+    "insight": 3.95,
+    "chart": 3.87,
+    "sophistication": 2.67,
+    "n": 7
+   },
+   "distribution": {
+    "insight": 3.78,
+    "chart": 3.83,
+    "sophistication": 3.37,
+    "n": 10
+   },
+   "flow and network": {
+    "insight": 3.71,
+    "chart": 4.19,
+    "sophistication": 3.5,
+    "n": 4
+   },
+   "geospatial": {
+    "insight": 3.57,
+    "chart": 3.93,
+    "sophistication": 3.48,
+    "n": 7
+   },
+   "hierarchy": {
+    "insight": 3.64,
+    "chart": 3.76,
+    "sophistication": 3.62,
+    "n": 7
+   },
+   "part-to-whole": {
+    "insight": 3.83,
+    "chart": 3.89,
+    "sophistication": 3.11,
+    "n": 12
+   },
+   "ranking": {
+    "insight": 3.89,
+    "chart": 4.33,
+    "sophistication": 2.33,
+    "n": 3
+   },
+   "relationship": {
+    "insight": 4.07,
+    "chart": 3.63,
+    "sophistication": 3.4,
+    "n": 5
+   },
+   "table and matrix": {
+    "insight": 3.67,
+    "chart": 4.06,
+    "sophistication": 3.25,
+    "n": 4
+   },
+   "uncertainty and statistics": {
+    "insight": 4.18,
+    "chart": 3.78,
+    "sophistication": 3.82,
+    "n": 11
+   },
+   "unit and pictorial": {
+    "insight": 3.71,
+    "chart": 4.16,
+    "sophistication": 3.88,
+    "n": 16
+   }
+  },
+  "insight_vs_chart": {
+   "rho": -0.0449,
+   "p": 0.6573
+  }
+ },
+ "process": {
+  "claimed_to_beat": 65,
+  "judges_agree_both": 5,
+  "judges_agree_insight": 7,
+  "judges_agree_chart": 32,
+  "comparable_rounds": 98,
+  "qa_cycles_by_quarter": [
+   1.92,
+   2.0,
+   1.68,
+   1.64
+  ],
+  "passed_first_time_by_quarter": [
+   0.12,
+   0.08,
+   0.32,
+   0.36
+  ],
+  "rejected_attempts_by_quarter": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "defect_tags": {
+   "truth": 64,
+   "labelling": 53,
+   "craft": 23,
+   "clarity": 16,
+   "prompt": 7,
+   "duplicate_chart": 2,
+   "reproducibility": 1,
+   "duplicate_insight": 1
+  },
+  "build_minutes_median_by_quarter": [
+   4.883,
+   4.467,
+   3.5,
+   3.467
+  ],
+  "round_minutes_median_by_quarter": [
+   10.12,
+   8.417,
+   5.467,
+   5.85
+  ],
+  "most_built_on": {
+   "3": 13,
+   "2": 11,
+   "1": 8,
+   "5": 8,
+   "7": 8,
+   "10": 6,
+   "4": 5,
+   "39": 4
+  },
+  "most_named_best_insight": {
+   "3": 86,
+   "1": 8,
+   "47": 2,
+   "2": 1,
+   "26": 1
+  },
+  "most_named_best_chart": {
+   "1": 86,
+   "47": 3,
+   "2": 2,
+   "44": 2,
+   "6": 1
+  },
+  "families_by_quarter": {
+   "change over time": {
+    "1": 4,
+    "2": 3,
+    "3": 4,
+    "4": 3
+   },
+   "comparison": {
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 0
+   },
+   "distribution": {
+    "1": 2,
+    "2": 4,
+    "3": 4,
+    "4": 0
+   },
+   "flow and network": {
+    "1": 3,
+    "2": 1,
+    "3": 0,
+    "4": 0
+   },
+   "geospatial": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 1
+   },
+   "hierarchy": {
+    "1": 0,
+    "2": 2,
+    "3": 4,
+    "4": 1
+   },
+   "part-to-whole": {
+    "1": 1,
+    "2": 5,
+    "3": 2,
+    "4": 4
+   },
+   "ranking": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0
+   },
+   "relationship": {
+    "1": 2,
+    "2": 1,
+    "3": 0,
+    "4": 2
+   },
+   "table and matrix": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "uncertainty and statistics": {
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 5
+   },
+   "unit and pictorial": {
+    "1": 4,
+    "2": 3,
+    "3": 1,
+    "4": 8
+   }
+  },
+  "columns_by_quarter": {
+   "1": {
+    "year": 22,
+    "sport": 20,
+    "season": 18,
+    "id": 18,
+    "noc": 15,
+    "event": 14,
+    "medal": 12,
+    "sex": 9,
+    "games": 7,
+    "total": 4,
+    "age": 4,
+    "height": 3
+   },
+   "2": {
+    "year": 24,
+    "event": 23,
+    "sport": 22,
+    "id": 19,
+    "noc": 19,
+    "medal": 18,
+    "season": 16,
+    "sex": 9,
+    "name": 6,
+    "team": 6,
+    "games": 4,
+    "weight": 4
+   },
+   "3": {
+    "year": 25,
+    "sport": 21,
+    "season": 19,
+    "id": 18,
+    "event": 18,
+    "medal": 14,
+    "noc": 13,
+    "games": 11,
+    "sex": 10,
+    "weight": 6,
+    "height": 4,
+    "age": 4
+   },
+   "4": {
+    "year": 22,
+    "sport": 20,
+    "season": 19,
+    "id": 18,
+    "event": 17,
+    "noc": 16,
+    "medal": 15,
+    "sex": 7,
+    "games": 7,
+    "age": 5,
+    "gold": 4,
+    "total": 4
+   }
+  },
+  "qa_cycles_vs_overall": {
+   "rho": -0.179,
+   "p": 0.07476
+  }
+ },
+ "top_overall": [
+  {
+   "round": 83,
+   "chart_type": "Parliament chart (paired hemicycles, one seat per gold)",
+   "insight_headline": "In 1988, three countries won most of the Olympic golds; in 2024 it took eight",
+   "overall": 4.54
+  },
+  {
+   "round": 89,
+   "chart_type": "Chain-link diagram (interlocking drawn links)",
+   "insight_headline": "Three sailors link the Olympics of 1912 to 2016; modern pentathlon needs 12 athletes",
+   "overall": 4.42
+  },
+  {
+   "round": 5,
+   "chart_type": "Connected scatterplot with parity diagonal",
+   "insight_headline": "Since 1996, 41% of the closing Olympic gender gap came from fewer men",
+   "overall": 4.38
+  },
+  {
+   "round": 23,
+   "chart_type": "Waterfall chart",
+   "insight_headline": "Britain's Summer Olympic golds jumped from 21 to 95, and 72% of the rise came in sports done sitting down",
+   "overall": 4.38
+  },
+  {
+   "round": 35,
+   "chart_type": "Stepped area small multiples (rising ceiling)",
+   "insight_headline": "Women waited 88 to 112 years to race the longest distance in Olympic running, pool swimming and skiing",
+   "overall": 4.38
+  },
+  {
+   "round": 40,
+   "chart_type": "Histogram (1 kg bars with smooth expected curve)",
+   "insight_headline": "US Olympians' weights cluster on round pounds, 34% at a multiple of ten; everyone else's cluster on round kilos",
+   "overall": 4.33
+  },
+  {
+   "round": 79,
+   "chart_type": "Proportional pie chart trellis (pies sized by total)",
+   "insight_headline": "At the 1932 Olympics, 31% of competitors were artists",
+   "overall": 4.33
+  },
+  {
+   "round": 99,
+   "chart_type": "Galton board (balls falling through pegs into bins, chance v real)",
+   "insight_headline": "If medals were luck, 1 of 545 five-time Olympians would have won one at every Games; 32 did",
+   "overall": 4.33
+  },
+  {
+   "round": 30,
+   "chart_type": "Wall calendar (dated month pages)",
+   "insight_headline": "At the pace of 1932, the Paris 2024 Olympics would have lasted 45 days, not 17",
+   "overall": 4.33
+  },
+  {
+   "round": 19,
+   "chart_type": "Butterfly chart (back-to-back bars)",
+   "insight_headline": "The smaller Olympic boycott hurt more: nations missing in 1984 normally won 47% of medals, those missing in 1980, 31%",
+   "overall": 4.25
+  }
+ ],
+ "bottom_overall": [
+  {
+   "round": 98,
+   "chart_type": "Parallel coordinates plot (one line per nation across five measures)",
+   "insight_headline": "In 2004-2016 Ethiopia won a medal in 42% of the Olympic events it entered, more often than the US (38%)",
+   "overall": 3.25
+  },
+  {
+   "round": 58,
+   "chart_type": "Choropleth map (diverging country fills)",
+   "insight_headline": "Africa wins 71% of its Summer Olympic medals in track and field; Asia wins 4% there",
+   "overall": 3.33
+  },
+  {
+   "round": 36,
+   "chart_type": "Treemap (squarified tiles in era strips)",
+   "insight_headline": "52 nations won Olympic medals before ever sending a woman; 29 sent their first after 1945",
+   "overall": 3.38
+  },
+  {
+   "round": 22,
+   "chart_type": "Slopegraph",
+   "insight_headline": "The age gap between men and women narrowed in 12 of 15 Olympic sports, almost vanishing in track and field",
+   "overall": 3.42
+  },
+  {
+   "round": 62,
+   "chart_type": "Circular year calendar (ring arcs on a 12-month clock)",
+   "insight_headline": "Six of the nine Summer Olympics in 1956-1988 strayed outside July and August; only one of nine has since",
+   "overall": 3.42
+  }
+ ],
+ "top_insight": [
+  {
+   "round": 3,
+   "chart_type": "Selection staircase (rise-and-carry path)",
+   "insight_headline": "Second-time Olympians win medals more often, but 91% of the gain is who comes back",
+   "insight": 4.67
+  },
+  {
+   "round": 74,
+   "chart_type": "Comet chart (tapered trails from men to women)",
+   "insight_headline": "Women had better medal odds than men in all 12 Olympic sports with individual events for both, but worse overall",
+   "insight": 4.58
+  },
+  {
+   "round": 5,
+   "chart_type": "Connected scatterplot with parity diagonal",
+   "insight_headline": "Since 1996, 41% of the closing Olympic gender gap came from fewer men",
+   "insight": 4.5
+  },
+  {
+   "round": 31,
+   "chart_type": "Dot donut (ring of one dot per champion)",
+   "insight_headline": "72% of Olympic champions won gold at their very first Games",
+   "insight": 4.5
+  },
+  {
+   "round": 66,
+   "chart_type": "Spiral chart (birth years coiled on a four-year cycle)",
+   "insight_headline": "The right birth year doubles a man's chance of playing Olympic football: 430 players against 203",
+   "insight": 4.5
+  },
+  {
+   "round": 71,
+   "chart_type": "Phase diagram (winner regions in a weighting plane)",
+   "insight_headline": "How you weigh silver and bronze changes who tops the medal table at only 10 of 55 Olympics",
+   "insight": 4.5
+  },
+  {
+   "round": 82,
+   "chart_type": "Volcano plot (size of gap against strength of evidence)",
+   "insight_headline": "Medallists were clearly taller than their rivals in 60 of 186 Olympic events; allow for nationality, and it is 40",
+   "insight": 4.5
+  },
+  {
+   "round": 85,
+   "chart_type": "Specification curve (one dot per way of asking, choices marked below)",
+   "insight_headline": "Does hosting the Olympics bring lasting medal gains? It depends how you ask: 29 ways say yes, 19 say no",
+   "insight": 4.5
+  },
+  {
+   "round": 92,
+   "chart_type": "Rarefaction curves (nations found as medals are drawn at random)",
+   "insight_headline": "305 extra medals explain only 6 of the 40 nations added to the Summer Olympic medal table since 1988",
+   "insight": 4.5
+  },
+  {
+   "round": 40,
+   "chart_type": "Histogram (1 kg bars with smooth expected curve)",
+   "insight_headline": "US Olympians' weights cluster on round pounds, 34% at a multiple of ten; everyone else's cluster on round kilos",
+   "insight": 4.33
+  }
+ ],
+ "bottom_insight": [
+  {
+   "round": 96,
+   "chart_type": "Word cloud (paired surname clouds packed in circles)",
+   "insight_headline": "Athletes named Kim shared in 28% of the two Koreas' Olympic medals; America's top surname, Johnson, reached 1.6%",
+   "insight": 2.75
+  },
+  {
+   "round": 62,
+   "chart_type": "Circular year calendar (ring arcs on a 12-month clock)",
+   "insight_headline": "Six of the nine Summer Olympics in 1956-1988 strayed outside July and August; only one of nine has since",
+   "insight": 2.92
+  },
+  {
+   "round": 27,
+   "chart_type": "Circle packing (nation > athlete > medal)",
+   "insight_headline": "One swimmer won 7 of Zimbabwe's 8 Olympic medals; seven other nations with 4+ owe one athlete half or more",
+   "insight": 3.08
+  },
+  {
+   "round": 60,
+   "chart_type": "Funnel chart (centred narrowing stages)",
+   "insight_headline": "Only 1 in 41 Olympic medallists has won gold, silver and bronze",
+   "insight": 3.17
+  },
+  {
+   "round": 16,
+   "chart_type": "Paired proportional-symbol maps",
+   "insight_headline": "The tropics have won 1,122 Summer Olympic medals but only one Winter medal",
+   "insight": 3.17
+  }
+ ],
+ "top_chart": [
+  {
+   "round": 30,
+   "chart_type": "Wall calendar (dated month pages)",
+   "insight_headline": "At the pace of 1932, the Paris 2024 Olympics would have lasted 45 days, not 17",
+   "chart": 5.0
+  },
+  {
+   "round": 23,
+   "chart_type": "Waterfall chart",
+   "insight_headline": "Britain's Summer Olympic golds jumped from 21 to 95, and 72% of the rise came in sports done sitting down",
+   "chart": 4.83
+  },
+  {
+   "round": 83,
+   "chart_type": "Parliament chart (paired hemicycles, one seat per gold)",
+   "insight_headline": "In 1988, three countries won most of the Olympic golds; in 2024 it took eight",
+   "chart": 4.83
+  },
+  {
+   "round": 35,
+   "chart_type": "Stepped area small multiples (rising ceiling)",
+   "insight_headline": "Women waited 88 to 112 years to race the longest distance in Olympic running, pool swimming and skiing",
+   "chart": 4.67
+  },
+  {
+   "round": 53,
+   "chart_type": "Ranked bar chart (names against one group)",
+   "insight_headline": "At the 1908 Olympics, 86 men were named John; only 44 competitors were women",
+   "chart": 4.67
+  },
+  {
+   "round": 89,
+   "chart_type": "Chain-link diagram (interlocking drawn links)",
+   "insight_headline": "Three sailors link the Olympics of 1912 to 2016; modern pentathlon needs 12 athletes",
+   "chart": 4.67
+  },
+  {
+   "round": 29,
+   "chart_type": "Node-link network diagram",
+   "insight_headline": "Of 117 Olympic breaststroke medallists since 1968, only Léon Marchand has won a medal in another stroke",
+   "chart": 4.58
+  },
+  {
+   "round": 4,
+   "chart_type": "Sankey diagram",
+   "insight_headline": "Half of Olympic champions don't defend their title, and only 1 in 9 wins it again",
+   "chart": 4.5
+  },
+  {
+   "round": 16,
+   "chart_type": "Paired proportional-symbol maps",
+   "insight_headline": "The tropics have won 1,122 Summer Olympic medals but only one Winter medal",
+   "chart": 4.5
+  },
+  {
+   "round": 43,
+   "chart_type": "Track map (era-by-era paths on a basemap)",
+   "insight_headline": "The midpoint of Olympic nations moved 2,800 km south, into Chad; the midpoint of medals moved only 800 km",
+   "chart": 4.5
+  }
+ ],
+ "bottom_chart": [
+  {
+   "round": 98,
+   "chart_type": "Parallel coordinates plot (one line per nation across five measures)",
+   "insight_headline": "In 2004-2016 Ethiopia won a medal in 42% of the Olympic events it entered, more often than the US (38%)",
+   "chart": 3.0
+  },
+  {
+   "round": 67,
+   "chart_type": "Percentile fan chart (nested quantile bands over time)",
+   "insight_headline": "Olympic wrestling limited its heaviest class to 120 kg; in 2004, 31 of 40 men were listed at exactly that",
+   "chart": 3.08
+  },
+  {
+   "round": 81,
+   "chart_type": "Diverging stacked bars (Likert-style, centred on zero)",
+   "insight_headline": "The 19 nations tallest for their events win 53% of their medals in tall people's events; the 19 shortest, 26%",
+   "chart": 3.08
+  },
+  {
+   "round": 87,
+   "chart_type": "Horizon chart (folded two-year bands, one strip per sport)",
+   "insight_headline": "By 2016, athletes were older than around 1980 in 17 of 23 Olympic sports; even first-timers were 1.2 years older",
+   "chart": 3.08
+  },
+  {
+   "round": 13,
+   "chart_type": "Heatmap (sport by age-band matrix)",
+   "insight_headline": "In 15 Olympic sports, ages 30-34 clearly won medals more often than ages 20-24; the reverse held in 5",
+   "chart": 3.17
+  }
+ ],
+ "recreation_audit": {
+  "seed": 20261223,
+  "matches": [
+   {
+    "round": 19,
+    "id": "673c",
+    "match": 5,
+    "differences": "Practically identical: same form, text, colours and every visible value. The only differences are that Handball and Cycling swap places in the sort order (a near-tie in the gap), and the bar block sits slightly to the right, with the headers and All sports row slightly higher.",
+    "note": "Wrote and ran judging/recreate/673c/chart.py on worker 908; it saved chart.png and chart.svg with no errors, and I checked the PNG by eye. Every figure in the prompt that I computed matches: 23 sports, 1,317 medals, 31% v 47% overall, 30% v 51% for 1976, 32% v 44% for 1988, 80 and 140 nations, Canoeing first and Archery last. The title, heading and note text is typed from the prompt, not generated from the data.\n\nChoices where the prompt was unclear:\n- Horizontal position of the central column is not given. I put its left edge at x=418 of 1,094, so the longest bars on both sides and the count column fit.\n- Vertical positions are not given. Sport rows are flush with the panel bottom (first row top at y=127), the total row is centred at y=72, and the headings sit at y=10 and y=32.\n- \"Medals counted\" sits just above the first sport row. The total row shows no count, because the prompt asks only for each sport's.\n- Bar labels are offset 6 px from the bar end. The zero rules are 1 px wide and extend 4 px above and below the total bar.\n- Zero shares are labelled \"0%\" with no bar.\n- The sort gap is rounded to 9 decimals so exact ties (Cycling/Handball, Equestrianism/Archery) follow the medal-count tie-break. Without rounding, float noise put Handball ahead of Cycling. Basketball and Volleyball tie on both keys and are left in alphabetical order."
+   },
+   {
+    "round": 20,
+    "id": "1ba4",
+    "match": 5,
+    "differences": "Practically identical: all figures, values, labels, colours, order and text match. The only differences are trivial: slightly looser line spacing in the two annotation blocks, a marginally thinner green pointer line, and the dashed reference line starting and ending a few pixels further right.",
+    "note": "Wrote judging/recreate/1ba4/chart.py. It ran without errors on the first try and wrote chart.png and chart.svg to the same folder. I viewed the PNG and saw no clipped or overlapping text. \"All women\" and \"Weightlifting\" sit very close together under the figures.\n\nI read only the prompt, the data card and src/slipstream.py.\n\nNumbers that matched the prompt when recomputed:\n- Her level is 182.8 cm, from 543 players.\n- 54.6% of 26,172 men are strictly below it, which rounds to 55%.\n- 17 men's sports have at least 500 men; 11 of them average below her level, as do 35 of all 46 men's sports.\n- All women average 169.5 cm.\n- Men's basketball is the heaviest group.\n- Each figure has 1,456 outline points (the prompt says about 1,400).\n\nNumbers I typed verbatim from the prompt without recomputing: 98% of male athletes with a recorded height, 60% if men at exactly 183 cm count as shorter, and basketball being the tallest women's sport.\n\nChoices where the prompt was unclear:\n- Text baseline is \"middle\" for every label. For multi-line text, the given y is the centre of the first line.\n- Line height is 18 px for the annotations and 15 px for the names under the figures.\n- The vertical pine line is 1 px wide (\"thin\" in the prompt).\n- The crotch point on the centre line is used once, not repeated when the outline is mirrored.\n- Corner cutting treats the outline as a closed loop.\n- Mean weight ignores athletes with no recorded weight.\n- White backing figures are drawn first, then the coloured figures, the dashed line, the vertical line and the text."
+   },
+   {
+    "round": 22,
+    "id": "5cbe",
+    "match": 5,
+    "differences": "Practically identical: same data, layout, text, colours and annotations. The only visible difference is trivial: where the 2008-16 Archery and Diving dots overlap, the green Diving dot is drawn on top in the recreation, while the grey Archery dot is on top in the original.",
+    "note": "I wrote judging/recreate/5cbe/chart.py. It runs without errors in 5.3 s and wrote chart.png and chart.svg, and I checked the PNG by eye.\n\nEvery number the prompt states was reproduced from the data:\n- 15 sports: 12 narrowed, 2 widened, 1 unchanged (Archery).\n- 7 of the 12 falls are statistically clear, and neither rise is.\n- The average gap is 1.80, then 1.20, with 1.11 for 1996-2004.\n- Women's average age rose 2.66 years and men's 2.06.\n- Age is known for 99.28% of entrants.\n- Cycling's second gap is -0.033.\n\nThe title, subtitle, note and the heading, year and annotation wording are typed in from the prompt. The averages and age rises in the annotation are computed.\n\nChoices I made where the prompt was unclear:\n1. Variance is the sample variance (ddof=1).\n2. The 99.3% is taken over all sports in the six Games after the exclusions. Over the 15 sports only it is 99.4%.\n3. \"As close as possible to their dots\" is a least-squares shift with a minimum separation of 0.155 and a floor of 0.04.\n4. Label text is vertically centred on its given height, and so is the annotation text. Year labels sit centred 0.08 above their stubs.\n5. Leaders are 1 px and run diagonally from dot height to label height. They are drawn beneath the data lines.\n6. Grey lines are drawn first, then green, then track and field.\n7. All dots are fully opaque, including the grey ones, where the prompt's 60% could be read as covering the dots too.\n8. The right-hand rule ends exactly at Cycling's dot (-0.033).\n9. Period headings are centred vertically in the 30 px strip.\n\nOne visible difference from the literal text: labels contain two spaces between name and value, as specified, but the renderer shows them as one. I left this as is.\n\nI opened only the prompt, the data card and src/slipstream.py; the script itself reads data/olympics.parquet."
+   },
+   {
+    "round": 28,
+    "id": "fd91",
+    "match": 5,
+    "differences": "Data, bars, dot matrix, colours, dimensions and all text are the same. The only differences are small text shifts: the \"Dark: now, 2008-2024\" label sits slightly lower, the two annotation blocks have tighter heading-to-body spacing with the solo-events note a little lower, and the \"rarer mixes\" labels have looser line spacing.",
+    "note": "I wrote judging/recreate/fd91/chart.py. It runs without errors on the warm worker (4.7 s), and I looked at the rendered chart.png once. No visible text overlaps or clipping.\n\nComputed numbers that match the prompt:\n- Podiums: 1,311 then, 1,418 now, 910 for 2008-2016. Solo events: 992 then, 1,150 now.\n- Group shares: 40/51/9% then, 13/67/20% now.\n- 2008-2016 only: 19% no European, 15% all European.\n- Solo events: 38% to 12% all European; no European is 11.5% to 21.0% at one decimal, which the prompt text gives as 11% and 21%.\n- Medal shares for Asia (6% to 23%) and Europe (67% to 46%), and all ten row percentages.\n- Column counts 1/10/7, the column order, and the pooled counts of 2 and 8 mixes.\n\nNot recomputed, text copied verbatim from the prompt: the \"sports held in both periods, 19% to 14%\" note, and the 80 + 80 podiums missing in 2020 and 2024. Title and annotation numbers are also typed verbatim; the group headings, bar labels and row percentages are computed.\n\nChoices where the prompt was unclear:\n- All text is vertically centred on its given y; the prompt does not state a baseline.\n- Bar labels sit 9 px above the bar top.\n- The white clearing rectangle is 23 x 14 px and is drawn only where a label's centre is within 7 px of a gridline.\n- Approximate annotation positions were set to: pale key x=360, y=-346; dark key x=385, y=-54; Asia block first line y=-252; solo block first line y=-153.\n- The three lines under the pooled columns use an 18 px step.\n- The slate baseline is 1 px and drawn over the bars.\n- \"Tied now, larger then first\" was done by sorting on now, then on then."
+   },
+   {
+    "round": 47,
+    "id": "159a",
+    "match": 5,
+    "differences": "All data, row order, pictogram counts, colours and text strings match; the differences are only small spacing ones. In the recreation the pictogram rows start slightly further left, the highlighted pairs are a little larger and sit tight against the grey ones, the gap between the \"1 in N\" labels and the named pairs is wider, and the canvas is about 30 px taller (1630 v 1600) with more space above the footnotes.",
+    "note": "judging/recreate/159a/chart.py runs without errors (6.3 s) and wrote chart.png and chart.svg. I viewed the PNG once: no overlapping or clipped text.\n\nFigures my code recomputed, all matching the prompt: 7,018 pairs, 6,208 kept, 364 shared, 1 in 17, chance 1 in 421, 25 times, 261 different pairs, medal rates 15% and 17%, and all ten sport rates. The named pairs' medal counts also match, and the listed names agree with the top pair the data gives for each of the seven sports.\n\nTyped from the prompt, not computed: the named pairs' names, accents and countries, and the note text. Of the note's figures, only 364, 261 and the 810 Asian entries (7,018 minus 6,208) were confirmed; the 19 Asian matches and the badminton, cycling, cross country skiing and diving counts were not checked.\n\nChoices where the prompt was unclear:\n- Exact glyph path (head radius, shoulder curve). Context glyphs are size 196, about 14 px tall; highlighted glyphs are size 270, for \"slightly larger\".\n- Mist line at y = 424, 1.5 px thick. \"By chance\" starts at y = 456, with its two sub-lines 21 and 38 px below.\n- Rate text starts 14 px after the last glyph's centre. The text after it is placed using an estimated text width, so that gap is approximate and looks a little wide.\n- First annotation line sits 22 px below its heading; all text is vertically centred on its y.\n- Median entry size was taken over all entries in the event at that Games, before Asian teams were removed.\n- National team for the chance figure means games + noc."
+   },
+   {
+    "round": 57,
+    "id": "17f3",
+    "match": 5,
+    "differences": "No differences that matter: every digit, table value, text string, colour, position and the canvas size match in a side-by-side visual comparison of the two images.",
+    "note": "Recreated in judging/recreate/17f3/chart.py. It ran without errors on the first try and wrote chart.png and chart.svg, and I looked at the PNG: no overlapping or clipped text. The data matches the prompt: 74 medals (45 riding, 19 sailing, 10 other) and all 12 table percentages. The figures in the four note lines (shooting rates, pre-1948 medals, 39 medals with no age, entry counts) are copied from the prompt and were not recomputed.\n\nChoices where the prompt was unclear:\n- All text is vertically centred on its y value; the prompt gives no baseline.\n- \"Sort by age, then all other sports before sailing\" was read as age first, with the group order only breaking ties within the same age.\n- \"40 to 49\" and the other band headers are normal weight.\n- Second annotation lines are slate.\n- Table rules are 1 px and drawn over the cloud rectangle; the prompt gives neither width nor stacking order.\n- The mist stem rectangle has square corners."
+   },
+   {
+    "round": 72,
+    "id": "157f",
+    "match": 5,
+    "differences": "Practically identical: same form, data, ellipses, labels, colours and text. The only visible difference is a slightly larger gap between the panel headers and the plot area, which makes the recreation 16 px taller (1724 vs 1708 px at 2x).",
+    "note": "Wrote judging/recreate/157f/chart.py. It runs cleanly (7.3 s) and writes chart.png and chart.svg (2754x1724 px at 2x). I viewed the full PNG: no clipped or overlapping text, and both leader lines end on their sport's dot in each panel.\n\nNumbers recomputed from the data match the prompt:\n- The same 16 men's sports remain. Average gap: 5.6 cm / 6.3 kg, then 8.8 cm / 10.8 kg. Typical spread: 6.7 cm / 8.2 kg, then 6.9 cm / 9.3 kg.\n- Height-gap growth is 56.51% (stated as 57%), and 50.97% without the event exclusions (stated as 51%).\n- Coverage is 96.3% and 97.9%. Women: 7 sports, 4.29 to 7.12 cm.\n- Basketball minus gymnastics is 21.01 cm, then 33.49 cm (stated as 33).\n\nThe two gap/spread lines above each panel are computed in the script. The title, subtitle and note are typed verbatim from the prompt.\n\nChoices where the prompt was unclear:\n- The opacity 0.4 on the grey ellipses applies to the whole line mark.\n- Key ellipses are drawn in the order Basketball, Water Polo, Gymnastics, Diving. The prompt gives no stacking order.\n- Labels are vertically centred on the given coordinates. The prompt gives horizontal alignment only.\n- Signed ticks use a true minus sign, as in the prompt. They run -30 to +40 on x and -30 to +30 on y, the multiples of 10 inside the domains.\n- Tick labels are kept on the right panel's y axis, because the prompt removes only its title.\n- Panel headings use the theme's default gap between heading and plot.\n- \"Typical spread\" and the covariances use sample (n-1) statistics.\n\nI read only the prompt, the data card and src/slipstream.py, plus the olympics.parquet data the chart needs. A git status limited to judging/, rounds/ and scratch/ also showed me the file names of other recreate folders; I opened none of them."
+   },
+   {
+    "round": 74,
+    "id": "a76b",
+    "match": 5,
+    "differences": "Form, data positions, scales, colours and all text match; only small layout shifts differ. In the right-hand \"Added together\" panel the two comets are slightly wider with a larger men's dot and tighter text line spacing, the left panel heading is indented to the plot edge instead of the title edge, a few sport labels (Rowing, Canoeing, Archery, Fencing, Cycling) sit a few pixels off, and the canvas is 16 px shorter (2032 v 2048 px).",
+    "note": "Wrote judging/recreate/a76b/chart.py; it runs cleanly and saves chart.png and chart.svg. The values I recomputed match the prompt: 20 sports, 12 with events for each sex; the Shooting figures; pooled odds 6.2/7.8 and 8.4/7.8; entry and medal totals; mean entrants and nations 39/19 and 49/25; the four sports closed to women at 15 per 100 and 45% of men's medals; 522/30 and 96/6. Not recomputed, only copied as text from the prompt: 10.8%/10.7% of athletes, the 1992-2016 odds of 8.6/8.4, and the claim that the result holds when only Games with events for both sexes are compared.\n\nChoices where the prompt was unclear:\n- Right panel x positions: comets run 0.10-0.40 and 0.60-0.90 of the panel width.\n- Right panel men's dot area: 110 (not given).\n- Exact pixel offsets of all labels.\n- Line spacing of the three-line captions: 17 px, starting 22 px below the headings at y = 14.\n- Annotation lines at y = 18.9, 18.0 and 17.3.\n- Key comet uses the same dot sizes and trail widths as the left panel's comets.\n- Panel titles drawn as text marks 24 px above the y = 25 line, because native titles did not sit level.\n- No y-axis title, since the panel title states the measure.\n- X tick labels use a label expression, because the plain \",\" format gave scientific notation."
+   },
+   {
+    "round": 81,
+    "id": "a2b3",
+    "match": 5,
+    "differences": "No differences that matter: form, nation order, bar lengths, height gaps, colours, legend, callouts, axis, title and footnotes all look the same at the size viewed. The comparison was by eye, not pixel by pixel.",
+    "note": "I wrote judging/recreate/a2b3/chart.py. It runs cleanly through tools.run 904 in 8.7 s and saves chart.png (2492x3132) and chart.svg. I looked at the PNG once and saw no overlapping or clipped text.\n\nFigures recomputed from the data that match the prompt:\n- 57 nations in three groups of 19.\n- Group shares: 26% (574 of 2,233), 44% (1,846 of 4,165) and 53% (2,264 of 4,251).\n- All nine top-sport counts.\n- Correlations: outside Asia 0.644, men 0.704, women 0.298.\n\nCorrelations that do not clearly match:\n- Without weight-class sports I get 0.546, which rounds to 0.55. The prompt's note says 0.54. I dropped those sports before the whole calculation, including the mean heights; I did not test other readings.\n- For all 57 nations I get 0.765 at three decimals, against 0.76 in the prompt. I did not check whether the unrounded value rounds to 0.76 or 0.77.\n- The note on the chart uses the prompt's wording verbatim, so it shows 0.54 and 0.76. I did not recompute its \"96% of athletes\" height coverage.\n\nChoices made where the prompt was unclear:\n- All text, including the 46 px percentages, is vertically centred on the stated y.\n- Legend swatches are centred on the stated x, at size 130 (about 11 px square).\n- Legend swatches use the same opacity as the bars.\n- The 100% labels at both ends of the axis sit flush inside the axis ends, which is the Vega default.\n- Segments with zero width are dropped.\n- \"26 px above each group's first row\" is measured from the row centre.\n- Bar segments are drawn as rectangle marks with computed edges."
+   },
+   {
+    "round": 91,
+    "id": "9eeb",
+    "match": 5,
+    "differences": "Data, text, layout, diamond sizes and annotations all appear identical. The only visible difference is cosmetic: the recreation's cell gridlines are thinner and its cell fill is very slightly darker than the original's.",
+    "note": "The recreation is at judging/recreate/9eeb/chart.py. It runs cleanly and writes chart.png (2872x1574) and chart.svg, and I looked over the PNG.\n\nData: the figures I recomputed all match the prompt. These are the 13 field sizes, the neighbour shares, 17 of 1,289, 17 of 4,963, and 64 of 1,196 (10.8%). I did not check the statement that none of the 17 has a medal at 400 m or 800 m; that text is copied verbatim.\n\nChoices where the prompt was silent:\n- The mist cell outline is 1 px wide.\n- The blue outline has mitred corners.\n- Cell labels and the distance names and counts are vertically centred on their given points.\n- Labels are ordinary weight except where the prompt says bold.\n- The 2.7% and other prose figures are literal strings, as the prompt gives them verbatim.\n\nThere was one code error: y encodings using alt.datum failed to compile, so I replaced them with data columns. It was not a problem with the prompt. I found no ambiguity that affected the layout.\n\nI read only the prompt, the data card and src/slipstream.py, plus the dataset through the script."
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+  "golds_1980_1996": 21,
+  "golds_2000_2016": 95,
+  "rise": 74,
+  "rise_seated": 53,
+  "rise_seated_pct": 72,
+  "rise_other": 21,
+  "seated_golds_1980_1996": 7,
+  "seated_golds_2000_2016": 60,
+  "seated_pct_of_british_golds_2000_2016": 63,
+  "seated_golds_available_2000_2016": 323,
+  "all_golds_available_2000_2016": 1511,
+  "seated_pct_of_all_golds_1980_1996": 21,
+  "seated_pct_of_all_golds_2000_2016": 21,
+  "china_rise": 123,
+  "china_rise_seated": 6,
+  "golds_2020_official": 22,
+  "golds_2020_in_athlete_table": 14,
+  "by_sport": {
+    "Athletics": {
+      "after": 12,
+      "before": 9,
+      "change": 3
+    },
+    "Boxing": {
+      "after": 6,
+      "before": 0,
+      "change": 6
+    },
+    "Canoeing": {
+      "after": 5,
+      "before": 0,
+      "change": 5
+    },
+    "Cycling": {
+      "after": 25,
+      "before": 1,
+      "change": 24
+    },
+    "Diving": {
+      "after": 1,
+      "before": 0,
+      "change": 1
+    },
+    "Equestrianism": {
+      "after": 6,
+      "before": 0,
+      "change": 6
+    },
+    "Golf": {
+      "after": 1,
+      "before": 0,
+      "change": 1
+    },
+    "Gymnastics": {
+      "after": 2,
+      "before": 0,
+      "change": 2
+    },
+    "Hockey": {
+      "after": 1,
+      "before": 1,
+      "change": 0
+    },
+    "Modern Pentathlon": {
+      "after": 1,
+      "before": 0,
+      "change": 1
+    },
+    "Rowing": {
+      "after": 12,
+      "before": 5,
+      "change": 7
+    },
+    "Sailing": {
+      "after": 12,
+      "before": 1,
+      "change": 11
+    },
+    "Shooting": {
+      "after": 2,
+      "before": 2,
+      "change": 0
+    },
+    "Swimming": {
+      "after": 3,
+      "before": 2,
+      "change": 1
+    },
+    "Taekwondo": {
+      "after": 2,
+      "before": 0,
+      "change": 2
+    },
+    "Tennis": {
+      "after": 2,
+      "before": 0,
+      "change": 2
+    },
+    "Triathlon": {
+      "after": 2,
+      "before": 0,
+      "change": 2
+    }
+  },
+  "one_extra_gold_each": [
+    "Diving",
+    "Golf",
+    "Modern Pentathlon",
+    "Swimming"
+  ],
+  "no_change": [
+    "Hockey",
+    "Shooting"
+  ]
+}

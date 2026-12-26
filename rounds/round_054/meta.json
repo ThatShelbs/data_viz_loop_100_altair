@@ -1,0 +1,16 @@
+{
+  "round": 54,
+  "chart_type": "Barcode plot (sorted outcome stripes)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "thin full-height rect stripes, one per team, side by side in order of share of roster kept (rebuilt to intact), stripe filled if the team won a medal; two stacked barcodes split by last result, bracketed group rates beneath",
+  "insight_headline": "Keeping an Olympic medal team together brought no clear edge: 59% won a medal again, against 67% of rebuilt teams",
+  "builds_on": [3],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "It tests a belief coaches act on and shows every team, but a no-clear-difference result with a wide interval is less decisive than round 3's split."},
+  "columns_used": ["id", "noc", "games", "year", "sport", "event", "medal"],
+  "marks_used": ["rect", "rule", "text"],
+  "rows_plotted": 1043,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

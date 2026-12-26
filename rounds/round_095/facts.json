@@ -1,0 +1,243 @@
+{
+ "finland_medals": 490,
+ "africa_medals": 479,
+ "lead": 11,
+ "finland_summer": 309,
+ "finland_winter": 181,
+ "african_committees": 54,
+ "african_medal_nations": 29,
+ "top3_african_medals": 281,
+ "top3_african_share_pct": 58.7,
+ "periods": {
+  "1906-1952": {
+   "Finland": 256,
+   "Africa": 59
+  },
+  "1956-1996": {
+   "Finland": 160,
+   "Africa": 145
+  },
+  "1998-2026": {
+   "Finland": 74,
+   "Africa": 275
+  }
+ },
+ "africa_last_five_summers": [
+  44,
+  40,
+  45,
+  37,
+  39
+ ],
+ "africa_mean_last_five_summers": 41.0,
+ "finland_same_four_year_cycles": [
+  9,
+  8,
+  7,
+  10,
+  6
+ ],
+ "finland_mean_per_cycle": 8.0,
+ "finland_1906_medals": 4,
+ "finland_without_1906": 486,
+ "art_medals_excluded": {
+  "Africa": 2,
+  "Finland": 5
+ },
+ "finland_sport_not_recorded": 3,
+ "finland_by_sport": {
+  "Summer, Athletics": 116,
+  "Summer, Wrestling": 85,
+  "Winter, Cross Country Skiing": 85,
+  "Summer, Gymnastics": 25,
+  "Winter, Speed Skating": 24,
+  "Winter, Ski Jumping": 22,
+  "Summer, Shooting": 21,
+  "Summer, Boxing": 16,
+  "Winter, Nordic Combined": 16,
+  "Winter, Ice Hockey": 12,
+  "Summer, Sailing": 11,
+  "Summer, Canoeing": 10,
+  "Summer, Rowing": 7,
+  "Winter, Biathlon": 7,
+  "Summer, Modern Pentathlon": 5,
+  "Summer, Swimming": 5,
+  "Summer, Archery": 4,
+  "Winter, Freestyle Skiing": 4,
+  "Winter, Snowboarding": 4,
+  "Summer, Weightlifting": 3,
+  "Winter, Sport not recorded": 3,
+  "Summer, Figure Skating": 1,
+  "Winter, Alpine Skiing": 1,
+  "Winter, Curling": 1,
+  "Winter, Figure Skating": 1,
+  "Winter, Military Ski Patrol": 1
+ },
+ "africa_by_nation": {
+  "Kenya": 124,
+  "South Africa": 95,
+  "Ethiopia": 62,
+  "Egypt": 41,
+  "Nigeria": 27,
+  "Morocco": 26,
+  "Algeria": 20,
+  "Tunisia": 18,
+  "Uganda": 13,
+  "Zimbabwe": 8,
+  "Cameroon": 6,
+  "Ghana": 5,
+  "Ivory Coast": 5,
+  "Namibia": 5,
+  "Botswana": 4,
+  "Zambia": 3,
+  "Tanzania": 2,
+  "Mozambique": 2,
+  "Burundi": 2,
+  "Niger": 2,
+  "Burkina Faso": 1,
+  "Gabon": 1,
+  "Eritrea": 1,
+  "Cape Verde": 1,
+  "Djibouti": 1,
+  "Mauritius": 1,
+  "Togo": 1,
+  "Senegal": 1,
+  "Sudan": 1
+ },
+ "african_nations_without_medal": 25,
+ "unlabelled_cells": {
+  "Finland": [
+   [
+    "Rowing",
+    7
+   ],
+   [
+    "Biathlon",
+    7
+   ],
+   [
+    "Modern pentathlon",
+    5
+   ],
+   [
+    "Swimming",
+    5
+   ],
+   [
+    "Archery",
+    4
+   ],
+   [
+    "Freestyle Skiing",
+    4
+   ],
+   [
+    "Snowboarding",
+    4
+   ],
+   [
+    "Weightlifting",
+    3
+   ],
+   [
+    "Sport not recorded",
+    3
+   ],
+   [
+    "Figure skating",
+    1
+   ],
+   [
+    "Alpine Skiing",
+    1
+   ],
+   [
+    "Curling",
+    1
+   ],
+   [
+    "Figure skating",
+    1
+   ],
+   [
+    "Military Ski Patrol",
+    1
+   ]
+  ],
+  "Africa": [
+   [
+    "Cameroon",
+    6
+   ],
+   [
+    "Ivory Coast",
+    5
+   ],
+   [
+    "Namibia",
+    5
+   ],
+   [
+    "Botswana",
+    4
+   ],
+   [
+    "Zambia",
+    3
+   ],
+   [
+    "Tanzania",
+    2
+   ],
+   [
+    "Mozambique",
+    2
+   ],
+   [
+    "Burundi",
+    2
+   ],
+   [
+    "Niger",
+    2
+   ],
+   [
+    "Burkina Faso",
+    1
+   ],
+   [
+    "Gabon",
+    1
+   ],
+   [
+    "Eritrea",
+    1
+   ],
+   [
+    "Cape Verde",
+    1
+   ],
+   [
+    "Djibouti",
+    1
+   ],
+   [
+    "Mauritius",
+    1
+   ],
+   [
+    "Togo",
+    1
+   ],
+   [
+    "Senegal",
+    1
+   ],
+   [
+    "Sudan",
+    1
+   ]
+  ]
+ },
+ "max_area_error_pct": 0.4
+}

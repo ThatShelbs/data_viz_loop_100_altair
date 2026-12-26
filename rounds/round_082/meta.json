@@ -1,0 +1,16 @@
+{
+  "round": 82,
+  "chart_type": "Volcano plot (size of gap against strength of evidence)",
+  "chart_family": "uncertainty and statistics",
+  "signature": "two side-by-side panels, one dot per individual event; x = medallists' mean height minus other entrants' in cm, zero in the middle, y = strength of evidence (gap divided by its standard error) from 0, dots form a V; dashed cut-off splits clear from unclear events; second panel adjusts for national height, rings = events that drop out",
+  "insight_headline": "Medallists were clearly taller than their rivals in 60 of 186 Olympic events; allow for nationality, and it is 40",
+  "builds_on": [2],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It tests a common belief across 186 events at once and shows that nationality accounts for over half of the average height edge."},
+  "columns_used": ["id", "sex", "height", "noc", "games", "year", "season", "event", "medal"],
+  "marks_used": ["point", "rule", "text"],
+  "rows_plotted": 372,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

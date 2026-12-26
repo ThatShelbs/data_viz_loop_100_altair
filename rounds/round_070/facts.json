@@ -1,0 +1,54 @@
+{
+  "returns": 700,
+  "boxers": 621,
+  "left_out": 17,
+  "up": 279,
+  "same": 394,
+  "down": 27,
+  "changed_class": 306,
+  "up_pct_of_changes": 91.2,
+  "up_per_down": 10.3,
+  "up_pct_of_returns": 39.9,
+  "up_two_or_more": 62,
+  "medal_pct_next": {
+    "down": 29.6,
+    "same": 20.8,
+    "up": 20.4
+  },
+  "medals_next": {
+    "down": 8,
+    "same": 82,
+    "up": 57
+  },
+  "medal_pct_before": {
+    "down": 29.6,
+    "same": 26.4,
+    "up": 18.6
+  },
+  "medal_pct_next_same_past_record": {
+    "up": 21.4,
+    "same": 19.8
+  },
+  "medal_gap_up_minus_same_ci95": [
+    -6.6,
+    5.8
+  ],
+  "young_n": 200,
+  "young_up_pct": 52.0,
+  "old_n": 140,
+  "old_up_pct": 24.3,
+  "median_kg": {
+    "Light-Flyweight": 48.0,
+    "Flyweight": 51.0,
+    "Bantamweight": 54.0,
+    "Featherweight": 57.0,
+    "Lightweight": 60.0,
+    "Light-Welterweight": 64.0,
+    "Welterweight": 67.0,
+    "Light-Middleweight": 71.0,
+    "Middleweight": 75.0,
+    "Light-Heavyweight": 81.0,
+    "Heavyweight": 91.0,
+    "Super-Heavyweight": 98.0
+  }
+}

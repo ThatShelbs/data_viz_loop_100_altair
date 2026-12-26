@@ -1,0 +1,63 @@
+edition_id,city_english,host_noc,lat,lon
+1,Athens,GRE,37.98,23.73
+2,Paris,FRA,48.86,2.35
+3,St. Louis,USA,38.63,-90.20
+4,Athens,GRE,37.98,23.73
+5,London,GBR,51.51,-0.13
+6,Stockholm,SWE,59.33,18.07
+50,Berlin,GER,52.52,13.40
+7,Antwerp,BEL,51.22,4.40
+8,Paris,FRA,48.86,2.35
+29,Chamonix,FRA,45.92,6.87
+9,Amsterdam,NED,52.37,4.90
+30,St. Moritz,SUI,46.50,9.84
+10,Los Angeles,USA,34.05,-118.24
+31,Lake Placid,USA,44.28,-73.98
+11,Berlin,GER,52.52,13.40
+32,Garmisch-Partenkirchen,GER,47.49,11.10
+51,Helsinki,FIN,60.17,24.94
+55,Garmisch-Partenkirchen,GER,47.49,11.10
+52,London,GBR,51.51,-0.13
+56,Cortina d'Ampezzo,ITA,46.54,12.14
+12,London,GBR,51.51,-0.13
+33,St. Moritz,SUI,46.50,9.84
+13,Helsinki,FIN,60.17,24.94
+34,Oslo,NOR,59.91,10.75
+14,Melbourne,AUS,-37.81,144.96
+48,Stockholm,SWE,59.33,18.07
+35,Cortina d'Ampezzo,ITA,46.54,12.14
+15,Rome,ITA,41.90,12.50
+36,Squaw Valley,USA,39.20,-120.24
+16,Tokyo,JPN,35.68,139.69
+37,Innsbruck,AUT,47.27,11.39
+17,Mexico City,MEX,19.43,-99.13
+38,Grenoble,FRA,45.19,5.72
+18,Munich,FRG,48.14,11.58
+39,Sapporo,JPN,43.06,141.35
+19,Montreal,CAN,45.50,-73.57
+40,Innsbruck,AUT,47.27,11.39
+20,Moscow,URS,55.76,37.62
+41,Lake Placid,USA,44.28,-73.98
+21,Los Angeles,USA,34.05,-118.24
+42,Sarajevo,YUG,43.86,18.41
+22,Seoul,KOR,37.57,126.98
+43,Calgary,CAN,51.05,-114.07
+23,Barcelona,ESP,41.39,2.17
+44,Albertville,FRA,45.68,6.39
+45,Lillehammer,NOR,61.12,10.47
+24,Atlanta,USA,33.75,-84.39
+46,Nagano,JPN,36.65,138.18
+25,Sydney,AUS,-33.87,151.21
+47,Salt Lake City,USA,40.76,-111.89
+26,Athens,GRE,37.98,23.73
+49,Turin,ITA,45.07,7.69
+53,Beijing,CHN,39.90,116.41
+57,Vancouver,CAN,49.28,-123.12
+54,London,GBR,51.51,-0.13
+58,Sochi,RUS,43.60,39.73
+59,Rio de Janeiro,BRA,-22.91,-43.17
+60,Pyeongchang,KOR,37.37,128.39
+61,Tokyo,JPN,35.68,139.69
+62,Beijing,CHN,39.90,116.41
+63,Paris,FRA,48.86,2.35
+72,Milan and Cortina d'Ampezzo,ITA,45.46,9.19

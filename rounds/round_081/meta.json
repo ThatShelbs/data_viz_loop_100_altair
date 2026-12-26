@@ -1,0 +1,16 @@
+{
+  "round": 81,
+  "chart_type": "Diverging stacked bars (Likert-style, centred on zero)",
+  "chart_family": "part-to-whole",
+  "signature": "horizontal rect segments stacked outward in both directions from a shared zero line, four ordered categories summing to 100% per row; rows = nations ordered by height against rivals in the same event, left = share of medals in shorter people's events, right = taller; three groups of rows with pooled share beside each",
+  "insight_headline": "The 19 nations tallest for their events win 53% of their medals in tall people's events; the 19 shortest, 26%",
+  "builds_on": [2, 45],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "It links two separate facts, how tall a nation is for its events and which events it wins, across 57 nations with robustness checks, and the lean of the bars shows it at a glance."},
+  "columns_used": ["id", "sex", "height", "noc", "games", "year", "season", "sport", "event", "medal"],
+  "marks_used": ["rect", "rule", "square", "text"],
+  "rows_plotted": 57,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

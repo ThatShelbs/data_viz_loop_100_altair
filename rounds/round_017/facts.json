@@ -1,0 +1,62 @@
+{
+  "dual_athletes": 100,
+  "all_athletes": 114562,
+  "one_in": 1150,
+  "lines": 104,
+  "athletes_with_two_lines": 4,
+  "summer_first": 53,
+  "winter_first": 47,
+  "same_year": 16,
+  "track_bobsleigh": 43,
+  "track_first": 34,
+  "bobsleigh_first": 9,
+  "track_bobsleigh_sprinters": 31,
+  "cycling_skating": 16,
+  "skating_first": 15,
+  "cycling_first": 1,
+  "all_bobsledders": 1436,
+  "all_cyclists": 4887,
+  "medal_both": [
+    "Clara Hughes",
+    "Christa Rothenburger-Luding",
+    "Lauryn Chenet Williams"
+  ],
+  "other_summer": [
+    "Canoeing",
+    "Football",
+    "Judo",
+    "Modern Pentathlon",
+    "Rowing",
+    "Sailing",
+    "Shooting",
+    "Softball",
+    "Swimming",
+    "Water Polo",
+    "Weightlifting",
+    "Wrestling"
+  ],
+  "other_winter": [
+    "Alpine Skiing",
+    "Biathlon",
+    "Freestyle Skiing",
+    "Luge",
+    "Nordic Combined",
+    "Short Track Speed Skating",
+    "Ski Jumping"
+  ],
+  "line_counts": {
+    "Athletics / Bobsleigh": 43,
+    "Athletics / Cross Country Skiing": 4,
+    "Athletics / Other winter": 3,
+    "Cycling / Bobsleigh": 1,
+    "Cycling / Cross Country Skiing": 8,
+    "Cycling / Other winter": 6,
+    "Cycling / Speed Skating": 16,
+    "Hockey / Bobsleigh": 2,
+    "Hockey / Ice Hockey": 4,
+    "Other summer / Bobsleigh": 5,
+    "Other summer / Cross Country Skiing": 3,
+    "Other summer / Ice Hockey": 4,
+    "Other summer / Other winter": 5
+  }
+}

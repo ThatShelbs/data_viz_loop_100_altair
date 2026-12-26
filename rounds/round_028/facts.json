@@ -1,0 +1,440 @@
+{
+  "podiums": {
+    "now": 1418,
+    "then": 1311
+  },
+  "group_pct": {
+    "all": {
+      "then": 40.05,
+      "now": 13.4
+    },
+    "mixed": {
+      "then": 50.72,
+      "now": 66.57
+    },
+    "none": {
+      "then": 9.23,
+      "now": 20.03
+    }
+  },
+  "group_n": {
+    "all": {
+      "now": 190,
+      "then": 525
+    },
+    "mixed": {
+      "now": 944,
+      "then": 665
+    },
+    "none": {
+      "now": 284,
+      "then": 121
+    }
+  },
+  "present_pct": {
+    "Europe": {
+      "now": 79.97,
+      "then": 90.77
+    },
+    "Americas": {
+      "now": 49.22,
+      "then": 43.94
+    },
+    "Asia": {
+      "now": 47.88,
+      "then": 13.58
+    },
+    "Oceania": {
+      "now": 16.22,
+      "then": 10.76
+    },
+    "Africa": {
+      "now": 9.66,
+      "then": 4.73
+    }
+  },
+  "medal_share_pct": {
+    "Europe": {
+      "then": 67.07,
+      "now": 46.22
+    },
+    "Americas": {
+      "then": 21.32,
+      "now": 21.18
+    },
+    "Asia": {
+      "then": 5.85,
+      "now": 22.85
+    },
+    "Oceania": {
+      "then": 3.99,
+      "now": 5.47
+    },
+    "Africa": {
+      "then": 1.76,
+      "now": 4.26
+    }
+  },
+  "same_sports_group_pct": {
+    "all": {
+      "then": 40.05,
+      "now": 14.39
+    },
+    "mixed": {
+      "then": 50.72,
+      "now": 66.4
+    },
+    "none": {
+      "then": 9.23,
+      "now": 19.21
+    }
+  },
+  "central_asia_as_europe_group_pct": {
+    "all": {
+      "then": 40.05,
+      "now": 14.95
+    },
+    "mixed": {
+      "then": 50.72,
+      "now": 66.43
+    },
+    "none": {
+      "then": 9.23,
+      "now": 18.62
+    }
+  },
+  "podium_gap": {
+    "2020": {
+      "held": 339,
+      "recorded": 259,
+      "missing": 80
+    },
+    "2024": {
+      "held": 329,
+      "recorded": 249,
+      "missing": 80
+    },
+    "missing": 160,
+    "held": 668
+  },
+  "complete_games_2008_2016_group_pct": {
+    "all": 14.62,
+    "mixed": 66.04,
+    "none": 19.34
+  },
+  "complete_games_2008_2016_podiums": 910,
+  "team_events_2008_2016_group_pct": {
+    "all": 18.49,
+    "mixed": 65.55,
+    "none": 15.97
+  },
+  "solo_events_group_pct": {
+    "all": {
+      "then": 37.9,
+      "now": 12.26
+    },
+    "mixed": {
+      "then": 50.6,
+      "now": 66.7
+    },
+    "none": {
+      "then": 11.49,
+      "now": 21.04
+    }
+  },
+  "solo_events_podiums": {
+    "now": 1150,
+    "then": 992
+  },
+  "gap_filled_at_team_rate_group_pct": {
+    "all": 13.92,
+    "mixed": 66.47,
+    "none": 19.62
+  },
+  "by_games_group_pct": {
+    "1948": {
+      "all": 37.8,
+      "mixed": 52.6,
+      "none": 9.6
+    },
+    "1952": {
+      "all": 41.6,
+      "mixed": 50.3,
+      "none": 8.1
+    },
+    "1956": {
+      "all": 40.4,
+      "mixed": 47.7,
+      "none": 11.9
+    },
+    "1960": {
+      "all": 42.0,
+      "mixed": 48.7,
+      "none": 9.3
+    },
+    "1964": {
+      "all": 38.0,
+      "mixed": 53.4,
+      "none": 8.6
+    },
+    "1968": {
+      "all": 35.5,
+      "mixed": 49.4,
+      "none": 15.1
+    },
+    "1972": {
+      "all": 39.4,
+      "mixed": 53.9,
+      "none": 6.7
+    },
+    "1976": {
+      "all": 44.9,
+      "mixed": 49.5,
+      "none": 5.6
+    },
+    "2008": {
+      "all": 16.2,
+      "mixed": 62.6,
+      "none": 21.2
+    },
+    "2012": {
+      "all": 13.2,
+      "mixed": 68.2,
+      "none": 18.5
+    },
+    "2016": {
+      "all": 14.4,
+      "mixed": 67.3,
+      "none": 18.3
+    },
+    "2020": {
+      "all": 12.7,
+      "mixed": 68.0,
+      "none": 19.3
+    },
+    "2024": {
+      "all": 9.6,
+      "mixed": 67.1,
+      "none": 23.3
+    }
+  },
+  "mix_n": {
+    "Africa": {
+      "now": 14,
+      "then": 2
+    },
+    "Americas": {
+      "now": 44,
+      "then": 58
+    },
+    "Americas+Africa": {
+      "now": 19,
+      "then": 2
+    },
+    "Americas+Asia": {
+      "now": 91,
+      "then": 11
+    },
+    "Americas+Asia+Africa": {
+      "now": 7,
+      "then": 1
+    },
+    "Americas+Asia+Oceania": {
+      "now": 21,
+      "then": 4
+    },
+    "Americas+Oceania": {
+      "now": 24,
+      "then": 24
+    },
+    "Americas+Oceania+Africa": {
+      "now": 6,
+      "then": 4
+    },
+    "Asia": {
+      "now": 43,
+      "then": 5
+    },
+    "Asia+Africa": {
+      "now": 7,
+      "then": 0
+    },
+    "Asia+Oceania": {
+      "now": 8,
+      "then": 5
+    },
+    "Asia+Oceania+Africa": {
+      "now": 0,
+      "then": 1
+    },
+    "Europe": {
+      "now": 190,
+      "then": 525
+    },
+    "Europe+Africa": {
+      "now": 33,
+      "then": 19
+    },
+    "Europe+Americas": {
+      "now": 243,
+      "then": 374
+    },
+    "Europe+Americas+Africa": {
+      "now": 17,
+      "then": 23
+    },
+    "Europe+Americas+Asia": {
+      "now": 163,
+      "then": 31
+    },
+    "Europe+Americas+Asia+Africa": {
+      "now": 7,
+      "then": 0
+    },
+    "Europe+Americas+Oceania": {
+      "now": 56,
+      "then": 44
+    },
+    "Europe+Asia": {
+      "now": 288,
+      "then": 115
+    },
+    "Europe+Asia+Africa": {
+      "now": 22,
+      "then": 4
+    },
+    "Europe+Asia+Oceania": {
+      "now": 22,
+      "then": 1
+    },
+    "Europe+Oceania": {
+      "now": 88,
+      "then": 50
+    },
+    "Europe+Oceania+Africa": {
+      "now": 5,
+      "then": 4
+    },
+    "Oceania": {
+      "now": 0,
+      "then": 2
+    },
+    "Oceania+Africa": {
+      "now": 0,
+      "then": 2
+    }
+  },
+  "mix_pct": {
+    "Africa": {
+      "now": 0.99,
+      "then": 0.15
+    },
+    "Americas": {
+      "now": 3.1,
+      "then": 4.42
+    },
+    "Americas+Africa": {
+      "now": 1.34,
+      "then": 0.15
+    },
+    "Americas+Asia": {
+      "now": 6.42,
+      "then": 0.84
+    },
+    "Americas+Asia+Africa": {
+      "now": 0.49,
+      "then": 0.08
+    },
+    "Americas+Asia+Oceania": {
+      "now": 1.48,
+      "then": 0.31
+    },
+    "Americas+Oceania": {
+      "now": 1.69,
+      "then": 1.83
+    },
+    "Americas+Oceania+Africa": {
+      "now": 0.42,
+      "then": 0.31
+    },
+    "Asia": {
+      "now": 3.03,
+      "then": 0.38
+    },
+    "Asia+Africa": {
+      "now": 0.49,
+      "then": 0.0
+    },
+    "Asia+Oceania": {
+      "now": 0.56,
+      "then": 0.38
+    },
+    "Asia+Oceania+Africa": {
+      "now": 0.0,
+      "then": 0.08
+    },
+    "Europe": {
+      "now": 13.4,
+      "then": 40.05
+    },
+    "Europe+Africa": {
+      "now": 2.33,
+      "then": 1.45
+    },
+    "Europe+Americas": {
+      "now": 17.14,
+      "then": 28.53
+    },
+    "Europe+Americas+Africa": {
+      "now": 1.2,
+      "then": 1.75
+    },
+    "Europe+Americas+Asia": {
+      "now": 11.5,
+      "then": 2.36
+    },
+    "Europe+Americas+Asia+Africa": {
+      "now": 0.49,
+      "then": 0.0
+    },
+    "Europe+Americas+Oceania": {
+      "now": 3.95,
+      "then": 3.36
+    },
+    "Europe+Asia": {
+      "now": 20.31,
+      "then": 8.77
+    },
+    "Europe+Asia+Africa": {
+      "now": 1.55,
+      "then": 0.31
+    },
+    "Europe+Asia+Oceania": {
+      "now": 1.55,
+      "then": 0.08
+    },
+    "Europe+Oceania": {
+      "now": 6.21,
+      "then": 3.81
+    },
+    "Europe+Oceania+Africa": {
+      "now": 0.35,
+      "then": 0.31
+    },
+    "Oceania": {
+      "now": 0.0,
+      "then": 0.15
+    },
+    "Oceania+Africa": {
+      "now": 0.0,
+      "then": 0.15
+    }
+  },
+  "unplaced_medallists": [
+    {
+      "year": 2024,
+      "noc": "EOR",
+      "event": "Boxing Middleweight (66-75 kilograms), Women"
+    }
+  ]
+}

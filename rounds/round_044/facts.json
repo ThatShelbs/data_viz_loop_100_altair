@@ -1,0 +1,440 @@
+{
+  "games_compared": 16,
+  "games_women_share_above_men_share": 11,
+  "us_women_rank_2016": 2,
+  "us_men_rank_2016": 5,
+  "us_women_rank_1976": 13,
+  "first_games_women_above_men": 2012,
+  "mixed_us_medals_left_out": 92,
+  "official_minus_split_by_games": {
+    "1952": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1956": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1960": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1964": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1968": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1972": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1976": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1984": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1988": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1992": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "1996": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "2000": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "2004": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    },
+    "2008": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 2
+    },
+    "2012": {
+      "gold": 2,
+      "silver": -2,
+      "bronze": 2
+    },
+    "2016": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0
+    }
+  },
+  "us_ranks_2012_if_two_silvers_became_golds": {
+    "0 to women, 2 to men": {
+      "US women": 3,
+      "US men": 4
+    },
+    "1 to women, 1 to men": {
+      "US women": 2,
+      "US men": 5
+    },
+    "2 to women, 0 to men": {
+      "US women": 2,
+      "US men": 5
+    }
+  },
+  "us_women_gold_factor_1976_2016": {
+    "golds": 9.0,
+    "share": 3.2,
+    "golds_available": 2.8
+  },
+  "us_teams": {
+    "1952 US men": {
+      "rank": 1,
+      "gold": 35,
+      "silver": 17,
+      "bronze": 13,
+      "share_of_golds_pct": 29.9,
+      "golds_available": 117
+    },
+    "1952 US women": {
+      "rank": 11,
+      "gold": 3,
+      "silver": 1,
+      "bronze": 4,
+      "share_of_golds_pct": 12.0,
+      "golds_available": 25
+    },
+    "1956 US men": {
+      "rank": 2,
+      "gold": 27,
+      "silver": 19,
+      "bronze": 12,
+      "share_of_golds_pct": 23.1,
+      "golds_available": 117
+    },
+    "1956 US women": {
+      "rank": 11,
+      "gold": 4,
+      "silver": 6,
+      "bronze": 4,
+      "share_of_golds_pct": 14.8,
+      "golds_available": 27
+    },
+    "1960 US men": {
+      "rank": 2,
+      "gold": 25,
+      "silver": 17,
+      "bronze": 14,
+      "share_of_golds_pct": 21.7,
+      "golds_available": 115
+    },
+    "1960 US women": {
+      "rank": 6,
+      "gold": 8,
+      "silver": 3,
+      "bronze": 1,
+      "share_of_golds_pct": 27.6,
+      "golds_available": 29
+    },
+    "1964 US men": {
+      "rank": 2,
+      "gold": 27,
+      "silver": 15,
+      "bronze": 18,
+      "share_of_golds_pct": 22.7,
+      "golds_available": 119
+    },
+    "1964 US women": {
+      "rank": 7,
+      "gold": 9,
+      "silver": 8,
+      "bronze": 7,
+      "share_of_golds_pct": 27.3,
+      "golds_available": 33
+    },
+    "1968 US men": {
+      "rank": 2,
+      "gold": 26,
+      "silver": 17,
+      "bronze": 23,
+      "share_of_golds_pct": 22.4,
+      "golds_available": 116
+    },
+    "1968 US women": {
+      "rank": 3,
+      "gold": 15,
+      "silver": 8,
+      "bronze": 10,
+      "share_of_golds_pct": 37.5,
+      "golds_available": 40
+    },
+    "1972 US men": {
+      "rank": 3,
+      "gold": 20,
+      "silver": 21,
+      "bronze": 21,
+      "share_of_golds_pct": 15.2,
+      "golds_available": 132
+    },
+    "1972 US women": {
+      "rank": 6,
+      "gold": 10,
+      "silver": 6,
+      "bronze": 6,
+      "share_of_golds_pct": 23.3,
+      "golds_available": 43
+    },
+    "1976 US men": {
+      "rank": 3,
+      "gold": 27,
+      "silver": 23,
+      "bronze": 17,
+      "share_of_golds_pct": 20.8,
+      "golds_available": 130
+    },
+    "1976 US women": {
+      "rank": 13,
+      "gold": 3,
+      "silver": 8,
+      "bronze": 6,
+      "share_of_golds_pct": 6.1,
+      "golds_available": 49
+    },
+    "1984 US men": {
+      "rank": 1,
+      "gold": 49,
+      "silver": 32,
+      "bronze": 20,
+      "share_of_golds_pct": 33.3,
+      "golds_available": 147
+    },
+    "1984 US women": {
+      "rank": 2,
+      "gold": 27,
+      "silver": 24,
+      "bronze": 9,
+      "share_of_golds_pct": 41.5,
+      "golds_available": 65
+    },
+    "1988 US men": {
+      "rank": 3,
+      "gold": 24,
+      "silver": 20,
+      "bronze": 16,
+      "share_of_golds_pct": 15.5,
+      "golds_available": 155
+    },
+    "1988 US women": {
+      "rank": 5,
+      "gold": 12,
+      "silver": 7,
+      "bronze": 10,
+      "share_of_golds_pct": 16.7,
+      "golds_available": 72
+    },
+    "1992 US men": {
+      "rank": 3,
+      "gold": 22,
+      "silver": 20,
+      "bronze": 16,
+      "share_of_golds_pct": 13.8,
+      "golds_available": 160
+    },
+    "1992 US women": {
+      "rank": 5,
+      "gold": 14,
+      "silver": 11,
+      "bronze": 19,
+      "share_of_golds_pct": 15.9,
+      "golds_available": 88
+    },
+    "1996 US men": {
+      "rank": 2,
+      "gold": 25,
+      "silver": 20,
+      "bronze": 13,
+      "share_of_golds_pct": 15.3,
+      "golds_available": 163
+    },
+    "1996 US women": {
+      "rank": 4,
+      "gold": 19,
+      "silver": 10,
+      "bronze": 9,
+      "share_of_golds_pct": 19.6,
+      "golds_available": 97
+    },
+    "2000 US men": {
+      "rank": 3,
+      "gold": 19,
+      "silver": 17,
+      "bronze": 14,
+      "share_of_golds_pct": 11.2,
+      "golds_available": 169
+    },
+    "2000 US women": {
+      "rank": 5,
+      "gold": 16,
+      "silver": 7,
+      "bronze": 15,
+      "share_of_golds_pct": 13.4,
+      "golds_available": 119
+    },
+    "2004 US men": {
+      "rank": 3,
+      "gold": 23,
+      "silver": 21,
+      "bronze": 11,
+      "share_of_golds_pct": 13.9,
+      "golds_available": 166
+    },
+    "2004 US women": {
+      "rank": 7,
+      "gold": 12,
+      "silver": 15,
+      "bronze": 13,
+      "share_of_golds_pct": 9.6,
+      "golds_available": 125
+    },
+    "2008 US men": {
+      "rank": 3,
+      "gold": 20,
+      "silver": 13,
+      "bronze": 20,
+      "share_of_golds_pct": 12.1,
+      "golds_available": 165
+    },
+    "2008 US women": {
+      "rank": 6,
+      "gold": 15,
+      "silver": 24,
+      "bronze": 14,
+      "share_of_golds_pct": 11.8,
+      "golds_available": 127
+    },
+    "2012 US women": {
+      "rank": 3,
+      "gold": 29,
+      "silver": 14,
+      "bronze": 15,
+      "share_of_golds_pct": 22.0,
+      "golds_available": 132
+    },
+    "2012 US men": {
+      "rank": 5,
+      "gold": 17,
+      "silver": 14,
+      "bronze": 13,
+      "share_of_golds_pct": 10.5,
+      "golds_available": 162
+    },
+    "2016 US women": {
+      "rank": 2,
+      "gold": 27,
+      "silver": 17,
+      "bronze": 17,
+      "share_of_golds_pct": 19.7,
+      "golds_available": 137
+    },
+    "2016 US men": {
+      "rank": 5,
+      "gold": 18,
+      "silver": 18,
+      "bronze": 19,
+      "share_of_golds_pct": 11.2,
+      "golds_available": 161
+    }
+  },
+  "table_2016": {
+    "GBR": [
+      27,
+      23,
+      17
+    ],
+    "US women": [
+      27,
+      17,
+      17
+    ],
+    "CHN": [
+      26,
+      18,
+      26
+    ],
+    "RUS": [
+      19,
+      17,
+      20
+    ],
+    "US men": [
+      18,
+      18,
+      19
+    ],
+    "GER": [
+      17,
+      10,
+      15
+    ],
+    "JPN": [
+      12,
+      8,
+      21
+    ],
+    "FRA": [
+      10,
+      18,
+      14
+    ],
+    "KOR": [
+      9,
+      3,
+      9
+    ],
+    "ITA": [
+      8,
+      12,
+      8
+    ],
+    "AUS": [
+      8,
+      11,
+      10
+    ],
+    "NED": [
+      8,
+      7,
+      4
+    ],
+    "HUN": [
+      8,
+      3,
+      4
+    ],
+    "BRA": [
+      7,
+      6,
+      6
+    ]
+  }
+}

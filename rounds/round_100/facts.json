@@ -1,0 +1,68 @@
+{
+  "nations": [
+    {
+      "noc": "MON",
+      "name": "Monaco",
+      "games": 35,
+      "athletes_in_sport": 88,
+      "entries_in_sport": 181,
+      "medals_at_even_odds": 12.51,
+      "art_medals": 1
+    },
+    {
+      "noc": "AND",
+      "name": "Andorra",
+      "games": 27,
+      "athletes_in_sport": 75,
+      "entries_in_sport": 207,
+      "medals_at_even_odds": 11.05,
+      "art_medals": 0
+    },
+    {
+      "noc": "BOL",
+      "name": "Bolivia",
+      "games": 24,
+      "athletes_in_sport": 99,
+      "entries_in_sport": 170,
+      "medals_at_even_odds": 9.64,
+      "art_medals": 0
+    },
+    {
+      "noc": "MLT",
+      "name": "Malta",
+      "games": 22,
+      "athletes_in_sport": 93,
+      "entries_in_sport": 110,
+      "medals_at_even_odds": 8.37,
+      "art_medals": 0
+    },
+    {
+      "noc": "MYA",
+      "name": "Myanmar",
+      "games": 19,
+      "athletes_in_sport": 88,
+      "entries_in_sport": 101,
+      "medals_at_even_odds": 10.53,
+      "art_medals": 0
+    }
+  ],
+  "five_nations_total": {
+    "games": 127,
+    "entries_in_sport": 769,
+    "medals_at_even_odds": 52.1
+  },
+  "sixth_most_games_without_sports_medal": 18,
+  "monaco_medal": {
+    "year": 1924,
+    "medal": "Bronze",
+    "event": "Art Competitions Mixed Architecture",
+    "age": 29
+  },
+  "monaco_medals_in_sport": 0,
+  "monaco_first_games": 1920,
+  "monaco_last_games": 2026,
+  "monaco_artists_only": [
+    1932
+  ],
+  "brazil_games": 35
+}

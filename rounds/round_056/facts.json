@@ -1,0 +1,265 @@
+{
+  "decathlon": {
+    "combined_kg": 85.6,
+    "combined_athletes": 218,
+    "specialists_mean_kg": 85.2,
+    "difference_kg": 0.4,
+    "difference_ci95": [
+      -0.6,
+      1.3
+    ],
+    "difference_by_games": {
+      "1984": 1.6,
+      "1988": 2.1,
+      "1992": 1.9,
+      "1996": -0.6,
+      "2000": -1.5,
+      "2004": 0.2,
+      "2008": 0.7,
+      "2012": -0.1,
+      "2016": -2.0
+    },
+    "largest_gap_any_games": 2.1,
+    "nearest_event": "110 m hurdles",
+    "nearest_gap_kg": 7.05,
+    "nearest_gap_rounded_kg": 7,
+    "nearest_by_games": {
+      "1984": {
+        "event": "Javelin",
+        "gap": 7.3
+      },
+      "1988": {
+        "event": "Pole vault",
+        "gap": -8.7
+      },
+      "1992": {
+        "event": "Pole vault",
+        "gap": -8.9
+      },
+      "1996": {
+        "event": "Pole vault",
+        "gap": -4.7
+      },
+      "2000": {
+        "event": "Pole vault",
+        "gap": -4.2
+      },
+      "2004": {
+        "event": "110 m hurdles",
+        "gap": -6.9
+      },
+      "2008": {
+        "event": "Pole vault",
+        "gap": -6.8
+      },
+      "2012": {
+        "event": "110 m hurdles",
+        "gap": -6.5
+      },
+      "2016": {
+        "event": "110 m hurdles",
+        "gap": -3.3
+      }
+    },
+    "games": 9,
+    "games_with_smaller_nearest_gap": 6,
+    "smallest_nearest_gap_kg": 3.3,
+    "smallest_nearest_gap_games": 2016,
+    "smallest_nearest_gap_event": "110 m hurdles",
+    "heavier_events": 3,
+    "heavier_range_kg": [
+      10,
+      37
+    ],
+    "lighter_events": 7,
+    "lighter_range_kg": [
+      7,
+      21
+    ],
+    "events": [
+      {
+        "event": "100 m",
+        "kg": 73.23,
+        "gap": -12.39,
+        "athletes": 571
+      },
+      {
+        "event": "Long jump",
+        "kg": 75.29,
+        "gap": -10.33,
+        "athletes": 273
+      },
+      {
+        "event": "Shot put",
+        "kg": 122.67,
+        "gap": 37.06,
+        "athletes": 187
+      },
+      {
+        "event": "High jump",
+        "kg": 75.98,
+        "gap": -9.64,
+        "athletes": 228
+      },
+      {
+        "event": "400 m",
+        "kg": 72.17,
+        "gap": -13.44,
+        "athletes": 428
+      },
+      {
+        "event": "110 m hurdles",
+        "kg": 78.57,
+        "gap": -7.05,
+        "athletes": 263
+      },
+      {
+        "event": "Discus",
+        "kg": 116.29,
+        "gap": 30.67,
+        "athletes": 182
+      },
+      {
+        "event": "Pole vault",
+        "kg": 78.45,
+        "gap": -7.17,
+        "athletes": 187
+      },
+      {
+        "event": "Javelin",
+        "kg": 95.26,
+        "gap": 9.65,
+        "athletes": 211
+      },
+      {
+        "event": "1,500 m",
+        "kg": 64.54,
+        "gap": -21.08,
+        "athletes": 323
+      }
+    ]
+  },
+  "heptathlon": {
+    "combined_kg": 64.4,
+    "combined_athletes": 194,
+    "specialists_mean_kg": 65.6,
+    "difference_kg": -1.2,
+    "difference_ci95": [
+      -2.0,
+      -0.4
+    ],
+    "difference_by_games": {
+      "1984": -0.8,
+      "1988": 0.1,
+      "1992": -0.4,
+      "1996": 0.5,
+      "2000": -1.3,
+      "2004": -2.7,
+      "2008": -2.6,
+      "2012": -1.3,
+      "2016": -2.7
+    },
+    "largest_gap_any_games": 2.7,
+    "nearest_event": "High jump",
+    "nearest_gap_kg": 3.75,
+    "nearest_gap_rounded_kg": 4,
+    "nearest_by_games": {
+      "1984": {
+        "event": "High jump",
+        "gap": -2.7
+      },
+      "1988": {
+        "event": "Long jump",
+        "gap": -4.8
+      },
+      "1992": {
+        "event": "Long jump",
+        "gap": -3.9
+      },
+      "1996": {
+        "event": "High jump",
+        "gap": -4.8
+      },
+      "2000": {
+        "event": "High jump",
+        "gap": -3.4
+      },
+      "2004": {
+        "event": "High jump",
+        "gap": -1.6
+      },
+      "2008": {
+        "event": "High jump",
+        "gap": -3.1
+      },
+      "2012": {
+        "event": "Long jump",
+        "gap": -4.4
+      },
+      "2016": {
+        "event": "High jump",
+        "gap": -2.2
+      }
+    },
+    "games": 9,
+    "games_with_smaller_nearest_gap": 5,
+    "smallest_nearest_gap_kg": 1.6,
+    "smallest_nearest_gap_games": 2004,
+    "smallest_nearest_gap_event": "High jump",
+    "heavier_events": 2,
+    "heavier_range_kg": [
+      8,
+      29
+    ],
+    "lighter_events": 5,
+    "lighter_range_kg": [
+      4,
+      9
+    ],
+    "events": [
+      {
+        "event": "100 m hurdles",
+        "kg": 60.19,
+        "gap": -4.17,
+        "athletes": 232
+      },
+      {
+        "event": "High jump",
+        "kg": 60.61,
+        "gap": -3.75,
+        "athletes": 194
+      },
+      {
+        "event": "Shot put",
+        "kg": 92.93,
+        "gap": 28.57,
+        "athletes": 155
+      },
+      {
+        "event": "200 m",
+        "kg": 58.42,
+        "gap": -5.93,
+        "athletes": 337
+      },
+      {
+        "event": "Long jump",
+        "kg": 59.84,
+        "gap": -4.52,
+        "athletes": 206
+      },
+      {
+        "event": "Javelin",
+        "kg": 72.16,
+        "gap": 7.8,
+        "athletes": 187
+      },
+      {
+        "event": "800 m",
+        "kg": 55.02,
+        "gap": -9.34,
+        "athletes": 259
+      }
+    ]
+  },
+  "weight_coverage_pct": 97.2
+}

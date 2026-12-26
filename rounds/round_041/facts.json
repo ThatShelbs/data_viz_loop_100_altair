@@ -1,0 +1,506 @@
+{
+  "asia_share_from_added": 34,
+  "rest_share_from_added": 10,
+  "asia_added": 527,
+  "asia_medals": 1550,
+  "rest_added": 909,
+  "rest_medals": 9158,
+  "asia_without_korea_japan": 27,
+  "asia_pct_of_added_sport_medals": 37,
+  "asia_pct_of_older_sport_medals": 11,
+  "asia_pct_by_added_sport": {
+    "Archery": 48,
+    "Badminton": 87,
+    "Baseball": 40,
+    "Golf": 33,
+    "Handball": 12,
+    "Judo": 32,
+    "Rugby Sevens": 0,
+    "Softball": 33,
+    "Synchronized Swimming": 37,
+    "Table Tennis": 85,
+    "Taekwondo": 38,
+    "Tennis": 4,
+    "Triathlon": 0,
+    "Volleyball": 16
+  },
+  "shares_1964_1988": {
+    "Asia": 24.0,
+    "Rest": 6.0
+  },
+  "shares_1992_2016": {
+    "Asia": 37.0,
+    "Rest": 13.0
+  },
+  "nations_shown": 75,
+  "nations_under_10_medals": 64,
+  "medals_under_10": 185,
+  "added_sports": [
+    "Archery",
+    "Badminton",
+    "Baseball",
+    "Golf",
+    "Handball",
+    "Judo",
+    "Rugby Sevens",
+    "Softball",
+    "Synchronized Swimming",
+    "Table Tennis",
+    "Taekwondo",
+    "Tennis",
+    "Triathlon",
+    "Volleyball"
+  ],
+  "by_nation": [
+    {
+      "nation": "Malaysia",
+      "added": 8,
+      "medals": 11,
+      "share": 72.7
+    },
+    {
+      "nation": "Indonesia",
+      "added": 20,
+      "medals": 30,
+      "share": 66.7
+    },
+    {
+      "nation": "Chinese Taipei",
+      "added": 14,
+      "medals": 23,
+      "share": 60.9
+    },
+    {
+      "nation": "South Korea",
+      "added": 149,
+      "medals": 258,
+      "share": 57.8
+    },
+    {
+      "nation": "Brazil",
+      "added": 47,
+      "medals": 118,
+      "share": 39.8
+    },
+    {
+      "nation": "Japan",
+      "added": 127,
+      "medals": 349,
+      "share": 36.4
+    },
+    {
+      "nation": "Egypt",
+      "added": 4,
+      "medals": 12,
+      "share": 33.3
+    },
+    {
+      "nation": "Mongolia",
+      "added": 8,
+      "medals": 26,
+      "share": 30.8
+    },
+    {
+      "nation": "Belgium",
+      "added": 14,
+      "medals": 48,
+      "share": 29.2
+    },
+    {
+      "nation": "China",
+      "added": 153,
+      "medals": 543,
+      "share": 28.2
+    },
+    {
+      "nation": "Croatia",
+      "added": 9,
+      "medals": 33,
+      "share": 27.3
+    },
+    {
+      "nation": "Serbia",
+      "added": 4,
+      "medals": 15,
+      "share": 26.7
+    },
+    {
+      "nation": "Argentina",
+      "added": 9,
+      "medals": 34,
+      "share": 26.5
+    },
+    {
+      "nation": "Spain",
+      "added": 36,
+      "medals": 140,
+      "share": 25.7
+    },
+    {
+      "nation": "Georgia",
+      "added": 8,
+      "medals": 32,
+      "share": 25.0
+    },
+    {
+      "nation": "Cuba",
+      "added": 51,
+      "medals": 207,
+      "share": 24.6
+    },
+    {
+      "nation": "North Korea",
+      "added": 13,
+      "medals": 54,
+      "share": 24.1
+    },
+    {
+      "nation": "Estonia",
+      "added": 3,
+      "medals": 13,
+      "share": 23.1
+    },
+    {
+      "nation": "Slovenia",
+      "added": 5,
+      "medals": 23,
+      "share": 21.7
+    },
+    {
+      "nation": "Switzerland",
+      "added": 14,
+      "medals": 70,
+      "share": 20.0
+    },
+    {
+      "nation": "France",
+      "added": 71,
+      "medals": 365,
+      "share": 19.5
+    },
+    {
+      "nation": "Uzbekistan",
+      "added": 6,
+      "medals": 33,
+      "share": 18.2
+    },
+    {
+      "nation": "Portugal",
+      "added": 3,
+      "medals": 17,
+      "share": 17.6
+    },
+    {
+      "nation": "Mexico",
+      "added": 9,
+      "medals": 52,
+      "share": 17.3
+    },
+    {
+      "nation": "Austria",
+      "added": 6,
+      "medals": 35,
+      "share": 17.1
+    },
+    {
+      "nation": "India",
+      "added": 3,
+      "medals": 18,
+      "share": 16.7
+    },
+    {
+      "nation": "Thailand",
+      "added": 5,
+      "medals": 30,
+      "share": 16.7
+    },
+    {
+      "nation": "Azerbaijan",
+      "added": 7,
+      "medals": 44,
+      "share": 15.9
+    },
+    {
+      "nation": "Venezuela",
+      "added": 2,
+      "medals": 13,
+      "share": 15.4
+    },
+    {
+      "nation": "Netherlands",
+      "added": 29,
+      "medals": 190,
+      "share": 15.3
+    },
+    {
+      "nation": "Czechia",
+      "added": 8,
+      "medals": 54,
+      "share": 14.8
+    },
+    {
+      "nation": "Turkey",
+      "added": 9,
+      "medals": 62,
+      "share": 14.5
+    },
+    {
+      "nation": "Denmark",
+      "added": 13,
+      "medals": 92,
+      "share": 14.1
+    },
+    {
+      "nation": "Yugoslavia",
+      "added": 9,
+      "medals": 65,
+      "share": 13.8
+    },
+    {
+      "nation": "Norway",
+      "added": 8,
+      "medals": 63,
+      "share": 12.7
+    },
+    {
+      "nation": "Latvia",
+      "added": 2,
+      "medals": 16,
+      "share": 12.5
+    },
+    {
+      "nation": "Algeria",
+      "added": 2,
+      "medals": 17,
+      "share": 11.8
+    },
+    {
+      "nation": "Iran",
+      "added": 6,
+      "medals": 51,
+      "share": 11.8
+    },
+    {
+      "nation": "Russia",
+      "added": 51,
+      "medals": 452,
+      "share": 11.3
+    },
+    {
+      "nation": "Colombia",
+      "added": 3,
+      "medals": 27,
+      "share": 11.1
+    },
+    {
+      "nation": "Germany",
+      "added": 45,
+      "medals": 431,
+      "share": 10.4
+    },
+    {
+      "nation": "Great Britain",
+      "added": 43,
+      "medals": 417,
+      "share": 10.3
+    },
+    {
+      "nation": "Sweden",
+      "added": 14,
+      "medals": 138,
+      "share": 10.1
+    },
+    {
+      "nation": "Greece",
+      "added": 6,
+      "medals": 60,
+      "share": 10.0
+    },
+    {
+      "nation": "Unified Team",
+      "added": 11,
+      "medals": 112,
+      "share": 9.8
+    },
+    {
+      "nation": "Canada",
+      "added": 20,
+      "medals": 204,
+      "share": 9.8
+    },
+    {
+      "nation": "Czechoslovakia",
+      "added": 7,
+      "medals": 72,
+      "share": 9.7
+    },
+    {
+      "nation": "Italy",
+      "added": 32,
+      "medals": 338,
+      "share": 9.5
+    },
+    {
+      "nation": "South Africa",
+      "added": 3,
+      "medals": 35,
+      "share": 8.6
+    },
+    {
+      "nation": "Tunisia",
+      "added": 1,
+      "medals": 13,
+      "share": 7.7
+    },
+    {
+      "nation": "United States",
+      "added": 102,
+      "medals": 1388,
+      "share": 7.3
+    },
+    {
+      "nation": "Soviet Union",
+      "added": 48,
+      "medals": 737,
+      "share": 6.5
+    },
+    {
+      "nation": "Australia",
+      "added": 25,
+      "medals": 390,
+      "share": 6.4
+    },
+    {
+      "nation": "Ukraine",
+      "added": 8,
+      "medals": 126,
+      "share": 6.3
+    },
+    {
+      "nation": "Poland",
+      "added": 14,
+      "medals": 227,
+      "share": 6.2
+    },
+    {
+      "nation": "Kazakhstan",
+      "added": 4,
+      "medals": 70,
+      "share": 5.7
+    },
+    {
+      "nation": "Finland",
+      "added": 4,
+      "medals": 70,
+      "share": 5.7
+    },
+    {
+      "nation": "West Germany",
+      "added": 11,
+      "medals": 204,
+      "share": 5.4
+    },
+    {
+      "nation": "New Zealand",
+      "added": 5,
+      "medals": 104,
+      "share": 4.8
+    },
+    {
+      "nation": "Belarus",
+      "added": 4,
+      "medals": 84,
+      "share": 4.8
+    },
+    {
+      "nation": "Romania",
+      "added": 12,
+      "medals": 275,
+      "share": 4.4
+    },
+    {
+      "nation": "Nigeria",
+      "added": 1,
+      "medals": 24,
+      "share": 4.2
+    },
+    {
+      "nation": "Hungary",
+      "added": 12,
+      "medals": 294,
+      "share": 4.1
+    },
+    {
+      "nation": "Slovakia",
+      "added": 1,
+      "medals": 28,
+      "share": 3.6
+    },
+    {
+      "nation": "East Germany",
+      "added": 14,
+      "medals": 409,
+      "share": 3.4
+    },
+    {
+      "nation": "Bulgaria",
+      "added": 6,
+      "medals": 204,
+      "share": 2.9
+    },
+    {
+      "nation": "Kenya",
+      "added": 0,
+      "medals": 100,
+      "share": 0.0
+    },
+    {
+      "nation": "Ethiopia",
+      "added": 0,
+      "medals": 52,
+      "share": 0.0
+    },
+    {
+      "nation": "Jamaica",
+      "added": 0,
+      "medals": 69,
+      "share": 0.0
+    },
+    {
+      "nation": "Bahamas",
+      "added": 0,
+      "medals": 13,
+      "share": 0.0
+    },
+    {
+      "nation": "Trinidad and Tobago",
+      "added": 0,
+      "medals": 16,
+      "share": 0.0
+    },
+    {
+      "nation": "Morocco",
+      "added": 0,
+      "medals": 22,
+      "share": 0.0
+    },
+    {
+      "nation": "Lithuania",
+      "added": 0,
+      "medals": 25,
+      "share": 0.0
+    },
+    {
+      "nation": "Armenia",
+      "added": 0,
+      "medals": 16,
+      "share": 0.0
+    },
+    {
+      "nation": "Ireland",
+      "added": 0,
+      "medals": 21,
+      "share": 0.0
+    }
+  ]
+}

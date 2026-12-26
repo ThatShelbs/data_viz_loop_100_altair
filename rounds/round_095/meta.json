@@ -1,0 +1,42 @@
+{
+ "round": 95,
+ "chart_type": "Voronoi treemap (paired circles of area-true polygon cells)",
+ "chart_family": "hierarchy",
+ "signature": "filled irregular polygon cells packed inside two equal-scale circles on a computed power diagram; circle and cell area = medals; left circle split by sport (Finland), right circle split by nation (Africa); cells coloured Summer or Winter; aligned era table beside them; counts",
+ "insight_headline": "Finland has won more Olympic medals than all of Africa, 490 to 479",
+ "builds_on": [
+  16
+ ],
+ "best_prior_insight": 3,
+ "best_prior_chart": 1,
+ "claims_to_beat_them": {
+  "value": true,
+  "why": "The claim is simpler, more surprising and easier to retell than round 3's, and the chart shows both totals and what they are made of at one glance; round 3 is still the deeper analysis."
+ },
+ "columns_used": [
+  "medal_table.games",
+  "medal_table.year",
+  "medal_table.season",
+  "medal_table.noc",
+  "medal_table.total",
+  "olympics.noc",
+  "olympics.games",
+  "olympics.sport",
+  "olympics.event",
+  "olympics.medal",
+  "noc.noc",
+  "noc.name",
+  "noc.continent",
+  "noc.lat",
+  "noc.lon"
+ ],
+ "marks_used": [
+  "line",
+  "text",
+  "square",
+  "rule"
+ ],
+ "rows_plotted": 55,
+ "custom_layout": true,
+ "non_zero_axes": []
+}

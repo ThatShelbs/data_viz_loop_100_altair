@@ -1,0 +1,35 @@
+{
+  "round": 36,
+  "chart_type": "Treemap (squarified tiles in era strips)",
+  "chart_family": "hierarchy",
+  "signature": "rect tiles on a computed squarified layout; two levels, period of first woman (four strips, left to right in time) > nation; tile area = medals won before the nation's first woman competed, strip width = the period's total; names inside tiles",
+  "insight_headline": "52 nations won Olympic medals before ever sending a woman; 29 sent their first after 1945",
+  "builds_on": [
+    5,
+    18
+  ],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {
+    "value": false,
+    "why": "The finding matters more to a general reader and is less expected, but round 3 explains a mechanism more deeply and round 1's form is about as clear, so I would not claim a clean win."
+  },
+  "columns_used": [
+    "id",
+    "sex",
+    "year",
+    "season",
+    "noc",
+    "sport",
+    "event",
+    "medal",
+    "team"
+  ],
+  "marks_used": [
+    "rect",
+    "text"
+  ],
+  "rows_plotted": 52,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

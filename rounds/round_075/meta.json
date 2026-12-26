@@ -1,0 +1,16 @@
+{
+  "round": 75,
+  "chart_type": "Voronoi map (world divided by nearest host city)",
+  "chart_family": "geospatial",
+  "signature": "geoshape Voronoi cells on a globe-true tessellation over a world basemap + one dot per nation; each cell = all places closer to one Summer host city than to any other, one cell highlighted; Europe enlarged in a second map; aligned continent table; great-circle nearest neighbour",
+  "insight_headline": "Africa has never hosted the Summer Olympics; for 33 of its 54 nations, the nearest host is Athens",
+  "builds_on": [38],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "One highlighted cell stretching from the Balkans to Mauritius shows the finding at a glance and on more shareable terms, though round 3's insight goes deeper analytically."},
+  "columns_used": ["noc", "games", "season", "year", "city_english", "host_noc", "lat", "lon", "continent", "name", "edition_id"],
+  "marks_used": ["geoshape", "point", "rule", "text"],
+  "rows_plotted": 227,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

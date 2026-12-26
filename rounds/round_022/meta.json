@@ -1,0 +1,16 @@
+{
+  "round": 22,
+  "chart_type": "Slopegraph",
+  "chart_family": "change over time",
+  "signature": "rule + point + text; two vertical time stations (1976-84, 2008-16), one straight line per sport joining its two values, y = mean age gap men minus women in years from 0, dodged direct labels at both ends",
+  "insight_headline": "The age gap between men and women narrowed in 12 of 15 Olympic sports, almost vanishing in track and field",
+  "builds_on": [14],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The form is quick to read and the finding is new, but round 3 explains its effect more deeply than this one does."},
+  "columns_used": ["id", "sex", "age", "year", "season", "sport", "event"],
+  "marks_used": ["rule", "point", "text"],
+  "rows_plotted": 15,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

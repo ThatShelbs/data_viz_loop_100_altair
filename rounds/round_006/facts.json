@@ -1,0 +1,499 @@
+{
+  "newcomers": 82,
+  "athletics_or_boxing": 45,
+  "athletics_alone_or_boxing_alone": 44,
+  "athletics_and_boxing_at_once": [
+    "Tunisia"
+  ],
+  "athletics_or_boxing_share_of_newcomers": 0.5488,
+  "athletics_boxing_share_of_all_medals": 0.1892,
+  "first_medal_counts": {
+    "Athletics": 28,
+    "Boxing": 16,
+    "Sailing": 5,
+    "Wrestling": 4,
+    "Weightlifting": 4,
+    "Taekwondo": 4,
+    "Shooting": 3,
+    "Swimming": 2,
+    "Hockey": 2,
+    "One nation each": 8,
+    "Several at once": 6
+  },
+  "share_of_all_medals": {
+    "Athletics": 0.1382,
+    "Swimming": 0.0903,
+    "Wrestling": 0.0666,
+    "Gymnastics": 0.0531,
+    "Boxing": 0.051,
+    "Canoeing": 0.0406,
+    "Cycling": 0.0375,
+    "Judo": 0.0374,
+    "Shooting": 0.0366,
+    "Weightlifting": 0.0355,
+    "Rowing": 0.0354,
+    "Speed Skating": 0.033,
+    "Alpine Skiing": 0.029,
+    "Cross Country Skiing": 0.0289,
+    "Fencing": 0.0282,
+    "Sailing": 0.0251,
+    "Equestrianism": 0.0193,
+    "Diving": 0.0171,
+    "Biathlon": 0.0168,
+    "Figure Skating": 0.0124,
+    "Freestyle Skiing": 0.012,
+    "Taekwondo": 0.0119,
+    "Short Track Speed Skating": 0.0113,
+    "Snowboarding": 0.0103,
+    "Ski Jumping": 0.0088,
+    "Luge": 0.0084,
+    "Volleyball": 0.0075,
+    "Archery": 0.0075,
+    "Tennis": 0.007,
+    "Bobsleigh": 0.0069,
+    "Badminton": 0.0067,
+    "Modern Pentathlon": 0.0065,
+    "Table Tennis": 0.0063,
+    "Nordic Combined": 0.0062,
+    "Basketball": 0.0056,
+    "Hockey": 0.0055,
+    "Ice Hockey": 0.005,
+    "Football": 0.0048,
+    "Water Polo": 0.0046,
+    "Handball": 0.0046,
+    "Curling": 0.0032,
+    "Synchronized Swimming": 0.0029,
+    "Skeleton": 0.0026,
+    "Triathlon": 0.0024,
+    "Karate": 0.0018,
+    "Skateboarding": 0.0014,
+    "Baseball": 0.001,
+    "Golf": 0.001,
+    "Rugby Sevens": 0.001,
+    "Sport Climbing": 0.001,
+    "Softball": 0.0009,
+    "Surfing": 0.0007,
+    "Breaking": 0.0003,
+    "Ski Mountaineering": 0.0003
+  },
+  "share_of_all_medals_one_nation_each": 0.16,
+  "share_of_newcomer_athletes_up_to_first_medal": {
+    "Athletics": 0.2607,
+    "Football": 0.0876,
+    "Shooting": 0.0788,
+    "Swimming": 0.0782,
+    "Boxing": 0.0677,
+    "Cycling": 0.0494,
+    "Hockey": 0.0478,
+    "Sailing": 0.0408,
+    "Judo": 0.0351,
+    "Weightlifting": 0.0337,
+    "Wrestling": 0.033,
+    "Basketball": 0.0299,
+    "Fencing": 0.0279,
+    "Alpine Skiing": 0.0189,
+    "Gymnastics": 0.0129,
+    "Handball": 0.0107,
+    "Cross Country Skiing": 0.0096,
+    "Diving": 0.0082,
+    "Archery": 0.0079,
+    "Speed Skating": 0.0068,
+    "Canoeing": 0.0058,
+    "Equestrianism": 0.0049,
+    "Badminton": 0.0049,
+    "Water Polo": 0.0047,
+    "Table Tennis": 0.0047,
+    "Rugby Sevens": 0.0041,
+    "Taekwondo": 0.0038,
+    "Volleyball": 0.0035,
+    "Tennis": 0.0033,
+    "Rowing": 0.0031,
+    "Biathlon": 0.0027,
+    "Modern Pentathlon": 0.0025,
+    "Bobsleigh": 0.0019,
+    "Luge": 0.0019,
+    "Figure Skating": 0.0013,
+    "Synchronized Swimming": 0.0008,
+    "Ski Jumping": 0.0003,
+    "Nordic Combined": 0.0002,
+    "Triathlon": 0.0002
+  },
+  "newcomer_athlete_entries": 6355,
+  "newcomer_athletes_athletics_boxing": 0.3284,
+  "all_medals": 17545,
+  "several_at_once": {
+    "South Korea": [
+      "Boxing",
+      "Weightlifting"
+    ],
+    "Tunisia": [
+      "Athletics",
+      "Boxing"
+    ],
+    "Colombia": [
+      "Boxing",
+      "Shooting"
+    ],
+    "China": [
+      "Archery",
+      "Athletics",
+      "Basketball",
+      "Diving",
+      "Fencing",
+      "Gymnastics",
+      "Handball",
+      "Shooting",
+      "Volleyball",
+      "Weightlifting"
+    ],
+    "Saudi Arabia": [
+      "Athletics",
+      "Equestrianism"
+    ],
+    "San Marino": [
+      "Shooting",
+      "Wrestling"
+    ]
+  },
+  "nations": {
+    "Jamaica": [
+      1948,
+      "Athletics"
+    ],
+    "Panama": [
+      1948,
+      "Athletics"
+    ],
+    "Sri Lanka": [
+      1948,
+      "Athletics"
+    ],
+    "Venezuela": [
+      1952,
+      "Athletics"
+    ],
+    "Iceland": [
+      1956,
+      "Athletics"
+    ],
+    "Chinese Taipei": [
+      1960,
+      "Athletics"
+    ],
+    "Ethiopia": [
+      1960,
+      "Athletics"
+    ],
+    "Morocco": [
+      1960,
+      "Athletics"
+    ],
+    "Kenya": [
+      1964,
+      "Athletics"
+    ],
+    "Tanzania": [
+      1980,
+      "Athletics"
+    ],
+    "Ivory Coast": [
+      1984,
+      "Athletics"
+    ],
+    "Djibouti": [
+      1988,
+      "Athletics"
+    ],
+    "Senegal": [
+      1988,
+      "Athletics"
+    ],
+    "Namibia": [
+      1992,
+      "Athletics"
+    ],
+    "Qatar": [
+      1992,
+      "Athletics"
+    ],
+    "Burundi": [
+      1996,
+      "Athletics"
+    ],
+    "Ecuador": [
+      1996,
+      "Athletics"
+    ],
+    "Mozambique": [
+      1996,
+      "Athletics"
+    ],
+    "Barbados": [
+      2000,
+      "Athletics"
+    ],
+    "Eritrea": [
+      2004,
+      "Athletics"
+    ],
+    "Sudan": [
+      2008,
+      "Athletics"
+    ],
+    "Bahrain": [
+      2012,
+      "Athletics"
+    ],
+    "Botswana": [
+      2012,
+      "Athletics"
+    ],
+    "Grenada": [
+      2012,
+      "Athletics"
+    ],
+    "Guatemala": [
+      2012,
+      "Athletics"
+    ],
+    "Burkina Faso": [
+      2020,
+      "Athletics"
+    ],
+    "Dominica": [
+      2024,
+      "Athletics"
+    ],
+    "Saint Lucia": [
+      2024,
+      "Athletics"
+    ],
+    "Puerto Rico": [
+      1948,
+      "Boxing"
+    ],
+    "Bulgaria": [
+      1952,
+      "Boxing"
+    ],
+    "Ghana": [
+      1960,
+      "Boxing"
+    ],
+    "Nigeria": [
+      1964,
+      "Boxing"
+    ],
+    "Cameroon": [
+      1968,
+      "Boxing"
+    ],
+    "Uganda": [
+      1968,
+      "Boxing"
+    ],
+    "Niger": [
+      1972,
+      "Boxing"
+    ],
+    "Bermuda": [
+      1976,
+      "Boxing"
+    ],
+    "Thailand": [
+      1976,
+      "Boxing"
+    ],
+    "Guyana": [
+      1980,
+      "Boxing"
+    ],
+    "Algeria": [
+      1984,
+      "Boxing"
+    ],
+    "Dominican Rep.": [
+      1984,
+      "Boxing"
+    ],
+    "Zambia": [
+      1984,
+      "Boxing"
+    ],
+    "Tonga": [
+      1996,
+      "Boxing"
+    ],
+    "Mauritius": [
+      2008,
+      "Boxing"
+    ],
+    "Cape Verde": [
+      2024,
+      "Boxing"
+    ],
+    "Pakistan": [
+      1956,
+      "Hockey"
+    ],
+    "Zimbabwe": [
+      1980,
+      "Hockey"
+    ],
+    "North Korea": [
+      1964,
+      "Speed Skating"
+    ],
+    "Liechtenstein": [
+      1976,
+      "Alpine Skiing"
+    ],
+    "Indonesia": [
+      1988,
+      "Archery"
+    ],
+    "Israel": [
+      1992,
+      "Judo"
+    ],
+    "Malaysia": [
+      1992,
+      "Badminton"
+    ],
+    "Paraguay": [
+      2004,
+      "Football"
+    ],
+    "Togo": [
+      2008,
+      "Canoeing"
+    ],
+    "Fiji": [
+      2016,
+      "Rugby Sevens"
+    ],
+    "Bahamas": [
+      1956,
+      "Sailing"
+    ],
+    "Neth. Antilles": [
+      1988,
+      "Sailing"
+    ],
+    "US Virgin Is.": [
+      1988,
+      "Sailing"
+    ],
+    "Hong Kong": [
+      1996,
+      "Sailing"
+    ],
+    "Cyprus": [
+      2012,
+      "Sailing"
+    ],
+    "South Korea": [
+      1948,
+      "Several at once"
+    ],
+    "Tunisia": [
+      1964,
+      "Several at once"
+    ],
+    "Colombia": [
+      1972,
+      "Several at once"
+    ],
+    "China": [
+      1984,
+      "Several at once"
+    ],
+    "Saudi Arabia": [
+      2000,
+      "Several at once"
+    ],
+    "San Marino": [
+      2020,
+      "Several at once"
+    ],
+    "Peru": [
+      1948,
+      "Shooting"
+    ],
+    "Kuwait": [
+      2000,
+      "Shooting"
+    ],
+    "UAE": [
+      2004,
+      "Shooting"
+    ],
+    "Costa Rica": [
+      1988,
+      "Swimming"
+    ],
+    "Suriname": [
+      1988,
+      "Swimming"
+    ],
+    "Vietnam": [
+      2000,
+      "Taekwondo"
+    ],
+    "Afghanistan": [
+      2008,
+      "Taekwondo"
+    ],
+    "Gabon": [
+      2012,
+      "Taekwondo"
+    ],
+    "Jordan": [
+      2016,
+      "Taekwondo"
+    ],
+    "Iran": [
+      1948,
+      "Weightlifting"
+    ],
+    "Trinidad & Tob.": [
+      1948,
+      "Weightlifting"
+    ],
+    "Iraq": [
+      1960,
+      "Weightlifting"
+    ],
+    "Singapore": [
+      1960,
+      "Weightlifting"
+    ],
+    "Lebanon": [
+      1952,
+      "Wrestling"
+    ],
+    "Mongolia": [
+      1968,
+      "Wrestling"
+    ],
+    "Syria": [
+      1984,
+      "Wrestling"
+    ],
+    "Albania": [
+      2024,
+      "Wrestling"
+    ]
+  },
+  "newcomers_not_shown": {
+    "Samoa": 2008
+  },
+  "newcomers_including_not_shown": 83,
+  "no_first_medal_top_sports": [
+    "Cycling",
+    "Rowing",
+    "Cross Country Skiing",
+    "Biathlon",
+    "Figure Skating"
+  ]
+}

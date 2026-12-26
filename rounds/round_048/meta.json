@@ -1,0 +1,16 @@
+{
+  "round": 48,
+  "chart_type": "Seesaw pictogram (balance beams tilted by the gap)",
+  "chart_family": "unit and pictorial",
+  "signature": "drawn seesaws in a 4 by 3 grid; solid beam on a triangular pivot with a disc sized by weight at each end, drop between beam ends = partners' mean weight gap as % of the gap between random rivals, dashed beam = the rivals' gap (100%); within-event permutation benchmark",
+  "insight_headline": "Synchronized divers are 33% closer in weight to their partner than to rivals; two-person dinghy crews are 23% further apart",
+  "builds_on": [33],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": true, "why": "A picture everyone knows carries a tested benchmark, and the pattern flips from look-alikes to opposites in a way few fans would guess; round 3 remains the deeper decomposition."},
+  "columns_used": ["id", "sex", "weight", "team", "noc", "year", "season", "event"],
+  "marks_used": ["rule", "line", "circle", "text"],
+  "rows_plotted": 12,
+  "custom_layout": true,
+  "non_zero_axes": []
+}

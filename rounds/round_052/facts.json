@@ -1,0 +1,166 @@
+{
+  "nodes": {
+    "": {
+      "path": "",
+      "n": 11179,
+      "won": 1855,
+      "rate": 16.59361302442079,
+      "train_n": 42620,
+      "train_rate": 17.17503519474425,
+      "question": "past"
+    },
+    "N": {
+      "path": "N",
+      "n": 10120,
+      "won": 1377,
+      "rate": 13.606719367588932,
+      "train_n": 38436,
+      "train_rate": 13.994692475803932,
+      "question": "sport_medal"
+    },
+    "NN": {
+      "path": "NN",
+      "n": 5797,
+      "won": 484,
+      "rate": 8.349146110056926,
+      "train_n": 21061,
+      "train_rate": 7.981577323014102,
+      "question": "country20"
+    },
+    "NNN": {
+      "path": "NNN",
+      "n": 4554,
+      "won": 292,
+      "rate": 6.411945542380325,
+      "train_n": 15959,
+      "train_rate": 5.200827119493702,
+      "question": null
+    },
+    "NNY": {
+      "path": "NNY",
+      "n": 1243,
+      "won": 192,
+      "rate": 15.446500402252614,
+      "train_n": 5102,
+      "train_rate": 16.6797334378675,
+      "question": null
+    },
+    "NY": {
+      "path": "NY",
+      "n": 4323,
+      "won": 893,
+      "rate": 20.656951191302337,
+      "train_n": 17375,
+      "train_rate": 21.283453237410072,
+      "question": "country20"
+    },
+    "NYN": {
+      "path": "NYN",
+      "n": 1964,
+      "won": 304,
+      "rate": 15.478615071283095,
+      "train_n": 7056,
+      "train_rate": 16.241496598639458,
+      "question": null
+    },
+    "NYY": {
+      "path": "NYY",
+      "n": 2359,
+      "won": 589,
+      "rate": 24.96820686731666,
+      "train_n": 10319,
+      "train_rate": 24.731078592886906,
+      "question": null
+    },
+    "Y": {
+      "path": "Y",
+      "n": 1059,
+      "won": 478,
+      "rate": 45.136921624173745,
+      "train_n": 4184,
+      "train_rate": 46.39101338432122,
+      "question": "age30"
+    },
+    "YN": {
+      "path": "YN",
+      "n": 503,
+      "won": 253,
+      "rate": 50.29821073558648,
+      "train_n": 1959,
+      "train_rate": 54.92598264420623,
+      "question": null
+    },
+    "YY": {
+      "path": "YY",
+      "n": 556,
+      "won": 225,
+      "rate": 40.46762589928058,
+      "train_n": 2225,
+      "train_rate": 38.87640449438202,
+      "question": null
+    }
+  },
+  "low_pct": 6.4,
+  "high_pct": 50.3,
+  "low_share_of_athletes_pct": 40.7,
+  "low_share_of_medallists_pct": 15.7,
+  "max_miss_points": 4.6,
+  "been_no_medal_n": 2924,
+  "been_no_medal_pct": 13.0,
+  "debut_n": 7196,
+  "debut_pct": 13.9,
+  "past_medallists_never_been": 0,
+  "cutoff_flips": [
+    {
+      "year": 2000,
+      "noc": "ROU",
+      "table": 20,
+      "rows": 19,
+      "athletes": 145
+    },
+    {
+      "year": 2012,
+      "noc": "CAN",
+      "table": 20,
+      "rows": 19,
+      "athletes": 273
+    },
+    {
+      "year": 2016,
+      "noc": "ESP",
+      "table": 20,
+      "rows": 17,
+      "athletes": 307
+    },
+    {
+      "year": 2016,
+      "noc": "UKR",
+      "table": 19,
+      "rows": 20,
+      "athletes": 204
+    }
+  ],
+  "rio_athletes_flipped": 511,
+  "recount_same_questions": true,
+  "recount_final_rates": {
+    "NNN": 6.5,
+    "NNY": 16.1,
+    "NYN": 16.2,
+    "NYY": 24.2,
+    "YN": 50.3,
+    "YY": 40.5
+  },
+  "questions_offered": [
+    "past",
+    "been",
+    "sport_medal",
+    "country20",
+    "age30",
+    "under20",
+    "woman",
+    "multi",
+    "host"
+  ],
+  "train_athletes": 42620,
+  "rio_age_missing": 0
+}

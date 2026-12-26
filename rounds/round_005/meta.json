@@ -1,0 +1,16 @@
+{
+  "round": 5,
+  "chart_type": "Connected scatterplot with parity diagonal",
+  "chart_family": "relationship",
+  "signature": "line path + points in time order; one equal-scale plane, x = men competing, y = women competing, one point per Summer Games, diagonal parity rule, right-angle legs splitting the 1996-2024 move into men and women",
+  "insight_headline": "Since 1996, 41% of the closing Olympic gender gap came from fewer men",
+  "builds_on": [],
+  "best_prior_insight": 1,
+  "best_prior_chart": 2,
+  "claims_to_beat_them": {"value": true, "why": "It adds a less obvious half to a well-known trend, and the turn in the path shows the finding at a glance."},
+  "columns_used": ["id", "sex", "year", "season", "sport", "participants"],
+  "marks_used": ["line", "point", "rule", "rect", "text"],
+  "rows_plotted": 31,
+  "custom_layout": false,
+  "non_zero_axes": []
+}

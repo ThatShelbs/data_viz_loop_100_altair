@@ -1,0 +1,114 @@
+{
+  "hosts": 14,
+  "by_step": {
+    "-2": {
+      "hosts": 13,
+      "sent": 152,
+      "came_back": 45,
+      "share_back_pct": 30,
+      "rest_of_world_pct": 25
+    },
+    "-1": {
+      "hosts": 14,
+      "sent": 181,
+      "came_back": 61,
+      "share_back_pct": 34,
+      "rest_of_world_pct": 26
+    },
+    "0": {
+      "hosts": 14,
+      "sent": 326,
+      "came_back": 71,
+      "share_back_pct": 22,
+      "rest_of_world_pct": 27
+    },
+    "1": {
+      "hosts": 14,
+      "sent": 211,
+      "came_back": 69,
+      "share_back_pct": 33,
+      "rest_of_world_pct": 29
+    },
+    "2": {
+      "hosts": 12,
+      "sent": 211,
+      "came_back": 70,
+      "share_back_pct": 33,
+      "rest_of_world_pct": 30
+    }
+  },
+  "usual_sent": 196,
+  "home_sent": 326,
+  "extra_sent": 130,
+  "extra_sent_pct": 67,
+  "usual_back": 65,
+  "home_back": 71,
+  "extra_back": 5.9,
+  "extra_back_ci95": [
+    -14,
+    23
+  ],
+  "extra_back_median": 15,
+  "all_hosts": {
+    "hosts": 14,
+    "extra_sent": 130,
+    "usual_back": 64.8,
+    "home_back": 70.6,
+    "extra_back": 5.9,
+    "extra_back_pct": 9,
+    "extra_back_ci95": [
+      -14.4,
+      22.6
+    ],
+    "extra_back_per_ten_extra_sent": 0.5,
+    "usual_rate_pct": 33,
+    "home_rate_pct": 22
+  },
+  "without_soviet_union": {
+    "hosts": 13,
+    "extra_sent": 141,
+    "usual_back": 58.7,
+    "home_back": 72.5,
+    "extra_back": 13.8,
+    "extra_back_pct": 24,
+    "extra_back_ci95": [
+      1.1,
+      26.0
+    ],
+    "extra_back_per_ten_extra_sent": 1.0,
+    "usual_rate_pct": 32,
+    "home_rate_pct": 22
+  },
+  "without_boycott_hit_hosts": {
+    "hosts": 10,
+    "extra_sent": 151,
+    "usual_back": 55.0,
+    "home_back": 68.8,
+    "extra_back": 13.8,
+    "extra_back_pct": 25,
+    "extra_back_ci95": [
+      5.6,
+      22.1
+    ],
+    "extra_back_per_ten_extra_sent": 0.9,
+    "usual_rate_pct": 35,
+    "home_rate_pct": 22
+  },
+  "soviet_1980": {
+    "home_back": 46,
+    "usual_back": 143.5,
+    "next_games_1988_back": 187
+  },
+  "hosts_with_more_sent": 13,
+  "hosts_with_more_back": 9,
+  "usual_rate_pct": 33,
+  "home_rate_pct": 22,
+  "ever_usual": 66,
+  "ever_home": 72,
+  "new_event_share_pct": 46,
+  "new_event_share_usual_pct": 21,
+  "new_event_pct": 15,
+  "new_event_n": 2122,
+  "old_event_pct": 27,
+  "old_event_n": 2446
+}

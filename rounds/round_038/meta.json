@@ -1,0 +1,16 @@
+{
+  "round": 38,
+  "chart_type": "Bullseye chart (concentric distance rings)",
+  "chart_family": "geospatial",
+  "signature": "filled annular rings (arc marks) around a centre disc; two bullseyes side by side; ring = distance band of nations from the host city, centre = host itself, fill = percent change in share versus the Games before and after, printed on each ring",
+  "insight_headline": "Olympic hosts win 25% more medals than usual, but the nations next door get no clear boost",
+  "builds_on": [1, 26],
+  "best_prior_insight": 3,
+  "best_prior_chart": 1,
+  "claims_to_beat_them": {"value": false, "why": "The bullseye reads faster than round 1 and tests how far the host effect reaches, but round 3 still explains its effect more deeply."},
+  "columns_used": ["id", "noc", "year", "season", "total", "host_noc", "lat", "lon"],
+  "marks_used": ["arc", "rule", "text"],
+  "rows_plotted": 12,
+  "custom_layout": true,
+  "non_zero_axes": []
+}
